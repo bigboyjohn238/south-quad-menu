@@ -1,7 +1,7 @@
 # South Quad menu — 2026-11-29
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-11-29
-Retrieved: 2026-11-29T12:43:31.586633-05:00
+Retrieved: 2026-11-29T16:17:15.694350-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -32,7 +32,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Garden Scrambled Tofu — listed allergens: soy | Serving Size: 1/2 Cup (113g); Calories: 74; Total Fat 3g: 5%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 470mg: 31%; Total Carbohydrate 6g: 2%; Dietary Fiber 2g: 9%; Protein 7g: 9%
 - Deep Fried Hashbrowns — listed allergens: item-is-deep-fried | Serving Size: 2 Tritaters (113g); Calories: 207; Total Fat 15g: 23%; Saturated Fat 2g: 10%; Trans Fat 0g: ; Sodium 506mg: 34%; Total Carbohydrate 22g: 8%; Dietary Fiber 2g: 8%; Protein 2g: 2%
 - Scrambled Eggs — listed allergens: eggs, soy | Serving Size: 1/2 cup Serving (84g); Calories: 163; Total Fat 12g: 19%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 116mg: 8%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 11g: 15%
-- Pork Sausage Links — listed allergens: beef, pork | Serving Size: 2 Links (51g); Calories: 181; Total Fat 18g: 27%; Saturated Fat 6g: 26%; Trans Fat 0g: ; Sodium 340mg: 23%; Total Carbohydrate 2g: 1%; Dietary Fiber 0g: 0%; Protein 9g: 12%
+- Chicken Sausage Patties — Serving Size: Patty (43g); Calories: 81; Total Fat 6g: 9%; Saturated Fat 2g: 7%; Trans Fat 0g: ; Sodium 273mg: 18%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 6g: 8%
 - Strawberry Pancakes — listed allergens: milk, oats, soy, wheat_barley_rye | Serving Size: Pancake (45g); Calories: 67; Total Fat 1g: 1%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 278mg: 19%; Total Carbohydrate 14g: 5%; Dietary Fiber 0g: 2%; Protein 2g: 2%
 
 ### Signature Maize
@@ -96,7 +96,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Chocolate Chunk Cookies — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 152; Total Fat 7g: 11%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 21g: 8%; Dietary Fiber 1g: 4%; Protein 2g: 3%
 - Raspberry Bars — listed allergens: oats, soy, wheat_barley_rye | Serving Size: Pieces (48g); Calories: 193; Total Fat 8g: 12%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 129mg: 9%; Total Carbohydrate 29g: 10%; Dietary Fiber 1g: 3%; Protein 2g: 3%
 
-## Dinner (36 items)
+## Dinner (37 items)
 
 ### Signature Maize
 - Chicken Gyro — listed allergens: oats, sesame-seed, soy, wheat_barley_rye | Serving Size: Sandwich (129g); Calories: 279; Total Fat 7g: 10%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 423mg: 28%; Total Carbohydrate 42g: 15%; Dietary Fiber 4g: 15%; Protein 15g: 19%
@@ -141,7 +141,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Authentic Minestrone — listed allergens: wheat_barley_rye | Serving Size: Cups (261g); Calories: 141; Total Fat 3g: 5%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 230mg: 15%; Total Carbohydrate 24g: 9%; Dietary Fiber 5g: 21%; Protein 6g: 8%
 - Chicken Tostada — Serving Size: Tostada (122g); Calories: 232; Total Fat 12g: 18%; Saturated Fat 2g: 10%; Trans Fat 0g: ; Sodium 370mg: 25%; Total Carbohydrate 13g: 5%; Dietary Fiber 2g: 8%; Protein 18g: 23%
 - Fresh Pico de Gallo — Serving Size: 1 oz Serving (28g); Calories: 5; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 1g: 0%; Dietary Fiber 0g: 1%; Protein 0g: 0%
-- Tofu Mojito — listed allergens: soy | Serving Size: 3 oz Serving (85g); Calories: 112; Total Fat 6g: 10%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 25mg: 2%; Total Carbohydrate 2g: 1%; Dietary Fiber 2g: 8%; Protein 12g: 16%
+- Vegan Taco Power Bowl — listed allergens: soy | Serving Size: Bowl (227g); Calories: 387; Total Fat 14g: 22%; Saturated Fat 3g: 13%; Trans Fat 0g: ; Sodium 484mg: 32%; Total Carbohydrate 57g: 21%; Dietary Fiber 6g: 24%; Protein 8g: 11%
 - Mexican Rice — Serving Size: 1/2 Cup (113g); Calories: 143; Total Fat 3g: 4%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 144mg: 10%; Total Carbohydrate 26g: 9%; Dietary Fiber 1g: 4%; Protein 3g: 4%
 - Corn with Cumin, Chili, and Tomato — Serving Size: 1/2 Cup (113g); Calories: 99; Total Fat 2g: 3%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 314mg: 21%; Total Carbohydrate 19g: 7%; Dietary Fiber 3g: 10%; Protein 3g: 3%
 - Romaine Salad — Serving Size: Serving (57g); Calories: 11; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 10mg: 1%; Total Carbohydrate 2g: 1%; Dietary Fiber 1g: 4%; Protein 1g: 1%
@@ -154,4 +154,5 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Chocolate Chunk Cookies — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 152; Total Fat 7g: 11%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 21g: 8%; Dietary Fiber 1g: 4%; Protein 2g: 3%
 - Oatmeal Raisin Cookies — listed allergens: eggs, milk, oats, wheat_barley_rye | Serving Size: Cookie (33g); Calories: 133; Total Fat 6g: 9%; Saturated Fat 2g: 9%; Trans Fat 0g: ; Sodium 100mg: 7%; Total Carbohydrate 20g: 7%; Dietary Fiber 1g: 4%; Protein 2g: 3%
 - Peach Pie — listed allergens: soy, wheat_barley_rye | Serving Size: Slice (85g); Calories: 238; Total Fat 13g: 19%; Saturated Fat 6g: 26%; Trans Fat: ; Sodium 269mg: 18%; Total Carbohydrate 29g: 10%; Dietary Fiber 1g: 5%; Protein 3g: 3%
+- Maize and Blue Cookies — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 152; Total Fat 7g: 11%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 22g: 8%; Dietary Fiber 0g: 0%; Protein 2g: 3%
 - Raspberry Bars — listed allergens: oats, soy, wheat_barley_rye | Serving Size: Pieces (48g); Calories: 193; Total Fat 8g: 12%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 129mg: 9%; Total Carbohydrate 29g: 10%; Dietary Fiber 1g: 3%; Protein 2g: 3%

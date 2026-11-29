@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-11-29",
-  "retrieved_at": "2026-11-29T12:43:31.586633-05:00",
+  "retrieved_at": "2026-11-29T16:17:15.694350-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -426,33 +426,30 @@
         }
       },
       {
-        "name": "Pork Sausage Links",
+        "name": "Chicken Sausage Patties",
         "station": "Toast",
-        "allergens": [
-          "beef",
-          "pork"
-        ],
+        "allergens": [],
         "traits": [
           "glutenfree",
-          "mhealthy1",
+          "mhealthy5",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "2 Links (51g)",
-          "Calories": "181",
-          "Total Fat 18g": "27%",
-          "Saturated Fat 6g": "26%",
+          "Serving Size": "Patty (43g)",
+          "Calories": "81",
+          "Total Fat 6g": "9%",
+          "Saturated Fat 2g": "7%",
           "Trans Fat 0g": "",
-          "Cholesterol 45mg": "15%",
-          "Sodium 340mg": "23%",
-          "Total Carbohydrate 2g": "1%",
+          "Cholesterol 41mg": "13%",
+          "Sodium 273mg": "18%",
+          "Total Carbohydrate 0g": "0%",
           "Dietary Fiber 0g": "0%",
           "Sugars 0g": "0%",
-          "Protein 9g": "12%",
+          "Protein 6g": "8%",
           "Vitamin A": "0%",
-          "Vitamin C": "0%",
+          "Vitamin C": "2%",
           "Calcium": "0%",
-          "Iron": "0%"
+          "Iron": "2%"
         }
       },
       {
@@ -2232,34 +2229,33 @@
         }
       },
       {
-        "name": "Tofu Mojito",
+        "name": "Vegan Taco Power Bowl",
         "station": "Kosher",
         "allergens": [
           "soy"
         ],
         "traits": [
-          "glutenfree",
           "kosher",
           "mhealthy5",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Serving (85g)",
-          "Calories": "112",
-          "Total Fat 6g": "10%",
-          "Saturated Fat 1g": "6%",
+          "Serving Size": "Bowl (227g)",
+          "Calories": "387",
+          "Total Fat 14g": "22%",
+          "Saturated Fat 3g": "13%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 25mg": "2%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 2g": "8%",
-          "Sugars 0g": "1%",
-          "Protein 12g": "16%",
-          "Vitamin A": "0%",
-          "Vitamin C": "1%",
-          "Calcium": "8%",
-          "Iron": "8%"
+          "Sodium 484mg": "32%",
+          "Total Carbohydrate 57g": "21%",
+          "Dietary Fiber 6g": "24%",
+          "Sugars 4g": "7%",
+          "Protein 8g": "11%",
+          "Vitamin A": "5%",
+          "Vitamin C": "14%",
+          "Calcium": "6%",
+          "Iron": "6%"
         }
       },
       {
@@ -2477,6 +2473,38 @@
           "Vitamin C": "%",
           "Calcium": "%",
           "Iron": "%"
+        }
+      },
+      {
+        "name": "Maize and Blue Cookies",
+        "station": "MBakery",
+        "allergens": [
+          "eggs",
+          "milk",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy1",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Cookie (35g)",
+          "Calories": "152",
+          "Total Fat 7g": "11%",
+          "Saturated Fat 3g": "14%",
+          "Trans Fat 0g": "",
+          "Cholesterol 10mg": "3%",
+          "Sodium 117mg": "8%",
+          "Total Carbohydrate 22g": "8%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 14g": "28%",
+          "Protein 2g": "3%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "1%",
+          "Iron": "3%"
         }
       },
       {
