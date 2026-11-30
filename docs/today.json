@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-11-30",
-  "retrieved_at": "2026-11-30T07:45:43.344207-05:00",
+  "retrieved_at": "2026-11-30T17:24:46.631166-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -542,7 +542,7 @@
         }
       },
       {
-        "name": "Winter Vegetable Blend",
+        "name": "Roasted Broccoli",
         "station": "24 Carrots",
         "allergens": [],
         "traits": [
@@ -552,21 +552,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "37",
-          "Total Fat 0g": "1%",
-          "Saturated Fat 0g": "0%",
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "42",
+          "Total Fat 2g": "3%",
+          "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 37mg": "2%",
-          "Total Carbohydrate 7g": "3%",
-          "Dietary Fiber 3g": "12%",
-          "Sugars 2g": "4%",
-          "Protein 3g": "4%",
-          "Vitamin A": "12%",
-          "Vitamin C": "156%",
-          "Calcium": "5%",
-          "Iron": "4%"
+          "Sodium 64mg": "4%",
+          "Total Carbohydrate 6g": "2%",
+          "Dietary Fiber 2g": "9%",
+          "Sugars 1g": "3%",
+          "Protein 2g": "3%",
+          "Vitamin A": "10%",
+          "Vitamin C": "124%",
+          "Calcium": "4%",
+          "Iron": "3%"
         }
       },
       {
@@ -628,7 +628,7 @@
         }
       },
       {
-        "name": "Corn Chips",
+        "name": "Tortilla Chips",
         "station": "Halal",
         "allergens": [],
         "traits": [
@@ -639,20 +639,20 @@
         ],
         "nutrition": {
           "Serving Size": "1 oz Serving (28g)",
-          "Calories": "162",
-          "Total Fat 10g": "15%",
-          "Saturated Fat 2g": "7%",
+          "Calories": "142",
+          "Total Fat 6g": "9%",
+          "Saturated Fat 1g": "5%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 172mg": "11%",
-          "Total Carbohydrate 16g": "6%",
-          "Dietary Fiber 1g": "4%",
+          "Sodium 116mg": "8%",
+          "Total Carbohydrate 20g": "7%",
+          "Dietary Fiber 2g": "8%",
           "Sugars 0g": "0%",
           "Protein 2g": "3%",
           "Vitamin A": "%",
           "Vitamin C": "%",
           "Calcium": "3%",
-          "Iron": "1%"
+          "Iron": "3%"
         }
       },
       {
@@ -1194,33 +1194,31 @@
         }
       },
       {
-        "name": "Chicken Breast Dakota",
+        "name": "Mojito Chicken",
         "station": "Kosher",
-        "allergens": [
-          "soy",
-          "wheat_barley_rye"
-        ],
+        "allergens": [],
         "traits": [
+          "glutenfree",
           "kosher",
-          "mhealthy3",
-          "carbonlow"
+          "mhealthy1",
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Piece (85g)",
-          "Calories": "157",
-          "Total Fat 5g": "7%",
-          "Saturated Fat 1g": "4%",
+          "Serving Size": "Piece (128g)",
+          "Calories": "246",
+          "Total Fat 18g": "27%",
+          "Saturated Fat 5g": "21%",
           "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 428mg": "29%",
-          "Total Carbohydrate 3g": "1%",
-          "Dietary Fiber 1g": "2%",
-          "Sugars 2g": "5%",
-          "Protein 25g": "34%",
-          "Vitamin A": "6%",
-          "Vitamin C": "10%",
-          "Calcium": "2%",
-          "Iron": "6%"
+          "Cholesterol 52mg": "17%",
+          "Sodium 442mg": "29%",
+          "Total Carbohydrate 6g": "2%",
+          "Dietary Fiber 0g": "1%",
+          "Sugars 4g": "8%",
+          "Protein 16g": "21%",
+          "Vitamin A": "2%",
+          "Vitamin C": "20%",
+          "Calcium": "1%",
+          "Iron": "1%"
         }
       },
       {
@@ -1284,32 +1282,32 @@
         }
       },
       {
-        "name": "Sauteed Swiss Chard",
+        "name": "Peas and Carrots",
         "station": "Kosher",
         "allergens": [],
         "traits": [
           "glutenfree",
           "kosher",
-          "mhealthy3",
+          "mhealthy5",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Serving (43g)",
-          "Calories": "22",
-          "Total Fat 2g": "3%",
-          "Saturated Fat 0g": "1%",
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "66",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 146mg": "10%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 1g": "1%",
-          "Protein 1g": "1%",
-          "Vitamin A": "53%",
-          "Vitamin C": "22%",
-          "Calcium": "2%",
-          "Iron": "4%"
+          "Sodium 27mg": "2%",
+          "Total Carbohydrate 13g": "5%",
+          "Dietary Fiber 4g": "16%",
+          "Sugars 5g": "11%",
+          "Protein 3g": "4%",
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "0%",
+          "Iron": "5%"
         }
       },
       {
@@ -1371,35 +1369,33 @@
         }
       },
       {
-        "name": "White Sandwich Loaf",
+        "name": "Assorted Rolls",
         "station": "Breads and Rolls",
         "allergens": [
-          "eggs",
-          "milk",
-          "soy",
+          "sesame-seed",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy3",
-          "vegetarian",
+          "mhealthy4",
+          "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Slice (32g)",
-          "Calories": "88",
-          "Total Fat 1g": "1%",
-          "Saturated Fat 0g": "1%",
+          "Serving Size": "Roll (40g)",
+          "Calories": "131",
+          "Total Fat 3g": "5%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 170mg": "11%",
-          "Total Carbohydrate 17g": "6%",
-          "Dietary Fiber 1g": "2%",
-          "Sugars 2g": "3%",
-          "Protein 3g": "4%",
+          "Sodium 196mg": "13%",
+          "Total Carbohydrate 21g": "8%",
+          "Dietary Fiber 2g": "8%",
+          "Sugars 1g": "2%",
+          "Protein 5g": "6%",
           "Vitamin A": "0%",
-          "Vitamin C": "1%",
-          "Calcium": "1%",
-          "Iron": "6%"
+          "Vitamin C": "2%",
+          "Calcium": "2%",
+          "Iron": "4%"
         }
       },
       {
@@ -1862,7 +1858,7 @@
         }
       },
       {
-        "name": "Winter Vegetable Blend",
+        "name": "Roasted Broccoli",
         "station": "24 Carrots",
         "allergens": [],
         "traits": [
@@ -1872,21 +1868,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "37",
-          "Total Fat 0g": "1%",
-          "Saturated Fat 0g": "0%",
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "42",
+          "Total Fat 2g": "3%",
+          "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 37mg": "2%",
-          "Total Carbohydrate 7g": "3%",
-          "Dietary Fiber 3g": "12%",
-          "Sugars 2g": "4%",
-          "Protein 3g": "4%",
-          "Vitamin A": "12%",
-          "Vitamin C": "156%",
-          "Calcium": "5%",
-          "Iron": "4%"
+          "Sodium 64mg": "4%",
+          "Total Carbohydrate 6g": "2%",
+          "Dietary Fiber 2g": "9%",
+          "Sugars 1g": "3%",
+          "Protein 2g": "3%",
+          "Vitamin A": "10%",
+          "Vitamin C": "124%",
+          "Calcium": "4%",
+          "Iron": "3%"
         }
       },
       {
@@ -2322,31 +2318,34 @@
         }
       },
       {
-        "name": "North African Grilled Chicken",
+        "name": "Thyme Roasted Turkey",
         "station": "Kosher",
-        "allergens": [],
+        "allergens": [
+          "alcohol",
+          "soy"
+        ],
         "traits": [
           "glutenfree",
           "kosher",
-          "mhealthy3",
-          "carbonlow"
+          "mhealthy5",
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Serving (85g)",
-          "Calories": "158",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 1g": "5%",
+          "Serving Size": "Serving (153g)",
+          "Calories": "382",
+          "Total Fat 28g": "42%",
+          "Saturated Fat 7g": "34%",
           "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 375mg": "25%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 0g": "1%",
-          "Sugars 0g": "0%",
-          "Protein 22g": "30%",
-          "Vitamin A": "1%",
-          "Vitamin C": "4%",
+          "Cholesterol 65mg": "22%",
+          "Sodium 338mg": "23%",
+          "Total Carbohydrate 9g": "3%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 7g": "14%",
+          "Protein 22g": "29%",
+          "Vitamin A": "0%",
+          "Vitamin C": "1%",
           "Calcium": "2%",
-          "Iron": "6%"
+          "Iron": "13%"
         }
       },
       {
