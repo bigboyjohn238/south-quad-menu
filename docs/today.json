@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-01",
-  "retrieved_at": "2026-12-01T06:45:42.152864-05:00",
+  "retrieved_at": "2026-12-01T07:15:50.196722-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -35,7 +35,7 @@
         }
       },
       {
-        "name": "Roasted Brussels Sprouts",
+        "name": "Spinach Saute",
         "station": "Toast",
         "allergens": [],
         "traits": [
@@ -45,21 +45,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Serving (85g)",
-          "Calories": "49",
-          "Total Fat 0g": "1%",
-          "Saturated Fat 0g": "0%",
+          "Serving Size": "1/2 Serving (43g)",
+          "Calories": "23",
+          "Total Fat 2g": "3%",
+          "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 21mg": "1%",
-          "Total Carbohydrate 8g": "3%",
-          "Dietary Fiber 3g": "14%",
-          "Sugars 2g": "3%",
-          "Protein 3g": "5%",
-          "Vitamin A": "4%",
-          "Vitamin C": "91%",
-          "Calcium": "2%",
-          "Iron": "5%"
+          "Sodium 85mg": "6%",
+          "Total Carbohydrate 1g": "1%",
+          "Dietary Fiber 1g": "3%",
+          "Sugars 0g": "0%",
+          "Protein 1g": "2%",
+          "Vitamin A": "74%",
+          "Vitamin C": "19%",
+          "Calcium": "4%",
+          "Iron": "6%"
         }
       },
       {
@@ -93,9 +93,11 @@
         }
       },
       {
-        "name": "Southern Style Potatoes",
+        "name": "Hash Browns",
         "station": "Toast",
-        "allergens": [],
+        "allergens": [
+          "soy"
+        ],
         "traits": [
           "glutenfree",
           "mhealthy3",
@@ -103,20 +105,20 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "124",
+          "Serving Size": "1/2 Cup (91g)",
+          "Calories": "92",
           "Total Fat 2g": "3%",
-          "Saturated Fat 1g": "2%",
+          "Saturated Fat 0g": "2%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 117mg": "8%",
-          "Total Carbohydrate 28g": "10%",
-          "Dietary Fiber 3g": "10%",
-          "Sugars 1g": "3%",
-          "Protein 3g": "3%",
+          "Sodium 138mg": "9%",
+          "Total Carbohydrate 17g": "6%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 0g": "0%",
+          "Protein 1g": "1%",
           "Vitamin A": "0%",
-          "Vitamin C": "30%",
-          "Calcium": "1%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
           "Iron": "2%"
         }
       },
@@ -273,10 +275,40 @@
         }
       },
       {
-        "name": "Powdered Sugar Donuts",
+        "name": "Cappuccino Muffin",
         "station": "MBakery",
         "allergens": [
           "eggs",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "kosher",
+          "mhealthy2",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Muffin (57g)",
+          "Calories": "204",
+          "Total Fat 9g": "13%",
+          "Saturated Fat 1g": "5%",
+          "Trans Fat 0g": "",
+          "Cholesterol 6mg": "2%",
+          "Sodium 54mg": "4%",
+          "Total Carbohydrate 30g": "11%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 16g": "32%",
+          "Protein 2g": "3%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Assorted Scones",
+        "station": "MBakery",
+        "allergens": [
           "milk",
           "soy",
           "wheat_barley_rye"
@@ -287,21 +319,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Donut (64g)",
-          "Calories": "269",
-          "Total Fat 15g": "22%",
-          "Saturated Fat 8g": "35%",
+          "Serving Size": "Scone (53g)",
+          "Calories": "195",
+          "Total Fat 9g": "13%",
+          "Saturated Fat 4g": "20%",
           "Trans Fat 0g": "",
-          "Cholesterol 15mg": "5%",
-          "Sodium 276mg": "18%",
-          "Total Carbohydrate 33g": "12%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 18g": "36%",
-          "Protein 3g": "4%",
+          "Cholesterol 0mg": "0%",
+          "Sodium 170mg": "11%",
+          "Total Carbohydrate 26g": "10%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 13g": "26%",
+          "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "2%",
-          "Iron": "6%"
+          "Calcium": "4%",
+          "Iron": "5%"
         }
       }
     ],
@@ -338,7 +370,7 @@
         }
       },
       {
-        "name": "Cream of Broccoli Soup",
+        "name": "Cream of Mushroom Soup",
         "station": "Soup",
         "allergens": [
           "milk",
@@ -351,20 +383,20 @@
         ],
         "nutrition": {
           "Serving Size": "8 oz Cup (227g)",
-          "Calories": "155",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 7g": "30%",
-          "Trans Fat 0g": "",
-          "Cholesterol 33mg": "11%",
-          "Sodium 586mg": "39%",
-          "Total Carbohydrate 12g": "4%",
+          "Calories": "201",
+          "Total Fat 13g": "19%",
+          "Saturated Fat 8g": "36%",
+          "Trans Fat 1g": "",
+          "Cholesterol 37mg": "12%",
+          "Sodium 460mg": "31%",
+          "Total Carbohydrate 16g": "6%",
           "Dietary Fiber 1g": "4%",
-          "Sugars 4g": "7%",
-          "Protein 3g": "5%",
-          "Vitamin A": "11%",
-          "Vitamin C": "20%",
-          "Calcium": "7%",
-          "Iron": "3%"
+          "Sugars 8g": "16%",
+          "Protein 7g": "9%",
+          "Vitamin A": "12%",
+          "Vitamin C": "4%",
+          "Calcium": "16%",
+          "Iron": "4%"
         }
       },
       {
@@ -1572,7 +1604,7 @@
         }
       },
       {
-        "name": "Cream of Broccoli Soup",
+        "name": "Cream of Mushroom Soup",
         "station": "Soup",
         "allergens": [
           "milk",
@@ -1585,20 +1617,20 @@
         ],
         "nutrition": {
           "Serving Size": "8 oz Cup (227g)",
-          "Calories": "155",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 7g": "30%",
-          "Trans Fat 0g": "",
-          "Cholesterol 33mg": "11%",
-          "Sodium 586mg": "39%",
-          "Total Carbohydrate 12g": "4%",
+          "Calories": "201",
+          "Total Fat 13g": "19%",
+          "Saturated Fat 8g": "36%",
+          "Trans Fat 1g": "",
+          "Cholesterol 37mg": "12%",
+          "Sodium 460mg": "31%",
+          "Total Carbohydrate 16g": "6%",
           "Dietary Fiber 1g": "4%",
-          "Sugars 4g": "7%",
-          "Protein 3g": "5%",
-          "Vitamin A": "11%",
-          "Vitamin C": "20%",
-          "Calcium": "7%",
-          "Iron": "3%"
+          "Sugars 8g": "16%",
+          "Protein 7g": "9%",
+          "Vitamin A": "12%",
+          "Vitamin C": "4%",
+          "Calcium": "16%",
+          "Iron": "4%"
         }
       },
       {

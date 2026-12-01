@@ -1,19 +1,19 @@
 # South Quad menu — 2026-12-01
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-01
-Retrieved: 2026-12-01T06:45:42.152864-05:00
+Retrieved: 2026-12-01T07:15:50.196722-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
-## Breakfast (10 items)
+## Breakfast (11 items)
 
 ### Hot Cereal
 - Oatmeal — listed allergens: oats | Serving Size: Cups (253g); Calories: 200; Total Fat 3g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 36g: 13%; Dietary Fiber 5g: 21%; Protein 7g: 9%
 
 ### Toast
-- Roasted Brussels Sprouts — Serving Size: 3 oz Serving (85g); Calories: 49; Total Fat 0g: 1%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 21mg: 1%; Total Carbohydrate 8g: 3%; Dietary Fiber 3g: 14%; Protein 3g: 5%
+- Spinach Saute — Serving Size: 1/2 Serving (43g); Calories: 23; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 85mg: 6%; Total Carbohydrate 1g: 1%; Dietary Fiber 1g: 3%; Protein 1g: 2%
 - Garden Scrambled Tofu — listed allergens: soy | Serving Size: 1/2 Cup (113g); Calories: 74; Total Fat 3g: 5%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 470mg: 31%; Total Carbohydrate 6g: 2%; Dietary Fiber 2g: 9%; Protein 7g: 9%
-- Southern Style Potatoes — Serving Size: 1/2 Cup (113g); Calories: 124; Total Fat 2g: 3%; Saturated Fat 1g: 2%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 28g: 10%; Dietary Fiber 3g: 10%; Protein 3g: 3%
+- Hash Browns — listed allergens: soy | Serving Size: 1/2 Cup (91g); Calories: 92; Total Fat 2g: 3%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 4%; Protein 1g: 1%
 - Scrambled Eggs — listed allergens: eggs, soy | Serving Size: 1/2 cup Serving (84g); Calories: 163; Total Fat 12g: 19%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 116mg: 8%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 11g: 15%
 - Turkey Sausage Links — listed allergens: beef, pork | Serving Size: 2 Links (51g); Calories: 71; Total Fat 3g: 5%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 260mg: 17%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 6g: 8%
 - Vegan Pancakes — listed allergens: soy, wheat_barley_rye | Serving Size: 2 Pancake (68g); Calories: 183; Total Fat 9g: 14%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 361mg: 24%; Total Carbohydrate 22g: 8%; Dietary Fiber 1g: 5%; Protein 5g: 6%
@@ -21,13 +21,14 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### MBakery
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
 - Apple Cinnamon Muffins — listed allergens: eggs, milk, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 181; Total Fat 9g: 13%; Saturated Fat 2g: 8%; Trans Fat 0g: ; Sodium 172mg: 11%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 3%; Protein 2g: 2%
-- Powdered Sugar Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (64g); Calories: 269; Total Fat 15g: 22%; Saturated Fat 8g: 35%; Trans Fat 0g: ; Sodium 276mg: 18%; Total Carbohydrate 33g: 12%; Dietary Fiber 1g: 3%; Protein 3g: 4%
+- Cappuccino Muffin — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (57g); Calories: 204; Total Fat 9g: 13%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 54mg: 4%; Total Carbohydrate 30g: 11%; Dietary Fiber 1g: 2%; Protein 2g: 3%
+- Assorted Scones — listed allergens: milk, soy, wheat_barley_rye | Serving Size: Scone (53g); Calories: 195; Total Fat 9g: 13%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 170mg: 11%; Total Carbohydrate 26g: 10%; Dietary Fiber 1g: 2%; Protein 2g: 3%
 
 ## Lunch (42 items)
 
 ### Soup
 - Black Bean & Sausage Soup — listed allergens: beef, milk, pork, wheat_barley_rye | Serving Size: 8 oz Serving (227g); Calories: 253; Total Fat 13g: 20%; Saturated Fat 7g: 32%; Trans Fat 0g: ; Sodium 421mg: 28%; Total Carbohydrate 26g: 9%; Dietary Fiber 5g: 21%; Protein 10g: 13%
-- Cream of Broccoli Soup — listed allergens: milk, wheat_barley_rye | Serving Size: 8 oz Cup (227g); Calories: 155; Total Fat 11g: 16%; Saturated Fat 7g: 30%; Trans Fat 0g: ; Sodium 586mg: 39%; Total Carbohydrate 12g: 4%; Dietary Fiber 1g: 4%; Protein 3g: 5%
+- Cream of Mushroom Soup — listed allergens: milk, wheat_barley_rye | Serving Size: 8 oz Cup (227g); Calories: 201; Total Fat 13g: 19%; Saturated Fat 8g: 36%; Trans Fat 1g: ; Sodium 460mg: 31%; Total Carbohydrate 16g: 6%; Dietary Fiber 1g: 4%; Protein 7g: 9%
 
 ### Signature Maize
 - Seafood & Andouille Jambalaya — listed allergens: fish, pork, shellfish, soy | Serving Size: 1/2 Cup (99g); Calories: 120; Total Fat 4g: 6%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 305mg: 20%; Total Carbohydrate 15g: 6%; Dietary Fiber 0g: 2%; Protein 6g: 8%
@@ -97,7 +98,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 
 ### Soup
 - Black Bean & Sausage Soup — listed allergens: beef, milk, pork, wheat_barley_rye | Serving Size: 8 oz Serving (227g); Calories: 253; Total Fat 13g: 20%; Saturated Fat 7g: 32%; Trans Fat 0g: ; Sodium 421mg: 28%; Total Carbohydrate 26g: 9%; Dietary Fiber 5g: 21%; Protein 10g: 13%
-- Cream of Broccoli Soup — listed allergens: milk, wheat_barley_rye | Serving Size: 8 oz Cup (227g); Calories: 155; Total Fat 11g: 16%; Saturated Fat 7g: 30%; Trans Fat 0g: ; Sodium 586mg: 39%; Total Carbohydrate 12g: 4%; Dietary Fiber 1g: 4%; Protein 3g: 5%
+- Cream of Mushroom Soup — listed allergens: milk, wheat_barley_rye | Serving Size: 8 oz Cup (227g); Calories: 201; Total Fat 13g: 19%; Saturated Fat 8g: 36%; Trans Fat 1g: ; Sodium 460mg: 31%; Total Carbohydrate 16g: 6%; Dietary Fiber 1g: 4%; Protein 7g: 9%
 
 ### Signature Maize
 - Baked Mostaccioli with Meat Sauce — listed allergens: beef, milk, wheat_barley_rye | Serving Size: 3 oz Serving (104g); Calories: 172; Total Fat 7g: 11%; Saturated Fat 3g: 15%; Trans Fat 0g: ; Sodium 357mg: 24%; Total Carbohydrate 18g: 6%; Dietary Fiber 2g: 7%; Protein 10g: 13%
