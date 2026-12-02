@@ -1,11 +1,11 @@
 # South Quad menu — 2026-12-02
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-02
-Retrieved: 2026-12-02T06:15:55.015372-05:00
+Retrieved: 2026-12-02T06:45:44.679444-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
-## Breakfast (10 items)
+## Breakfast (11 items)
 
 ### Hot Cereal
 - Oatmeal — listed allergens: oats | Serving Size: Cups (253g); Calories: 200; Total Fat 3g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 36g: 13%; Dietary Fiber 5g: 21%; Protein 7g: 9%
@@ -20,8 +20,9 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 
 ### MBakery
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
-- Cranberry Orange Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (57g); Calories: 163; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 145mg: 10%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
-- Assorted Mini Scones — listed allergens: milk, soy, wheat_barley_rye | Serving Size: Scone (27g); Calories: 97; Total Fat 4g: 7%; Saturated Fat 2g: 10%; Trans Fat 0g: ; Sodium 85mg: 6%; Total Carbohydrate 13g: 5%; Dietary Fiber 0g: 1%; Protein 1g: 2%
+- Chocolate Chocolate Chip Muffins — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 176; Total Fat 8g: 12%; Saturated Fat 2g: 10%; Trans Fat 0g: ; Sodium 172mg: 11%; Total Carbohydrate 24g: 9%; Dietary Fiber 1g: 4%; Protein 2g: 3%
+- Pumpkin Spice Cream Cheese Danish — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Danish (88g); Calories: 310; Total Fat 16g: 24%; Saturated Fat 10g: 45%; Trans Fat 0g: ; Sodium 330mg: 22%; Total Carbohydrate 36g: 13%; Dietary Fiber 1g: 4%; Protein 6g: 8%
+- Vanilla Icing — Serving Size: 1 oz Serving (28g); Calories: 101; Total Fat 1g: 2%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 0mg: 0%; Total Carbohydrate 23g: 8%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 
 ## Lunch (52 items)
 
