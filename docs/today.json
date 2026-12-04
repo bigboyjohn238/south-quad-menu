@@ -2,7 +2,7 @@
   "date": "2026-12-04",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-04",
-  "retrieved_at": "2026-12-04T07:16:03.319758-05:00",
+  "retrieved_at": "2026-12-04T07:45:46.656998-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -35,7 +35,7 @@
         }
       },
       {
-        "name": "Bok Choy",
+        "name": "Kale Saute",
         "station": "Toast",
         "allergens": [],
         "traits": [
@@ -45,21 +45,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (136g)",
-          "Calories": "16",
-          "Total Fat 0g": "0%",
-          "Saturated Fat 0g": "0%",
+          "Serving Size": "3 oz serving (85g)",
+          "Calories": "69",
+          "Total Fat 4g": "6%",
+          "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 46mg": "3%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 1g": "2%",
-          "Protein 2g": "3%",
-          "Vitamin A": "116%",
-          "Vitamin C": "59%",
-          "Calcium": "13%",
-          "Iron": "8%"
+          "Sodium 142mg": "9%",
+          "Total Carbohydrate 8g": "3%",
+          "Dietary Fiber 2g": "6%",
+          "Sugars 0g": "0%",
+          "Protein 3g": "3%",
+          "Vitamin A": "243%",
+          "Vitamin C": "158%",
+          "Calcium": "11%",
+          "Iron": "7%"
         }
       },
       {
@@ -272,42 +272,39 @@
         }
       },
       {
-        "name": "Cappuccino Chocolate Chip Muffins",
+        "name": "Cranberry Orange Muffins",
         "station": "MBakery",
         "allergens": [
           "eggs",
-          "milk",
-          "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy1",
+          "mhealthy2",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Muffin (54g)",
-          "Calories": "202",
-          "Total Fat 9g": "14%",
-          "Saturated Fat 3g": "12%",
+          "Serving Size": "Muffin (57g)",
+          "Calories": "163",
+          "Total Fat 7g": "11%",
+          "Saturated Fat 1g": "5%",
           "Trans Fat 0g": "",
-          "Cholesterol 18mg": "6%",
+          "Cholesterol 24mg": "8%",
           "Sodium 145mg": "10%",
-          "Total Carbohydrate 27g": "10%",
+          "Total Carbohydrate 23g": "8%",
           "Dietary Fiber 1g": "2%",
-          "Sugars 17g": "34%",
-          "Protein 2g": "3%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "0%",
-          "Iron": "0%"
+          "Sugars 14g": "27%",
+          "Protein 2g": "2%",
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "1%",
+          "Iron": "3%"
         }
       },
       {
-        "name": "Vanilla Iced Donuts",
+        "name": "Assorted Scones",
         "station": "MBakery",
         "allergens": [
-          "eggs",
           "milk",
           "soy",
           "wheat_barley_rye"
@@ -318,21 +315,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Donut (89g)",
-          "Calories": "364",
-          "Total Fat 20g": "30%",
-          "Saturated Fat 10g": "47%",
+          "Serving Size": "Scone (53g)",
+          "Calories": "195",
+          "Total Fat 9g": "13%",
+          "Saturated Fat 4g": "20%",
           "Trans Fat 0g": "",
-          "Cholesterol 20mg": "7%",
-          "Sodium 359mg": "24%",
-          "Total Carbohydrate 45g": "16%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 25g": "50%",
-          "Protein 4g": "5%",
+          "Cholesterol 0mg": "0%",
+          "Sodium 170mg": "11%",
+          "Total Carbohydrate 26g": "10%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 13g": "26%",
+          "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "3%",
-          "Iron": "7%"
+          "Calcium": "4%",
+          "Iron": "5%"
         }
       }
     ],
