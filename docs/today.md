@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-05
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-05
-Retrieved: 2026-12-05T12:54:54.616942-05:00
+Retrieved: 2026-12-05T16:16:44.967837-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -45,8 +45,8 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Sauteed Green Beans — Serving Size: 6 oz Serving (170g); Calories: 80; Total Fat 3g: 5%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 84mg: 6%; Total Carbohydrate 12g: 4%; Dietary Fiber 5g: 20%; Protein 3g: 4%
 
 ### Halal
-- Halal Chicken Tikka Masala — listed allergens: milk | Serving Size: 4 oz (113g); Calories: 249; Total Fat 21g: 31%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 340mg: 23%; Total Carbohydrate 3g: 1%; Dietary Fiber 1g: 3%; Protein 15g: 20%
 - Brown Rice — Serving Size: 1/2 Cup (93g); Calories: 163; Total Fat 1g: 2%; Saturated Fat 0g: 1%; Trans Fat: ; Sodium 3mg: 0%; Total Carbohydrate 34g: 12%; Dietary Fiber 2g: 6%; Protein 4g: 5%
+- Shrimp Esquites — listed allergens: eggs, shellfish | Serving Size: 4 oz Serving (113g); Calories: 128; Total Fat 5g: 8%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 323mg: 22%; Total Carbohydrate 13g: 5%; Dietary Fiber 2g: 7%; Protein 7g: 9%
 - Steamed Broccoli — Serving Size: 1/2 Cup (113g); Calories: 37; Total Fat 0g: 1%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 36mg: 2%; Total Carbohydrate 7g: 3%; Dietary Fiber 3g: 11%; Protein 3g: 4%
 - Garlic Naan Bread — listed allergens: milk, wheat_barley_rye | Serving Size: Serving (87g); Calories: 366; Total Fat 24g: 37%; Saturated Fat 13g: 60%; Trans Fat 1g: ; Sodium 497mg: 33%; Total Carbohydrate 32g: 12%; Dietary Fiber 1g: 5%; Protein 6g: 8%
 
@@ -101,7 +101,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Mushroom Ramen — listed allergens: wheat_barley_rye | Serving Size: 6 oz serving (170g); Calories: 108; Total Fat 1g: 1%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 633mg: 42%; Total Carbohydrate 23g: 8%; Dietary Fiber 2g: 10%; Protein 5g: 6%
 - Kale Saute — Serving Size: 3 oz serving (85g); Calories: 69; Total Fat 4g: 6%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 142mg: 9%; Total Carbohydrate 8g: 3%; Dietary Fiber 2g: 6%; Protein 3g: 3%
 - Crispy Veggie Patty on White Bun — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: Sandwich (106g); Calories: 244; Total Fat 9g: 13%; Saturated Fat 1g: 7%; Trans Fat 0g: ; Sodium 465mg: 31%; Total Carbohydrate 35g: 13%; Dietary Fiber 4g: 15%; Protein 9g: 12%
-- UNIT CHOICE MEAL
+- Green Beans — Serving Size: 1/2 Cup (113g); Calories: 19; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 132mg: 9%; Total Carbohydrate 4g: 1%; Dietary Fiber 2g: 8%; Protein 1g: 1%
 
 ### Halal
 - Halal Beef Nachos — listed allergens: beef, milk | Serving Size: 6 oz Serving (163g); Calories: 512; Total Fat 28g: 43%; Saturated Fat 8g: 35%; Trans Fat 1g: ; Sodium 808mg: 54%; Total Carbohydrate 51g: 19%; Dietary Fiber 5g: 20%; Protein 15g: 20%
@@ -122,7 +122,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### Wild Fire Maize
 - Detroit Coney Island Hot Dog — listed allergens: beef, milk, sesame-seed, soy, wheat_barley_rye | Serving Size: Hot Dog (150g); Calories: 362; Total Fat 20g: 30%; Saturated Fat 8g: 36%; Trans Fat 0g: ; Sodium 1077mg: 72%; Total Carbohydrate 30g: 11%; Dietary Fiber 2g: 8%; Protein 15g: 20%
 - Turkey Burger on White Bun — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: Burger (165g); Calories: 264; Total Fat 11g: 16%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 717mg: 48%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 3%; Protein 23g: 31%
-- Sweet Potato Fries — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (78g); Calories: 210; Total Fat 13g: 19%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 227mg: 15%; Total Carbohydrate 24g: 9%; Dietary Fiber 1g: 4%; Protein 1g: 1%
+- French Fries — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (113g); Calories: 186; Total Fat 10g: 15%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 470mg: 31%; Total Carbohydrate 25g: 9%; Dietary Fiber 1g: 5%; Protein 1g: 2%
 
 ### Two Oceans
 - No Service at this Time
