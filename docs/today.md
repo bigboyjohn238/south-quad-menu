@@ -1,11 +1,11 @@
 # South Quad menu — 2026-12-06
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-06
-Retrieved: 2026-12-06T07:45:46.009228-05:00
+Retrieved: 2026-12-06T12:49:16.497623-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
-## Breakfast (9 items)
+## Breakfast (10 items)
 
 ### Hot Cereal
 - Oatmeal — listed allergens: oats | Serving Size: Cups (253g); Calories: 200; Total Fat 3g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 36g: 13%; Dietary Fiber 5g: 21%; Protein 7g: 9%
@@ -16,13 +16,14 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Potato Tots — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (85g); Calories: 149; Total Fat 9g: 14%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 382mg: 25%; Total Carbohydrate 16g: 6%; Dietary Fiber 1g: 4%; Protein 1g: 1%
 - Scrambled Eggs — listed allergens: eggs, soy | Serving Size: 1/2 cup Serving (84g); Calories: 163; Total Fat 12g: 19%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 116mg: 8%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 11g: 15%
 - Bacon — listed allergens: pork | Serving Size: 4 Slices (41g); Calories: 204; Total Fat 18g: 27%; Saturated Fat 6g: 29%; Trans Fat 0g: ; Sodium 638mg: 43%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 13g: 17%
-- Chocolate Chip Pancakes — listed allergens: milk, oats, soy, wheat_barley_rye | Serving Size: Pancake (45g); Calories: 83; Total Fat 2g: 2%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 278mg: 19%; Total Carbohydrate 16g: 6%; Dietary Fiber 1g: 2%; Protein 2g: 2%
+- Butterscotch Chip Pancakes — listed allergens: milk, oats, soy, wheat_barley_rye | Serving Size: Pancake (45g); Calories: 85; Total Fat 1g: 2%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 283mg: 19%; Total Carbohydrate 16g: 6%; Dietary Fiber 0g: 1%; Protein 2g: 2%
 
 ### MBakery
+- Apple Cinnamon Muffins — listed allergens: eggs, milk, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 181; Total Fat 9g: 13%; Saturated Fat 2g: 8%; Trans Fat 0g: ; Sodium 172mg: 11%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 3%; Protein 2g: 2%
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
 - Iced Chocolate Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (73g); Calories: 299; Total Fat 16g: 24%; Saturated Fat 8g: 38%; Trans Fat 0g: ; Sodium 276mg: 18%; Total Carbohydrate 37g: 13%; Dietary Fiber 1g: 3%; Protein 3g: 4%
 
-## Brunch (45 items)
+## Brunch (48 items)
 
 ### Hot Cereal
 - Oatmeal — listed allergens: oats | Serving Size: Cups (253g); Calories: 200; Total Fat 3g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 36g: 13%; Dietary Fiber 5g: 21%; Protein 7g: 9%
@@ -33,7 +34,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Potato Tots — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (85g); Calories: 149; Total Fat 9g: 14%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 382mg: 25%; Total Carbohydrate 16g: 6%; Dietary Fiber 1g: 4%; Protein 1g: 1%
 - Scrambled Eggs — listed allergens: eggs, soy | Serving Size: 1/2 cup Serving (84g); Calories: 163; Total Fat 12g: 19%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 116mg: 8%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 11g: 15%
 - Bacon — listed allergens: pork | Serving Size: 2 Slices (20g); Calories: 102; Total Fat 9g: 14%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 319mg: 21%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 6g: 9%
-- Chocolate Chip Pancakes — listed allergens: milk, oats, soy, wheat_barley_rye | Serving Size: Pancake (45g); Calories: 83; Total Fat 2g: 2%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 278mg: 19%; Total Carbohydrate 16g: 6%; Dietary Fiber 1g: 2%; Protein 2g: 2%
+- Butterscotch Chip Pancakes — listed allergens: milk, oats, soy, wheat_barley_rye | Serving Size: Pancake (45g); Calories: 85; Total Fat 1g: 2%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 283mg: 19%; Total Carbohydrate 16g: 6%; Dietary Fiber 0g: 1%; Protein 2g: 2%
 
 ### Signature Maize
 - No Service at this Time
@@ -42,8 +43,8 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Chickpea Lettuce Wrap — listed allergens: alcohol, sesame-seed | Serving Size: Wrap (203g); Calories: 156; Total Fat 8g: 12%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 492mg: 33%; Total Carbohydrate 13g: 5%; Dietary Fiber 4g: 16%; Protein 6g: 8%
 - Arugula Salad — listed allergens: alcohol | Serving Size: 4 oz. (113g); Calories: 101; Total Fat 7g: 10%; Saturated Fat 1g: 2%; Trans Fat 0g: ; Sodium 66mg: 4%; Total Carbohydrate 7g: 2%; Dietary Fiber 0g: 1%; Protein 0g: 0%
 - Lemon Vinaigrette — Serving Size: 2 oz Serving (57g); Calories: 286; Total Fat 32g: 49%; Saturated Fat 2g: 11%; Trans Fat 0g: ; Sodium 45mg: 3%; Total Carbohydrate 2g: 1%; Dietary Fiber 0g: 0%; Protein 0g: 0%
-- Sweet Potato Quinoa Burger on White Bun — listed allergens: oats, sesame-seed, soy, wheat_barley_rye | Serving Size: Burger (148g); Calories: 224; Total Fat 4g: 6%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 506mg: 34%; Total Carbohydrate 41g: 15%; Dietary Fiber 6g: 23%; Protein 7g: 9%
-- Bok Choy — Serving Size: 1/2 Cup (136g); Calories: 16; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 46mg: 3%; Total Carbohydrate 2g: 1%; Dietary Fiber 1g: 5%; Protein 2g: 3%
+- Black Bean Burger w/ White Bun — listed allergens: eggs, milk, sesame-seed, soy, wheat_barley_rye | Serving Size: Sandwich (145g); Calories: 255; Total Fat 7g: 11%; Saturated Fat 2g: 7%; Trans Fat 0g: ; Sodium 540mg: 36%; Total Carbohydrate 35g: 13%; Dietary Fiber 7g: 26%; Protein 16g: 21%
+- Carrot Coins — Serving Size: 1/2 Cup (113g); Calories: 47; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 57mg: 4%; Total Carbohydrate 10g: 4%; Dietary Fiber 3g: 14%; Protein 1g: 2%
 - Sunshine Quinoa Salad — Serving Size: 4 oz Serving (113g); Calories: 105; Total Fat 5g: 8%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 287mg: 19%; Total Carbohydrate 13g: 5%; Dietary Fiber 2g: 7%; Protein 2g: 3%
 
 ### Halal
@@ -73,7 +74,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 
 ### Kosher
 - Vegetable Soup with Basil — Serving Size: Cups (247g); Calories: 38; Total Fat 1g: 1%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 322mg: 21%; Total Carbohydrate 7g: 3%; Dietary Fiber 2g: 7%; Protein 1g: 1%
-- Apple Cinnamon Oatmeal — listed allergens: oats | Serving Size: Cups (254g); Calories: 259; Total Fat 3g: 4%; Saturated Fat 1g: 2%; Trans Fat 0g: ; Sodium 89mg: 6%; Total Carbohydrate 56g: 20%; Dietary Fiber 4g: 18%; Protein 5g: 6%
+- Brown Sugar Oatmeal — listed allergens: oats | Serving Size: Cups (253g); Calories: 255; Total Fat 4g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 0mg: 0%; Total Carbohydrate 52g: 19%; Dietary Fiber 5g: 19%; Protein 6g: 8%
 - Double Chocolate Muffin — listed allergens: eggs, soy, wheat_barley_rye | Serving Size: Muffin (57g); Calories: 214; Total Fat 9g: 14%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 147mg: 10%; Total Carbohydrate 30g: 11%; Dietary Fiber 1g: 3%; Protein 2g: 3%
 - Seasoned Green Beans — Serving Size: 1/2 Cup (113g); Calories: 50; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 267mg: 18%; Total Carbohydrate 8g: 3%; Dietary Fiber 3g: 12%; Protein 2g: 3%
 - Scrambled Tofu — listed allergens: soy | Serving Size: 1/2 Cup (113g); Calories: 157; Total Fat 10g: 15%; Saturated Fat 2g: 9%; Trans Fat 0g: ; Sodium 231mg: 15%; Total Carbohydrate 4g: 1%; Dietary Fiber 2g: 9%; Protein 13g: 18%
@@ -83,7 +84,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Fresh Fruit Cup — Serving Size: 1/2 Cup (113g); Calories: 177; Total Fat 1g: 1%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 40mg: 3%; Total Carbohydrate 43g: 16%; Dietary Fiber 4g: 17%; Protein 3g: 4%
 
 ### Breads and Rolls
-- Sweet Dinner Roll — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Roll (43g); Calories: 110; Total Fat 2g: 3%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 78mg: 5%; Total Carbohydrate 19g: 7%; Dietary Fiber 1g: 3%; Protein 4g: 5%
+- Italian Sandwich Loaf — listed allergens: eggs, milk, sesame-seed, soy, wheat_barley_rye | Serving Size: Slice (17g); Calories: 39; Total Fat 0g: 1%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 80mg: 5%; Total Carbohydrate 8g: 3%; Dietary Fiber 0g: 1%; Protein 1g: 2%
 - Whipped Butter — listed allergens: milk | Serving Size: Tablespoon (14g); Calories: 102; Total Fat 12g: 17%; Saturated Fat 7g: 33%; Trans Fat 1g: ; Sodium 0mg: 0%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 - Whipped Margarine — listed allergens: soy | Serving Size: Tablespoon (9g); Calories: 67; Total Fat 7g: 11%; Saturated Fat 3g: 15%; Trans Fat 0g: ; Sodium 74mg: 5%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 
@@ -91,6 +92,9 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Sandwiches Made to Order
 
 ### MBakery
+- White Chocolate Macadamia Nut Cookies — listed allergens: eggs, milk, peanuts, soy, tree-nuts, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 162; Total Fat 8g: 12%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 20g: 7%; Dietary Fiber 0g: 0%; Protein 2g: 3%
+- Sugar Cookies — listed allergens: eggs, milk, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 162; Total Fat 8g: 12%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 137mg: 9%; Total Carbohydrate 19g: 7%; Dietary Fiber 0g: 0%; Protein 2g: 3%
+- Apple Cinnamon Muffins — listed allergens: eggs, milk, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 181; Total Fat 9g: 13%; Saturated Fat 2g: 8%; Trans Fat 0g: ; Sodium 172mg: 11%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 3%; Protein 2g: 2%
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
 - Iced Chocolate Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (73g); Calories: 299; Total Fat 16g: 24%; Saturated Fat 8g: 38%; Trans Fat 0g: ; Sodium 276mg: 18%; Total Carbohydrate 37g: 13%; Dietary Fiber 1g: 3%; Protein 3g: 4%
 - Chocolate Chunk Cookies — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 152; Total Fat 7g: 11%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 21g: 8%; Dietary Fiber 1g: 4%; Protein 2g: 3%
