@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-07",
-  "retrieved_at": "2026-12-07T06:16:05.057329-05:00",
+  "retrieved_at": "2026-12-07T06:46:13.811299-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -35,31 +35,31 @@
         }
       },
       {
-        "name": "Zucchini and Summer Squash",
+        "name": "Carrot Coins",
         "station": "Toast",
         "allergens": [],
         "traits": [
           "glutenfree",
-          "mhealthy3",
+          "mhealthy5",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "3 oz serving (85g)",
-          "Calories": "41",
-          "Total Fat 3g": "5%",
-          "Saturated Fat 0g": "1%",
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "47",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 64mg": "4%",
-          "Total Carbohydrate 3g": "1%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 2g": "4%",
-          "Protein 1g": "1%",
-          "Vitamin A": "5%",
-          "Vitamin C": "25%",
-          "Calcium": "1%",
-          "Iron": "2%"
+          "Sodium 57mg": "4%",
+          "Total Carbohydrate 10g": "4%",
+          "Dietary Fiber 3g": "14%",
+          "Sugars 6g": "11%",
+          "Protein 1g": "2%",
+          "Vitamin A": "37%",
+          "Vitamin C": "8%",
+          "Calcium": "2%",
+          "Iron": "0%"
         }
       },
       {
@@ -241,38 +241,39 @@
         }
       },
       {
-        "name": "Apple Cinnamon Muffins",
+        "name": "Cappuccino Chocolate Chunk Muffin",
         "station": "MBakery",
         "allergens": [
           "eggs",
           "milk",
+          "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy2",
+          "mhealthy1",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Muffin (54g)",
-          "Calories": "181",
-          "Total Fat 9g": "13%",
-          "Saturated Fat 2g": "8%",
+          "Serving Size": "Muffin (142g)",
+          "Calories": "588",
+          "Total Fat 28g": "42%",
+          "Saturated Fat 8g": "35%",
           "Trans Fat 0g": "",
-          "Cholesterol 22mg": "7%",
-          "Sodium 172mg": "11%",
-          "Total Carbohydrate 23g": "8%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 12g": "24%",
-          "Protein 2g": "2%",
+          "Cholesterol 52mg": "17%",
+          "Sodium 424mg": "28%",
+          "Total Carbohydrate 78g": "28%",
+          "Dietary Fiber 2g": "6%",
+          "Sugars 49g": "98%",
+          "Protein 6g": "8%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "0%",
-          "Iron": "3%"
+          "Iron": "0%"
         }
       },
       {
-        "name": "Vanilla Glazed Donuts",
+        "name": "Honey Glazed Donuts",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -287,15 +288,15 @@
         ],
         "nutrition": {
           "Serving Size": "Donut (82g)",
-          "Calories": "309",
-          "Total Fat 16g": "24%",
-          "Saturated Fat 8g": "35%",
+          "Calories": "301",
+          "Total Fat 15g": "22%",
+          "Saturated Fat 7g": "33%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
           "Sodium 269mg": "18%",
           "Total Carbohydrate 41g": "15%",
           "Dietary Fiber 1g": "4%",
-          "Sugars 20g": "40%",
+          "Sugars 20g": "39%",
           "Protein 4g": "6%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
