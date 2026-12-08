@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-07",
-  "retrieved_at": "2026-12-07T17:46:05.108848-05:00",
+  "retrieved_at": "2026-12-07T21:57:51.974545-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -1970,34 +1970,34 @@
         }
       },
       {
-        "name": "Risotto with Green Peas",
+        "name": "Orzo with Spinach and Parmesan",
         "station": "Signature Maize",
         "allergens": [
           "milk",
-          "soy"
+          "soy",
+          "wheat_barley_rye"
         ],
         "traits": [
-          "glutenfree",
-          "mhealthy1",
+          "mhealthy4",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (128g)",
-          "Calories": "206",
-          "Total Fat 9g": "14%",
-          "Saturated Fat 4g": "19%",
+          "Serving Size": "1/2 Cup (85g)",
+          "Calories": "140",
+          "Total Fat 2g": "3%",
+          "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
-          "Cholesterol 19mg": "6%",
-          "Sodium 577mg": "38%",
-          "Total Carbohydrate 26g": "10%",
-          "Dietary Fiber 0g": "1%",
-          "Sugars 1g": "2%",
-          "Protein 3g": "4%",
+          "Cholesterol 1mg": "0%",
+          "Sodium 217mg": "14%",
+          "Total Carbohydrate 25g": "9%",
+          "Dietary Fiber 1g": "5%",
+          "Sugars 1g": "3%",
+          "Protein 5g": "7%",
           "Vitamin A": "1%",
-          "Vitamin C": "0%",
-          "Calcium": "3%",
-          "Iron": "2%"
+          "Vitamin C": "1%",
+          "Calcium": "2%",
+          "Iron": "6%"
         }
       },
       {
@@ -2204,31 +2204,31 @@
         }
       },
       {
-        "name": "Herb Grilled Halal Chicken Breast",
+        "name": "Lebanese Chicken",
         "station": "Halal",
         "allergens": [],
         "traits": [
           "glutenfree",
           "halal",
           "mhealthy5",
-          "carbonlow"
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Piece (85g)",
-          "Calories": "133",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 0g": "2%",
+          "Serving Size": "Piece (159g)",
+          "Calories": "250",
+          "Total Fat 15g": "23%",
+          "Saturated Fat 4g": "18%",
           "Trans Fat 0g": "",
-          "Cholesterol 49mg": "16%",
-          "Sodium 346mg": "23%",
-          "Total Carbohydrate 0g": "0%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 0g": "0%",
-          "Protein 17g": "22%",
+          "Cholesterol 0mg": "0%",
+          "Sodium 360mg": "24%",
+          "Total Carbohydrate 8g": "3%",
+          "Dietary Fiber 1g": "3%",
+          "Sugars 6g": "11%",
+          "Protein 22g": "29%",
           "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "0%",
-          "Iron": "4%"
+          "Vitamin C": "8%",
+          "Calcium": "4%",
+          "Iron": "8%"
         }
       },
       {
@@ -2312,6 +2312,34 @@
           "Vitamin A": "10%",
           "Vitamin C": "14%",
           "Calcium": "1%",
+          "Iron": "2%"
+        }
+      },
+      {
+        "name": "Green Beans",
+        "station": "Halal",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "19",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 132mg": "9%",
+          "Total Carbohydrate 4g": "1%",
+          "Dietary Fiber 2g": "8%",
+          "Sugars 2g": "4%",
+          "Protein 1g": "1%",
+          "Vitamin A": "%",
+          "Vitamin C": "5%",
+          "Calcium": "3%",
           "Iron": "2%"
         }
       },
@@ -2567,33 +2595,32 @@
         }
       },
       {
-        "name": "Seasoned Curly Fries",
+        "name": "Criss Cross Fries",
         "station": "Wild Fire Maize",
         "allergens": [
-          "item-is-deep-fried",
-          "wheat_barley_rye"
+          "item-is-deep-fried"
         ],
         "traits": [
-          "mhealthy1",
+          "mhealthy2",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
           "Serving Size": "1/2 Cup (113g)",
-          "Calories": "297",
-          "Total Fat 22g": "33%",
-          "Saturated Fat 2g": "10%",
-          "Trans Fat 0g": "",
+          "Calories": "159",
+          "Total Fat 7g": "10%",
+          "Saturated Fat 1g": "3%",
+          "Trans Fat 2g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 480mg": "32%",
-          "Total Carbohydrate 27g": "10%",
+          "Sodium 27mg": "2%",
+          "Total Carbohydrate 23g": "8%",
           "Dietary Fiber 1g": "5%",
           "Sugars 1g": "3%",
-          "Protein 3g": "4%",
+          "Protein 1g": "2%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "1%",
-          "Iron": "3%"
+          "Iron": "2%"
         }
       },
       {
@@ -2685,37 +2712,35 @@
         }
       },
       {
-        "name": "Herb Baked Chicken Thighs",
+        "name": "Italian Chicken Drumsticks",
         "station": "Kosher",
-        "allergens": [
-          "alcohol"
-        ],
+        "allergens": [],
         "traits": [
           "glutenfree",
           "kosher",
-          "mhealthy3",
+          "mhealthy5",
           "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "4 oz Serving (99g)",
-          "Calories": "4014",
-          "Total Fat 12g": "18%",
-          "Saturated Fat 3g": "12%",
+          "Serving Size": "2 Drumsticks (113g)",
+          "Calories": "211",
+          "Total Fat 15g": "22%",
+          "Saturated Fat 3g": "13%",
           "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 27942mg": "1863%",
-          "Total Carbohydrate 153g": "56%",
+          "Cholesterol 99mg": "33%",
+          "Sodium 242mg": "16%",
+          "Total Carbohydrate 0g": "0%",
           "Dietary Fiber 0g": "0%",
           "Sugars 0g": "0%",
-          "Protein 22g": "30%",
-          "Vitamin A": "0%",
+          "Protein 19g": "25%",
+          "Vitamin A": "1%",
           "Vitamin C": "1%",
           "Calcium": "1%",
-          "Iron": "5%"
+          "Iron": "4%"
         }
       },
       {
-        "name": "Basil Garlic Tofu",
+        "name": "Blackened Tofu",
         "station": "Kosher",
         "allergens": [
           "soy"
@@ -2728,54 +2753,25 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "246",
-          "Total Fat 21g": "31%",
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "193",
+          "Total Fat 14g": "20%",
           "Saturated Fat 3g": "12%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 268mg": "18%",
+          "Sodium 99mg": "7%",
           "Total Carbohydrate 3g": "1%",
-          "Dietary Fiber 2g": "9%",
+          "Dietary Fiber 3g": "10%",
           "Sugars 0g": "0%",
-          "Protein 14g": "19%",
-          "Vitamin A": "6%",
-          "Vitamin C": "2%",
+          "Protein 16g": "21%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
           "Calcium": "11%",
           "Iron": "11%"
         }
       },
       {
-        "name": "Roasted Yukon Potatoes",
-        "station": "Kosher",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "kosher",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "4 oz Serving (113g)",
-          "Calories": "169",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 1g": "2%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 110mg": "7%",
-          "Total Carbohydrate 23g": "9%",
-          "Dietary Fiber 2g": "8%",
-          "Sugars 3g": "5%",
-          "Protein 2g": "3%",
-          "Vitamin A": "3%",
-          "Vitamin C": "29%",
-          "Calcium": "0%",
-          "Iron": "1%"
-        }
-      },
-      {
-        "name": "Zucchini & Summer Squash",
+        "name": "Rice Pilaf",
         "station": "Kosher",
         "allergens": [],
         "traits": [
@@ -2787,20 +2783,20 @@
         ],
         "nutrition": {
           "Serving Size": "1/2 Cup (113g)",
-          "Calories": "19",
-          "Total Fat 0g": "0%",
+          "Calories": "119",
+          "Total Fat 2g": "2%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 6mg": "0%",
-          "Total Carbohydrate 4g": "1%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 3g": "5%",
-          "Protein 1g": "2%",
-          "Vitamin A": "6%",
-          "Vitamin C": "33%",
-          "Calcium": "2%",
-          "Iron": "2%"
+          "Sodium 3mg": "0%",
+          "Total Carbohydrate 23g": "8%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 0g": "0%",
+          "Protein 3g": "3%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
+          "Iron": "5%"
         }
       },
       {

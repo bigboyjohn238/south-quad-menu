@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-07
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-07
-Retrieved: 2026-12-07T17:46:05.108848-05:00
+Retrieved: 2026-12-07T21:57:51.974545-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -114,7 +114,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 
 ### Signature Maize
 - Blackened Catfish — listed allergens: fish, soy | Serving Size: 3 oz Piece (85g); Calories: 138; Total Fat 9g: 14%; Saturated Fat 3g: 13%; Trans Fat 0g: ; Sodium 514mg: 34%; Total Carbohydrate 1g: 0%; Dietary Fiber 0g: 1%; Protein 13g: 18%
-- Risotto with Green Peas — listed allergens: milk, soy | Serving Size: 1/2 Cup (128g); Calories: 206; Total Fat 9g: 14%; Saturated Fat 4g: 19%; Trans Fat 0g: ; Sodium 577mg: 38%; Total Carbohydrate 26g: 10%; Dietary Fiber 0g: 1%; Protein 3g: 4%
+- Orzo with Spinach and Parmesan — listed allergens: milk, soy, wheat_barley_rye | Serving Size: 1/2 Cup (85g); Calories: 140; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 217mg: 14%; Total Carbohydrate 25g: 9%; Dietary Fiber 1g: 5%; Protein 5g: 7%
 - Kale Saute — Serving Size: 3 oz serving (85g); Calories: 69; Total Fat 4g: 6%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 142mg: 9%; Total Carbohydrate 8g: 3%; Dietary Fiber 2g: 6%; Protein 3g: 3%
 
 ### 24 Carrots
@@ -126,10 +126,11 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Sunshine Quinoa Salad — Serving Size: 4 oz Serving (113g); Calories: 105; Total Fat 5g: 8%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 287mg: 19%; Total Carbohydrate 13g: 5%; Dietary Fiber 2g: 7%; Protein 2g: 3%
 
 ### Halal
-- Herb Grilled Halal Chicken Breast — Serving Size: 3 oz Piece (85g); Calories: 133; Total Fat 7g: 11%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 346mg: 23%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 17g: 22%
+- Lebanese Chicken — Serving Size: Piece (159g); Calories: 250; Total Fat 15g: 23%; Saturated Fat 4g: 18%; Trans Fat 0g: ; Sodium 360mg: 24%; Total Carbohydrate 8g: 3%; Dietary Fiber 1g: 3%; Protein 22g: 29%
 - Long Grain Rice — Serving Size: 1/2 Cup (74g); Calories: 111; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 333mg: 22%; Total Carbohydrate 24g: 9%; Dietary Fiber 0g: 0%; Protein 3g: 3%
 - Roasted Butternut Squash — Serving Size: 3 oz Serving (85g); Calories: 52; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 19mg: 1%; Total Carbohydrate 13g: 5%; Dietary Fiber 1g: 5%; Protein 2g: 2%
 - Gremolata Pesto — Serving Size: 1 oz Serving (24g); Calories: 139; Total Fat 16g: 24%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 128mg: 9%; Total Carbohydrate 1g: 0%; Dietary Fiber 0g: 1%; Protein 0g: 0%
+- Green Beans — Serving Size: 1/2 Cup (113g); Calories: 19; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 132mg: 9%; Total Carbohydrate 4g: 1%; Dietary Fiber 2g: 8%; Protein 1g: 1%
 
 ### Vita
 - Gemelli Pasta — listed allergens: wheat_barley_rye | Serving Size: 3 oz Serving (59g); Calories: 92; Total Fat 0g: 1%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 0mg: 0%; Total Carbohydrate 19g: 7%; Dietary Fiber 2g: 6%; Protein 3g: 5%
@@ -147,7 +148,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### Wild Fire Maize
 - Chicken Breast Sandwich on White Bun — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: Sandwich (120g); Calories: 181; Total Fat 4g: 6%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 243mg: 16%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 3%; Protein 18g: 24%
 - Turkey Burger on White Bun — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: Burger (165g); Calories: 264; Total Fat 11g: 16%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 717mg: 48%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 3%; Protein 23g: 31%
-- Seasoned Curly Fries — listed allergens: item-is-deep-fried, wheat_barley_rye | Serving Size: 1/2 Cup (113g); Calories: 297; Total Fat 22g: 33%; Saturated Fat 2g: 10%; Trans Fat 0g: ; Sodium 480mg: 32%; Total Carbohydrate 27g: 10%; Dietary Fiber 1g: 5%; Protein 3g: 4%
+- Criss Cross Fries — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (113g); Calories: 159; Total Fat 7g: 10%; Saturated Fat 1g: 3%; Trans Fat 2g: ; Sodium 27mg: 2%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 5%; Protein 1g: 2%
 
 ### Two Oceans
 - Chicken Vietnamese Chili Stir Fry — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: 1/2 Cup (119g); Calories: 106; Total Fat 4g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 691mg: 46%; Total Carbohydrate 8g: 3%; Dietary Fiber 1g: 4%; Protein 11g: 14%
@@ -155,10 +156,9 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 
 ### Kosher
 - Tomato Rice Soup — listed allergens: wheat_barley_rye | Serving Size: Cups (247g); Calories: 92; Total Fat 2g: 3%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 17g: 6%; Dietary Fiber 2g: 8%; Protein 3g: 4%
-- Herb Baked Chicken Thighs — listed allergens: alcohol | Serving Size: 4 oz Serving (99g); Calories: 4014; Total Fat 12g: 18%; Saturated Fat 3g: 12%; Trans Fat 0g: ; Sodium 27942mg: 1863%; Total Carbohydrate 153g: 56%; Dietary Fiber 0g: 0%; Protein 22g: 30%
-- Basil Garlic Tofu — listed allergens: soy | Serving Size: 1/2 Cup (113g); Calories: 246; Total Fat 21g: 31%; Saturated Fat 3g: 12%; Trans Fat 0g: ; Sodium 268mg: 18%; Total Carbohydrate 3g: 1%; Dietary Fiber 2g: 9%; Protein 14g: 19%
-- Roasted Yukon Potatoes — Serving Size: 4 oz Serving (113g); Calories: 169; Total Fat 7g: 11%; Saturated Fat 1g: 2%; Trans Fat 0g: ; Sodium 110mg: 7%; Total Carbohydrate 23g: 9%; Dietary Fiber 2g: 8%; Protein 2g: 3%
-- Zucchini & Summer Squash — Serving Size: 1/2 Cup (113g); Calories: 19; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 6mg: 0%; Total Carbohydrate 4g: 1%; Dietary Fiber 1g: 5%; Protein 1g: 2%
+- Italian Chicken Drumsticks — Serving Size: 2 Drumsticks (113g); Calories: 211; Total Fat 15g: 22%; Saturated Fat 3g: 13%; Trans Fat 0g: ; Sodium 242mg: 16%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 19g: 25%
+- Blackened Tofu — listed allergens: soy | Serving Size: 3 oz Serving (85g); Calories: 193; Total Fat 14g: 20%; Saturated Fat 3g: 12%; Trans Fat 0g: ; Sodium 99mg: 7%; Total Carbohydrate 3g: 1%; Dietary Fiber 3g: 10%; Protein 16g: 21%
+- Rice Pilaf — Serving Size: 1/2 Cup (113g); Calories: 119; Total Fat 2g: 2%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 23g: 8%; Dietary Fiber 0g: 0%; Protein 3g: 3%
 - Romaine Salad — Serving Size: Serving (57g); Calories: 15; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 10mg: 1%; Total Carbohydrate 3g: 1%; Dietary Fiber 1g: 4%; Protein 1g: 1%
 - Fresh Fruit Cup — Serving Size: 1/2 Cup (113g); Calories: 177; Total Fat 1g: 1%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 40mg: 3%; Total Carbohydrate 43g: 16%; Dietary Fiber 4g: 17%; Protein 3g: 4%
 
