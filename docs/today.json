@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-09",
-  "retrieved_at": "2026-12-09T05:45:45.153825-05:00",
+  "retrieved_at": "2026-12-09T06:15:48.373802-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -275,7 +275,7 @@
         }
       },
       {
-        "name": "Chocolate Glazed Donuts",
+        "name": "Honey Glazed Donuts",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -290,20 +290,20 @@
         ],
         "nutrition": {
           "Serving Size": "Donut (82g)",
-          "Calories": "314",
-          "Total Fat 16g": "24%",
-          "Saturated Fat 8g": "37%",
+          "Calories": "301",
+          "Total Fat 15g": "22%",
+          "Saturated Fat 7g": "33%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
           "Sodium 269mg": "18%",
-          "Total Carbohydrate 40g": "15%",
+          "Total Carbohydrate 41g": "15%",
           "Dietary Fiber 1g": "4%",
-          "Sugars 18g": "37%",
+          "Sugars 20g": "39%",
           "Protein 4g": "6%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "0%",
-          "Iron": "9%"
+          "Iron": "8%"
         }
       }
     ],
