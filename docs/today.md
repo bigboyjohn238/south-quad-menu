@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-09
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-09
-Retrieved: 2026-12-09T19:01:09.541048-05:00
+Retrieved: 2026-12-09T23:07:05.349575-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -103,16 +103,16 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Oatmeal Raisin Cookies — listed allergens: eggs, milk, oats, wheat_barley_rye | Serving Size: Cookie (33g); Calories: 133; Total Fat 6g: 9%; Saturated Fat 2g: 9%; Trans Fat 0g: ; Sodium 100mg: 7%; Total Carbohydrate 20g: 7%; Dietary Fiber 1g: 4%; Protein 2g: 3%
 - Vegan Raspberry Hazelnut Linzer Cookies — listed allergens: soy, tree-nuts, wheat_barley_rye | Serving Size: Cookie (41g); Calories: 163; Total Fat 9g: 13%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 157mg: 10%; Total Carbohydrate 20g: 7%; Dietary Fiber 2g: 7%; Protein 1g: 2%
 
-## Dinner (40 items)
+## Dinner (41 items)
 
 ### Soup
 - Shrimp Bisque — listed allergens: alcohol, fish, milk, shellfish, soy, wheat_barley_rye | Serving Size: Cups (227g); Calories: 387; Total Fat 32g: 49%; Saturated Fat 21g: 96%; Trans Fat 0g: ; Sodium 894mg: 60%; Total Carbohydrate 13g: 5%; Dietary Fiber 1g: 2%; Protein 6g: 8%
 - Authentic Minestrone — listed allergens: wheat_barley_rye | Serving Size: 8 oz Cup (227g); Calories: 111; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 642mg: 43%; Total Carbohydrate 19g: 7%; Dietary Fiber 4g: 17%; Protein 5g: 6%
 
 ### Signature Maize
-- Beef Lasagna — listed allergens: beef, eggs, milk, wheat_barley_rye | Serving Size: 8 oz Serving (248g); Calories: 478; Total Fat 25g: 38%; Saturated Fat 13g: 59%; Trans Fat 0g: ; Sodium 1181mg: 79%; Total Carbohydrate 34g: 12%; Dietary Fiber 4g: 14%; Protein 27g: 36%
+- Halal Chipotle Roast Chicken — Serving Size: 3 oz Serving (95g); Calories: 129; Total Fat 6g: 9%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 423mg: 28%; Total Carbohydrate 3g: 1%; Dietary Fiber 0g: 1%; Protein 16g: 21%
+- Medium Grain Rice — Serving Size: 1/2 Cup (113g); Calories: 167; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 379mg: 25%; Total Carbohydrate 39g: 14%; Dietary Fiber 1g: 4%; Protein 3g: 4%
 - Fresh Steamed Broccoli Florets — Serving Size: 1/2 Cup (113g); Calories: 33; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 33mg: 2%; Total Carbohydrate 5g: 2%; Dietary Fiber 3g: 11%; Protein 4g: 5%
-- Garlic Bread — listed allergens: milk, soy, wheat_barley_rye | Serving Size: Piece (40g); Calories: 139; Total Fat 8g: 12%; Saturated Fat 2g: 7%; Trans Fat 0g: ; Sodium 198mg: 13%; Total Carbohydrate 15g: 5%; Dietary Fiber 1g: 4%; Protein 3g: 4%
 
 ### 24 Carrots
 - Pea and Potato Curry — Serving Size: 1/2 Cup (113g); Calories: 80; Total Fat 1g: 1%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 133mg: 9%; Total Carbohydrate 18g: 7%; Dietary Fiber 2g: 10%; Protein 3g: 3%
@@ -165,6 +165,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Sandwiches Made to Order
 
 ### MBakery
+- Maize and Blue Cookies — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 152; Total Fat 7g: 11%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 22g: 8%; Dietary Fiber 0g: 0%; Protein 2g: 3%
 - Chocolate Chunk Cookies — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 152; Total Fat 7g: 11%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 21g: 8%; Dietary Fiber 1g: 4%; Protein 2g: 3%
 - Chocolate Peanut Butter Pie — listed allergens: milk, peanuts, soy, wheat_barley_rye | Serving Size: Slice (149g); Calories: 660; Total Fat 47g: 71%; Saturated Fat 22g: 101%; Trans Fat 0g: ; Sodium 367mg: 24%; Total Carbohydrate 52g: 19%; Dietary Fiber 3g: 14%; Protein 11g: 15%
 - Chocolate Raspberry Cake — listed allergens: oats, wheat_barley_rye | Serving Size: Piece (118g); Calories: 369; Total Fat 15g: 23%; Saturated Fat 4g: 18%; Trans Fat 0g: ; Sodium 533mg: 36%; Total Carbohydrate 55g: 20%; Dietary Fiber 1g: 3%; Protein 3g: 4%
