@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-10
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-10
-Retrieved: 2026-12-10T06:45:41.656885-05:00
+Retrieved: 2026-12-10T07:15:54.168733-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -13,7 +13,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### Toast
 - Roasted Buffalo Cauliflower Bites — Serving Size: 1/2 Cup (113g); Calories: 55; Total Fat 3g: 4%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 256mg: 17%; Total Carbohydrate 6g: 2%; Dietary Fiber 4g: 15%; Protein 4g: 5%
 - Bruschetta Tofu Scramble — listed allergens: soy | Serving Size: 1/2 cup (95g); Calories: 134; Total Fat 8g: 12%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 368mg: 25%; Total Carbohydrate 7g: 2%; Dietary Fiber 2g: 7%; Protein 11g: 14%
-- Potato Tots — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (85g); Calories: 149; Total Fat 9g: 14%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 382mg: 25%; Total Carbohydrate 16g: 6%; Dietary Fiber 1g: 4%; Protein 1g: 1%
+- Hash Brown Patty — listed allergens: item-is-deep-fried | Serving Size: Patty (71g); Calories: 124; Total Fat 7g: 10%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 315mg: 21%; Total Carbohydrate 14g: 5%; Dietary Fiber 1g: 4%; Protein 1g: 1%
 - Scrambled Eggs — listed allergens: eggs, soy | Serving Size: 1/2 cup Serving (84g); Calories: 163; Total Fat 12g: 19%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 116mg: 8%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 11g: 15%
 - Cajun Andouille Sausage — listed allergens: pork, soy | Serving Size: 2 Ounces (57g); Calories: 182; Total Fat 15g: 22%; Saturated Fat 5g: 23%; Trans Fat 0g: ; Sodium 626mg: 42%; Total Carbohydrate 3g: 1%; Dietary Fiber 0g: 0%; Protein 10g: 14%
 - Cinnamon Swirl French Toast — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: 2 Slices (100g); Calories: 284; Total Fat 12g: 18%; Saturated Fat 2g: 9%; Trans Fat 0g: ; Sodium 262mg: 17%; Total Carbohydrate 35g: 13%; Dietary Fiber 2g: 7%; Protein 9g: 12%

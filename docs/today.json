@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-10",
-  "retrieved_at": "2026-12-10T06:45:41.656885-05:00",
+  "retrieved_at": "2026-12-10T07:15:54.168733-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -94,25 +94,25 @@
         }
       },
       {
-        "name": "Potato Tots",
+        "name": "Hash Brown Patty",
         "station": "Toast",
         "allergens": [
           "item-is-deep-fried"
         ],
         "traits": [
-          "mhealthy2",
+          "mhealthy1",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (85g)",
-          "Calories": "149",
-          "Total Fat 9g": "14%",
+          "Serving Size": "Patty (71g)",
+          "Calories": "124",
+          "Total Fat 7g": "10%",
           "Saturated Fat 1g": "5%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 382mg": "25%",
-          "Total Carbohydrate 16g": "6%",
+          "Sodium 315mg": "21%",
+          "Total Carbohydrate 14g": "5%",
           "Dietary Fiber 1g": "4%",
           "Sugars 1g": "2%",
           "Protein 1g": "1%",
