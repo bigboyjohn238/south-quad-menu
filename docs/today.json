@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "dining_hall": "South Quad",
-  "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-09",
-  "retrieved_at": "2026-12-09T23:07:05.349575-05:00",
+  "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-10",
+  "retrieved_at": "2026-12-10T04:15:51.449976-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -35,88 +35,90 @@
         }
       },
       {
-        "name": "Sauteed Mixed Peppers & Onions",
+        "name": "Roasted Buffalo Cauliflower Bites",
         "station": "Toast",
         "allergens": [],
         "traits": [
           "glutenfree",
-          "mhealthy3",
+          "mhealthy5",
+          "spicy",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1 oz Serving (28g)",
-          "Calories": "14",
-          "Total Fat 1g": "1%",
-          "Saturated Fat 0g": "0%",
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "55",
+          "Total Fat 3g": "4%",
+          "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 1mg": "0%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 0g": "2%",
+          "Sodium 256mg": "17%",
+          "Total Carbohydrate 6g": "2%",
+          "Dietary Fiber 4g": "15%",
           "Sugars 1g": "2%",
-          "Protein 0g": "0%",
+          "Protein 4g": "5%",
           "Vitamin A": "0%",
-          "Vitamin C": "30%",
-          "Calcium": "0%",
-          "Iron": "0%"
+          "Vitamin C": "0%",
+          "Calcium": "4%",
+          "Iron": "7%"
         }
       },
       {
-        "name": "Southwest Tofu Scramble",
+        "name": "Bruschetta Tofu Scramble",
         "station": "Toast",
         "allergens": [
           "soy"
         ],
         "traits": [
           "glutenfree",
-          "mhealthy3",
+          "mhealthy5",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
           "Serving Size": "1/2 cup (95g)",
-          "Calories": "122",
-          "Total Fat 7g": "11%",
+          "Calories": "134",
+          "Total Fat 8g": "12%",
           "Saturated Fat 1g": "6%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 373mg": "25%",
-          "Total Carbohydrate 4g": "2%",
-          "Dietary Fiber 2g": "9%",
-          "Sugars 1g": "1%",
-          "Protein 11g": "15%",
-          "Vitamin A": "25%",
-          "Vitamin C": "29%",
-          "Calcium": "9%",
-          "Iron": "10%"
+          "Sodium 368mg": "25%",
+          "Total Carbohydrate 7g": "2%",
+          "Dietary Fiber 2g": "7%",
+          "Sugars 2g": "5%",
+          "Protein 11g": "14%",
+          "Vitamin A": "18%",
+          "Vitamin C": "13%",
+          "Calcium": "8%",
+          "Iron": "8%"
         }
       },
       {
-        "name": "O'Brien Potatoes",
+        "name": "Potato Tots",
         "station": "Toast",
-        "allergens": [],
+        "allergens": [
+          "item-is-deep-fried"
+        ],
         "traits": [
-          "glutenfree",
-          "mhealthy3",
+          "mhealthy2",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (105g)",
-          "Calories": "85",
-          "Total Fat 2g": "3%",
-          "Saturated Fat 0g": "1%",
+          "Serving Size": "1/2 Cup (85g)",
+          "Calories": "149",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 1g": "5%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 178mg": "12%",
-          "Total Carbohydrate 15g": "5%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 0g": "1%",
-          "Protein 2g": "2%",
+          "Sodium 382mg": "25%",
+          "Total Carbohydrate 16g": "6%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 1g": "2%",
+          "Protein 1g": "1%",
           "Vitamin A": "0%",
-          "Vitamin C": "16%",
-          "Calcium": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "1%",
           "Iron": "1%"
         }
       },
@@ -152,66 +154,65 @@
         }
       },
       {
-        "name": "Pork Sausage Links",
+        "name": "Cajun Andouille Sausage",
         "station": "Toast",
         "allergens": [
-          "beef",
-          "pork"
+          "pork",
+          "soy"
         ],
         "traits": [
           "glutenfree",
-          "mhealthy1",
-          "carbonlow"
+          "mhealthy2",
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "2 Links (51g)",
-          "Calories": "181",
-          "Total Fat 18g": "27%",
-          "Saturated Fat 6g": "26%",
+          "Serving Size": "2 Ounces (57g)",
+          "Calories": "182",
+          "Total Fat 15g": "22%",
+          "Saturated Fat 5g": "23%",
           "Trans Fat 0g": "",
-          "Cholesterol 45mg": "15%",
-          "Sodium 340mg": "23%",
-          "Total Carbohydrate 2g": "1%",
+          "Cholesterol 40mg": "13%",
+          "Sodium 626mg": "42%",
+          "Total Carbohydrate 3g": "1%",
           "Dietary Fiber 0g": "0%",
-          "Sugars 0g": "0%",
-          "Protein 9g": "12%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "0%",
-          "Iron": "0%"
+          "Sugars 1g": "3%",
+          "Protein 10g": "14%",
+          "Vitamin A": "7%",
+          "Vitamin C": "2%",
+          "Calcium": "2%",
+          "Iron": "4%"
         }
       },
       {
-        "name": "Texas French Toast",
+        "name": "Cinnamon Swirl French Toast",
         "station": "Toast",
         "allergens": [
           "eggs",
           "milk",
-          "sesame-seed",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy2",
+          "mhealthy3",
           "vegetarian",
-          "carbonmedium"
+          "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1 Slices (78g)",
-          "Calories": "150",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 2g": "8%",
+          "Serving Size": "2 Slices (100g)",
+          "Calories": "284",
+          "Total Fat 12g": "18%",
+          "Saturated Fat 2g": "9%",
           "Trans Fat 0g": "",
-          "Cholesterol 118mg": "39%",
-          "Sodium 187mg": "12%",
-          "Total Carbohydrate 13g": "5%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 2g": "4%",
-          "Protein 6g": "8%",
+          "Cholesterol 103mg": "34%",
+          "Sodium 262mg": "17%",
+          "Total Carbohydrate 35g": "13%",
+          "Dietary Fiber 2g": "7%",
+          "Sugars 9g": "19%",
+          "Protein 9g": "12%",
           "Vitamin A": "3%",
           "Vitamin C": "0%",
           "Calcium": "7%",
-          "Iron": "6%"
+          "Iron": "12%"
         }
       },
       {
@@ -245,37 +246,7 @@
         }
       },
       {
-        "name": "Lemon Poppyseed Muffins",
-        "station": "MBakery",
-        "allergens": [
-          "eggs",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy2",
-          "vegetarian",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Muffin (54g)",
-          "Calories": "181",
-          "Total Fat 9g": "13%",
-          "Saturated Fat 2g": "8%",
-          "Trans Fat 0g": "",
-          "Cholesterol 17mg": "6%",
-          "Sodium 138mg": "9%",
-          "Total Carbohydrate 23g": "8%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 13g": "26%",
-          "Protein 2g": "2%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "4%",
-          "Iron": "5%"
-        }
-      },
-      {
-        "name": "Honey Glazed Donuts",
+        "name": "Cappuccino Chocolate Chip Muffins",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -289,34 +260,65 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Donut (82g)",
-          "Calories": "301",
-          "Total Fat 15g": "22%",
-          "Saturated Fat 7g": "33%",
+          "Serving Size": "Muffin (54g)",
+          "Calories": "202",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 3g": "12%",
           "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 269mg": "18%",
-          "Total Carbohydrate 41g": "15%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 20g": "39%",
-          "Protein 4g": "6%",
+          "Cholesterol 18mg": "6%",
+          "Sodium 145mg": "10%",
+          "Total Carbohydrate 27g": "10%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 17g": "34%",
+          "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "0%",
-          "Iron": "8%"
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Cinnamon Rolls",
+        "station": "MBakery",
+        "allergens": [
+          "eggs",
+          "milk",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy2",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Roll (38g)",
+          "Calories": "112",
+          "Total Fat 2g": "3%",
+          "Saturated Fat 1g": "3%",
+          "Trans Fat 0g": "",
+          "Cholesterol 3mg": "1%",
+          "Sodium 109mg": "7%",
+          "Total Carbohydrate 22g": "8%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 6g": "12%",
+          "Protein 3g": "4%",
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "1%",
+          "Iron": "5%"
         }
       }
     ],
     "Lunch": [
       {
-        "name": "Shrimp Bisque",
+        "name": "Smoked Salmon Chowder w/Bacon",
         "station": "Soup",
         "allergens": [
-          "alcohol",
           "fish",
           "milk",
+          "pork",
           "shellfish",
-          "soy",
           "wheat_barley_rye"
         ],
         "traits": [
@@ -324,84 +326,84 @@
           "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "Cup (254g)",
-          "Calories": "433",
-          "Total Fat 36g": "55%",
-          "Saturated Fat 24g": "107%",
+          "Serving Size": "8 oz Cup (227g)",
+          "Calories": "396",
+          "Total Fat 30g": "46%",
+          "Saturated Fat 17g": "77%",
           "Trans Fat 0g": "",
-          "Cholesterol 161mg": "54%",
-          "Sodium 1000mg": "67%",
-          "Total Carbohydrate 15g": "5%",
-          "Dietary Fiber 1g": "2%",
-          "Sugars 3g": "6%",
-          "Protein 7g": "9%",
-          "Vitamin A": "9%",
-          "Vitamin C": "2%",
-          "Calcium": "8%",
+          "Cholesterol 102mg": "34%",
+          "Sodium 772mg": "51%",
+          "Total Carbohydrate 20g": "7%",
+          "Dietary Fiber 1g": "6%",
+          "Sugars 3g": "7%",
+          "Protein 11g": "15%",
+          "Vitamin A": "11%",
+          "Vitamin C": "13%",
+          "Calcium": "7%",
+          "Iron": "5%"
+        }
+      },
+      {
+        "name": "Lemon Carrot Bisque",
+        "station": "Soup",
+        "allergens": [
+          "milk",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy1",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "8 oz Cup (227g)",
+          "Calories": "157",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 6g": "26%",
+          "Trans Fat 0g": "",
+          "Cholesterol 24mg": "8%",
+          "Sodium 670mg": "45%",
+          "Total Carbohydrate 17g": "6%",
+          "Dietary Fiber 2g": "9%",
+          "Sugars 4g": "8%",
+          "Protein 3g": "3%",
+          "Vitamin A": "21%",
+          "Vitamin C": "11%",
+          "Calcium": "2%",
           "Iron": "4%"
         }
       },
       {
-        "name": "Authentic Minestrone",
-        "station": "Soup",
-        "allergens": [
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Cup (261g)",
-          "Calories": "127",
-          "Total Fat 3g": "4%",
-          "Saturated Fat 0g": "1%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 739mg": "49%",
-          "Total Carbohydrate 22g": "8%",
-          "Dietary Fiber 5g": "20%",
-          "Sugars 5g": "9%",
-          "Protein 6g": "7%",
-          "Vitamin A": "18%",
-          "Vitamin C": "24%",
-          "Calcium": "5%",
-          "Iron": "11%"
-        }
-      },
-      {
-        "name": "Italian Sausage on White Bun",
+        "name": "Pulled Pork",
         "station": "Signature Maize",
         "allergens": [
-          "pork",
-          "sesame-seed",
-          "wheat_barley_rye"
+          "pork"
         ],
         "traits": [
+          "glutenfree",
           "mhealthy2",
-          "carbonmedium"
+          "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "Sandwich (128g)",
-          "Calories": "375",
-          "Total Fat 22g": "33%",
-          "Saturated Fat 6g": "29%",
+          "Serving Size": "4 oz Serving (105g)",
+          "Calories": "251",
+          "Total Fat 15g": "23%",
+          "Saturated Fat 5g": "24%",
           "Trans Fat 0g": "",
-          "Cholesterol 61mg": "20%",
-          "Sodium 1035mg": "69%",
-          "Total Carbohydrate 25g": "9%",
-          "Dietary Fiber 2g": "9%",
-          "Sugars 4g": "7%",
-          "Protein 21g": "28%",
-          "Vitamin A": "2%",
-          "Vitamin C": "6%",
-          "Calcium": "6%",
-          "Iron": "17%"
+          "Cholesterol 75mg": "25%",
+          "Sodium 562mg": "37%",
+          "Total Carbohydrate 6g": "2%",
+          "Dietary Fiber 1g": "3%",
+          "Sugars 5g": "9%",
+          "Protein 22g": "29%",
+          "Vitamin A": "13%",
+          "Vitamin C": "1%",
+          "Calcium": "4%",
+          "Iron": "9%"
         }
       },
       {
-        "name": "Marinara Sauce",
+        "name": "Sweet Baby Ray's BBQ Sauce",
         "station": "Signature Maize",
         "allergens": [],
         "traits": [
@@ -411,169 +413,145 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "64",
-          "Total Fat 3g": "4%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 345mg": "23%",
-          "Total Carbohydrate 10g": "4%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 5g": "11%",
-          "Protein 2g": "2%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "2%",
-          "Iron": "5%"
-        }
-      },
-      {
-        "name": "Sauteed Mixed Peppers",
-        "station": "Signature Maize",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "2 oz Serving (57g)",
-          "Calories": "20",
-          "Total Fat 1g": "1%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 16mg": "1%",
-          "Total Carbohydrate 3g": "1%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 2g": "5%",
-          "Protein 1g": "1%",
-          "Vitamin A": "35%",
-          "Vitamin C": "119%",
-          "Calcium": "0%",
-          "Iron": "1%"
-        }
-      },
-      {
-        "name": "Greek Salad",
-        "station": "Signature Maize",
-        "allergens": [
-          "milk"
-        ],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegetarian",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "4 oz. (113g)",
-          "Calories": "104",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 2g": "11%",
-          "Trans Fat 0g": "",
-          "Cholesterol 11mg": "4%",
-          "Sodium 438mg": "29%",
-          "Total Carbohydrate 4g": "2%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 3g": "5%",
-          "Protein 4g": "5%",
-          "Vitamin A": "20%",
-          "Vitamin C": "5%",
-          "Calcium": "8%",
-          "Iron": "3%"
-        }
-      },
-      {
-        "name": "Michigan Farmers 4 Bean Stew",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Cups (180g)",
-          "Calories": "119",
-          "Total Fat 4g": "6%",
-          "Saturated Fat 0g": "1%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 491mg": "33%",
-          "Total Carbohydrate 17g": "6%",
-          "Dietary Fiber 5g": "21%",
-          "Sugars 4g": "8%",
-          "Protein 5g": "7%",
-          "Vitamin A": "18%",
-          "Vitamin C": "15%",
-          "Calcium": "7%",
-          "Iron": "10%"
-        }
-      },
-      {
-        "name": "Quinoa",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (85g)",
-          "Calories": "105",
-          "Total Fat 1g": "2%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 0mg": "0%",
-          "Total Carbohydrate 20g": "7%",
-          "Dietary Fiber 2g": "8%",
-          "Sugars 1g": "1%",
-          "Protein 4g": "5%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "2%",
-          "Iron": "11%"
-        }
-      },
-      {
-        "name": "Chopped Green Onions",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Tablespoon (14g)",
-          "Calories": "5",
+          "Serving Size": "Ounce (28g)",
+          "Calories": "55",
           "Total Fat 0g": "0%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 2mg": "0%",
-          "Total Carbohydrate 1g": "0%",
-          "Dietary Fiber 0g": "1%",
-          "Sugars 0g": "1%",
+          "Sodium 228mg": "15%",
+          "Total Carbohydrate 14g": "5%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 13g": "27%",
           "Protein 0g": "0%",
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "0%",
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Cajun Style Sweet Potatoes",
+        "station": "Signature Maize",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "163",
+          "Total Fat 4g": "6%",
+          "Saturated Fat 0g": "1%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 83mg": "6%",
+          "Total Carbohydrate 31g": "11%",
+          "Dietary Fiber 4g": "17%",
+          "Sugars 2g": "3%",
+          "Protein 2g": "2%",
           "Vitamin A": "3%",
-          "Vitamin C": "4%",
+          "Vitamin C": "22%",
+          "Calcium": "2%",
+          "Iron": "3%"
+        }
+      },
+      {
+        "name": "Corn with Cumin, Chili, and Tomato",
+        "station": "Signature Maize",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy3",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "99",
+          "Total Fat 2g": "3%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 314mg": "21%",
+          "Total Carbohydrate 19g": "7%",
+          "Dietary Fiber 3g": "10%",
+          "Sugars 7g": "14%",
+          "Protein 2g": "3%",
+          "Vitamin A": "3%",
+          "Vitamin C": "8%",
           "Calcium": "1%",
           "Iron": "1%"
         }
       },
       {
-        "name": "Crispy Veggie Patty on White Bun",
+        "name": "Savory Baked Tofu",
         "station": "24 Carrots",
         "allergens": [
+          "alcohol",
+          "sesame-seed",
+          "soy"
+        ],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (57g)",
+          "Calories": "104",
+          "Total Fat 6g": "9%",
+          "Saturated Fat 1g": "6%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 214mg": "14%",
+          "Total Carbohydrate 2g": "1%",
+          "Dietary Fiber 2g": "7%",
+          "Sugars 0g": "1%",
+          "Protein 11g": "14%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "7%",
+          "Iron": "7%"
+        }
+      },
+      {
+        "name": "Mushroom Ramen",
+        "station": "24 Carrots",
+        "allergens": [
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy3",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "6 oz serving (170g)",
+          "Calories": "108",
+          "Total Fat 1g": "1%",
+          "Saturated Fat 0g": "1%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 633mg": "42%",
+          "Total Carbohydrate 23g": "8%",
+          "Dietary Fiber 2g": "10%",
+          "Sugars 4g": "8%",
+          "Protein 5g": "6%",
+          "Vitamin A": "6%",
+          "Vitamin C": "8%",
+          "Calcium": "2%",
+          "Iron": "5%"
+        }
+      },
+      {
+        "name": "Sweet Potato Quinoa Burger on White Bun",
+        "station": "24 Carrots",
+        "allergens": [
+          "oats",
           "sesame-seed",
           "soy",
           "wheat_barley_rye"
@@ -584,25 +562,25 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Sandwich (106g)",
-          "Calories": "244",
-          "Total Fat 9g": "13%",
-          "Saturated Fat 1g": "7%",
+          "Serving Size": "Burger (148g)",
+          "Calories": "224",
+          "Total Fat 4g": "6%",
+          "Saturated Fat 0g": "2%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 465mg": "31%",
-          "Total Carbohydrate 35g": "13%",
-          "Dietary Fiber 4g": "15%",
-          "Sugars 4g": "7%",
-          "Protein 9g": "12%",
+          "Sodium 506mg": "34%",
+          "Total Carbohydrate 41g": "15%",
+          "Dietary Fiber 6g": "23%",
+          "Sugars 5g": "9%",
+          "Protein 7g": "9%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "4%",
-          "Iron": "13%"
+          "Calcium": "9%",
+          "Iron": "16%"
         }
       },
       {
-        "name": "Roasted Broccoli",
+        "name": "Carrot Coins",
         "station": "24 Carrots",
         "allergens": [],
         "traits": [
@@ -612,21 +590,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Serving (85g)",
-          "Calories": "42",
-          "Total Fat 2g": "3%",
-          "Saturated Fat 0g": "1%",
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "47",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 64mg": "4%",
-          "Total Carbohydrate 6g": "2%",
-          "Dietary Fiber 2g": "9%",
-          "Sugars 1g": "3%",
-          "Protein 2g": "3%",
-          "Vitamin A": "10%",
-          "Vitamin C": "124%",
-          "Calcium": "4%",
-          "Iron": "3%"
+          "Sodium 57mg": "4%",
+          "Total Carbohydrate 10g": "4%",
+          "Dietary Fiber 3g": "14%",
+          "Sugars 6g": "11%",
+          "Protein 1g": "2%",
+          "Vitamin A": "37%",
+          "Vitamin C": "8%",
+          "Calcium": "2%",
+          "Iron": "0%"
         }
       },
       {
@@ -659,7 +637,7 @@
         }
       },
       {
-        "name": "Chicken Shawarma",
+        "name": "Indian Tandoori Style Chicken",
         "station": "Halal",
         "allergens": [
           "milk"
@@ -671,53 +649,25 @@
           "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Serving (78g)",
-          "Calories": "143",
-          "Total Fat 9g": "14%",
-          "Saturated Fat 3g": "12%",
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "124",
+          "Total Fat 7g": "11%",
+          "Saturated Fat 2g": "9%",
           "Trans Fat 0g": "",
-          "Cholesterol 1mg": "0%",
-          "Sodium 199mg": "13%",
-          "Total Carbohydrate 0g": "0%",
+          "Cholesterol 0mg": "0%",
+          "Sodium 185mg": "12%",
+          "Total Carbohydrate 2g": "1%",
           "Dietary Fiber 0g": "0%",
-          "Sugars 0g": "0%",
-          "Protein 15g": "21%",
+          "Sugars 1g": "1%",
+          "Protein 13g": "17%",
           "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "3%",
+          "Vitamin C": "1%",
+          "Calcium": "2%",
           "Iron": "5%"
         }
       },
       {
-        "name": "Pilafi (Greek Style Rice)",
-        "station": "Halal",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "3 oz Serving (94g)",
-          "Calories": "132",
-          "Total Fat 1g": "2%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 69mg": "5%",
-          "Total Carbohydrate 27g": "10%",
-          "Dietary Fiber 0g": "1%",
-          "Sugars 1g": "1%",
-          "Protein 3g": "4%",
-          "Vitamin A": "0%",
-          "Vitamin C": "4%",
-          "Calcium": "0%",
-          "Iron": "6%"
-        }
-      },
-      {
-        "name": "Cucumber & Tomato Salad",
+        "name": "Jasmine Rice",
         "station": "Halal",
         "allergens": [],
         "traits": [
@@ -728,24 +678,24 @@
         ],
         "nutrition": {
           "Serving Size": "1/2 Cup (113g)",
-          "Calories": "53",
-          "Total Fat 3g": "5%",
-          "Saturated Fat 0g": "1%",
+          "Calories": "156",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 282mg": "19%",
-          "Total Carbohydrate 6g": "2%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 5g": "9%",
-          "Protein 1g": "1%",
-          "Vitamin A": "6%",
-          "Vitamin C": "15%",
-          "Calcium": "2%",
-          "Iron": "1%"
+          "Sodium 0mg": "0%",
+          "Total Carbohydrate 34g": "12%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 0g": "0%",
+          "Protein 4g": "5%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
+          "Iron": "0%"
         }
       },
       {
-        "name": "Garlic Sauce",
+        "name": "Roasted Cauliflower",
         "station": "Halal",
         "allergens": [],
         "traits": [
@@ -755,25 +705,53 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "2 Tablespoons (28g)",
-          "Calories": "167",
-          "Total Fat 19g": "28%",
-          "Saturated Fat 1g": "6%",
+          "Serving Size": "2 oz (57g)",
+          "Calories": "16",
+          "Total Fat 0g": "1%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 74mg": "5%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 0g": "0%",
-          "Protein 0g": "0%",
+          "Sodium 19mg": "1%",
+          "Total Carbohydrate 3g": "1%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 1g": "2%",
+          "Protein 1g": "1%",
           "Vitamin A": "0%",
-          "Vitamin C": "6%",
+          "Vitamin C": "44%",
           "Calcium": "1%",
-          "Iron": "0%"
+          "Iron": "1%"
         }
       },
       {
-        "name": "Gemelli Pasta",
+        "name": "Cilantro Chutney",
+        "station": "Halal",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1 oz serving (28g)",
+          "Calories": "10",
+          "Total Fat 1g": "1%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 210mg": "14%",
+          "Total Carbohydrate 2g": "1%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 1g": "2%",
+          "Protein 0g": "0%",
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "1%",
+          "Iron": "2%"
+        }
+      },
+      {
+        "name": "Penne Pasta",
         "station": "Vita",
         "allergens": [
           "wheat_barley_rye"
@@ -784,8 +762,8 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Serving (59g)",
-          "Calories": "92",
+          "Serving Size": "1/2 Cup (57g)",
+          "Calories": "88",
           "Total Fat 0g": "1%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
@@ -794,7 +772,7 @@
           "Total Carbohydrate 19g": "7%",
           "Dietary Fiber 2g": "6%",
           "Sugars 1g": "2%",
-          "Protein 3g": "5%",
+          "Protein 3g": "4%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "1%",
@@ -1033,34 +1011,35 @@
         }
       },
       {
-        "name": "Buffalo Chicken Pizza",
+        "name": "Avocado Bacon Pizza",
         "station": "Pizziti",
         "allergens": [
           "eggs",
           "milk",
+          "pork",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
           "mhealthy2",
-          "carbonlow"
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "Slice (112g)",
-          "Calories": "290",
-          "Total Fat 8g": "13%",
-          "Saturated Fat 4g": "16%",
+          "Serving Size": "Slice (118g)",
+          "Calories": "316",
+          "Total Fat 15g": "22%",
+          "Saturated Fat 5g": "21%",
           "Trans Fat 0g": "",
-          "Cholesterol 36mg": "12%",
-          "Sodium 695mg": "46%",
-          "Total Carbohydrate 29g": "11%",
-          "Dietary Fiber 1g": "4%",
+          "Cholesterol 26mg": "9%",
+          "Sodium 599mg": "40%",
+          "Total Carbohydrate 27g": "10%",
+          "Dietary Fiber 2g": "9%",
           "Sugars 1g": "3%",
-          "Protein 17g": "23%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "15%",
-          "Iron": "12%"
+          "Protein 14g": "18%",
+          "Vitamin A": "5%",
+          "Vitamin C": "6%",
+          "Calcium": "19%",
+          "Iron": "10%"
         }
       },
       {
@@ -1097,7 +1076,7 @@
         }
       },
       {
-        "name": "Cheese Pizza",
+        "name": "Feta Cheese Bread",
         "station": "Pizziti",
         "allergens": [
           "eggs",
@@ -1108,24 +1087,24 @@
         "traits": [
           "mhealthy2",
           "vegetarian",
-          "carbonlow"
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "Slice (105g)",
-          "Calories": "283",
-          "Total Fat 8g": "12%",
-          "Saturated Fat 3g": "15%",
+          "Serving Size": "Piece (58g)",
+          "Calories": "176",
+          "Total Fat 6g": "9%",
+          "Saturated Fat 3g": "12%",
           "Trans Fat 0g": "",
-          "Cholesterol 21mg": "7%",
-          "Sodium 540mg": "36%",
-          "Total Carbohydrate 33g": "12%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 2g": "4%",
-          "Protein 12g": "16%",
+          "Cholesterol 15mg": "5%",
+          "Sodium 363mg": "24%",
+          "Total Carbohydrate 19g": "7%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 1g": "2%",
+          "Protein 8g": "10%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "18%",
-          "Iron": "15%"
+          "Calcium": "13%",
+          "Iron": "10%"
         }
       },
       {
@@ -1161,7 +1140,7 @@
         }
       },
       {
-        "name": "Turkey Burger on White Bun",
+        "name": "Chicken Breast Sandwich on White Bun",
         "station": "Wild Fire Maize",
         "allergens": [
           "sesame-seed",
@@ -1169,25 +1148,26 @@
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy3",
-          "carbonlow"
+          "halal",
+          "mhealthy4",
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "Burger (165g)",
-          "Calories": "264",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 4g": "20%",
+          "Serving Size": "Sandwich (120g)",
+          "Calories": "181",
+          "Total Fat 4g": "6%",
+          "Saturated Fat 0g": "2%",
           "Trans Fat 0g": "",
-          "Cholesterol 100mg": "33%",
-          "Sodium 717mg": "48%",
+          "Cholesterol 53mg": "18%",
+          "Sodium 243mg": "16%",
           "Total Carbohydrate 17g": "6%",
           "Dietary Fiber 1g": "3%",
           "Sugars 2g": "3%",
-          "Protein 23g": "31%",
+          "Protein 18g": "24%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "3%",
-          "Iron": "6%"
+          "Calcium": "2%",
+          "Iron": "10%"
         }
       },
       {
@@ -1221,12 +1201,12 @@
         }
       },
       {
-        "name": "Jenny's Chinese Braised Beef",
+        "name": "Beef Teriyaki",
         "station": "Two Oceans",
         "allergens": [
           "alcohol",
           "beef",
-          "shellfish",
+          "sesame-seed",
           "soy",
           "wheat_barley_rye"
         ],
@@ -1235,234 +1215,53 @@
           "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "6 oz (170g)",
-          "Calories": "158",
-          "Total Fat 8g": "12%",
-          "Saturated Fat 2g": "8%",
-          "Trans Fat 2g": "",
-          "Cholesterol 29mg": "10%",
-          "Sodium 334mg": "22%",
-          "Total Carbohydrate 9g": "3%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 4g": "8%",
-          "Protein 10g": "14%",
-          "Vitamin A": "23%",
-          "Vitamin C": "35%",
-          "Calcium": "5%",
-          "Iron": "9%"
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "187",
+          "Total Fat 5g": "7%",
+          "Saturated Fat 2g": "11%",
+          "Trans Fat 0g": "",
+          "Cholesterol 56mg": "19%",
+          "Sodium 417mg": "28%",
+          "Total Carbohydrate 11g": "4%",
+          "Dietary Fiber 1g": "3%",
+          "Sugars 9g": "17%",
+          "Protein 20g": "26%",
+          "Vitamin A": "10%",
+          "Vitamin C": "53%",
+          "Calcium": "1%",
+          "Iron": "36%"
         }
       },
       {
-        "name": "Brown Rice",
+        "name": "Medium Grain Rice",
         "station": "Two Oceans",
         "allergens": [],
         "traits": [
           "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (93g)",
-          "Calories": "163",
-          "Total Fat 1g": "2%",
-          "Saturated Fat 0g": "1%",
-          "Trans Fat": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 3mg": "0%",
-          "Total Carbohydrate 34g": "12%",
-          "Dietary Fiber 2g": "6%",
-          "Sugars 0g": "1%",
-          "Protein 4g": "5%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "4%"
-        }
-      },
-      {
-        "name": "Char Grilled Baby Bok Choy",
-        "station": "Two Oceans",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "4 Oz (113g)",
-          "Calories": "94",
-          "Total Fat 10g": "15%",
-          "Saturated Fat 1g": "3%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 222mg": "15%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 1g": "2%",
-          "Protein 1g": "2%",
-          "Vitamin A": "77%",
-          "Vitamin C": "39%",
-          "Calcium": "8%",
-          "Iron": "5%"
-        }
-      },
-      {
-        "name": "Navy Bean Soup",
-        "station": "Kosher",
-        "allergens": [
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "kosher",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Cups (247g)",
-          "Calories": "147",
-          "Total Fat 8g": "11%",
-          "Saturated Fat 1g": "4%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 225mg": "15%",
-          "Total Carbohydrate 23g": "8%",
-          "Dietary Fiber 11g": "44%",
-          "Sugars 2g": "4%",
-          "Protein 7g": "10%",
-          "Vitamin A": "4%",
-          "Vitamin C": "2%",
-          "Calcium": "3%",
-          "Iron": "12%"
-        }
-      },
-      {
-        "name": "Turkey Hot Dog",
-        "station": "Kosher",
-        "allergens": [
-          "eggs",
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "kosher",
-          "mhealthy3",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Hot Dog (150g)",
-          "Calories": "424",
-          "Total Fat 14g": "21%",
-          "Saturated Fat 3g": "15%",
-          "Trans Fat 0g": "",
-          "Cholesterol 41mg": "14%",
-          "Sodium 1115mg": "74%",
-          "Total Carbohydrate 53g": "19%",
-          "Dietary Fiber 7g": "28%",
-          "Sugars 7g": "15%",
-          "Protein 21g": "27%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "30%",
-          "Iron": "20%"
-        }
-      },
-      {
-        "name": "Ruffles Potato Chips",
-        "station": "Kosher",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "kosher",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1 oz Serving (28g)",
-          "Calories": "160",
-          "Total Fat 10g": "15%",
-          "Saturated Fat 2g": "7%",
-          "Trans Fat 2g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 150mg": "10%",
-          "Total Carbohydrate 15g": "5%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 1g": "2%",
-          "Protein 2g": "3%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "6%"
-        }
-      },
-      {
-        "name": "Lentil Sloppy Joe Slider on Pretzel Bun",
-        "station": "Kosher",
-        "allergens": [
-          "alcohol",
-          "eggs",
-          "milk",
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy3",
-          "vegetarian",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "slider (78g)",
-          "Calories": "132",
-          "Total Fat 3g": "5%",
-          "Saturated Fat 1g": "5%",
-          "Trans Fat 0g": "",
-          "Cholesterol 10mg": "3%",
-          "Sodium 435mg": "29%",
-          "Total Carbohydrate 23g": "8%",
-          "Dietary Fiber 3g": "11%",
-          "Sugars 6g": "13%",
-          "Protein 5g": "6%",
-          "Vitamin A": "1%",
-          "Vitamin C": "1%",
-          "Calcium": "3%",
-          "Iron": "9%"
-        }
-      },
-      {
-        "name": "Napa Slaw",
-        "station": "Kosher",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "kosher",
           "mhealthy3",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
           "Serving Size": "1/2 Cup (113g)",
-          "Calories": "34",
+          "Calories": "167",
           "Total Fat 0g": "0%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 255mg": "17%",
-          "Total Carbohydrate 7g": "3%",
-          "Dietary Fiber 2g": "6%",
-          "Sugars 5g": "10%",
-          "Protein 1g": "2%",
-          "Vitamin A": "32%",
-          "Vitamin C": "29%",
-          "Calcium": "6%",
-          "Iron": "3%"
+          "Sodium 379mg": "25%",
+          "Total Carbohydrate 39g": "14%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 0g": "0%",
+          "Protein 3g": "4%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
+          "Iron": "12%"
         }
       },
       {
-        "name": "Red Velvet Cookies",
+        "name": "Chicken Noodle Soup",
         "station": "Kosher",
         "allergens": [
           "eggs",
@@ -1472,25 +1271,146 @@
         "traits": [
           "kosher",
           "mhealthy1",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Cups (247g)",
+          "Calories": "180",
+          "Total Fat 10g": "15%",
+          "Saturated Fat 3g": "14%",
+          "Trans Fat 0g": "",
+          "Cholesterol 32mg": "11%",
+          "Sodium 736mg": "49%",
+          "Total Carbohydrate 12g": "4%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 3g": "6%",
+          "Protein 8g": "11%",
+          "Vitamin A": "5%",
+          "Vitamin C": "2%",
+          "Calcium": "2%",
+          "Iron": "3%"
+        }
+      },
+      {
+        "name": "Chipotle Kosher Roast Beef on Baguette",
+        "station": "Kosher",
+        "allergens": [
+          "beef",
+          "eggs",
+          "sesame-seed",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "kosher",
+          "mhealthy2",
+          "carbonhigh"
+        ],
+        "nutrition": {
+          "Serving Size": "Sandwich (237g)",
+          "Calories": "319",
+          "Total Fat 23g": "34%",
+          "Saturated Fat 5g": "21%",
+          "Trans Fat 0g": "",
+          "Cholesterol 66mg": "22%",
+          "Sodium 329mg": "22%",
+          "Total Carbohydrate 6g": "2%",
+          "Dietary Fiber 2g": "7%",
+          "Sugars 2g": "4%",
+          "Protein 22g": "29%",
+          "Vitamin A": "29%",
+          "Vitamin C": "17%",
+          "Calcium": "2%",
+          "Iron": "17%"
+        }
+      },
+      {
+        "name": "Redskin Potato Salad",
+        "station": "Kosher",
+        "allergens": [
+          "alcohol",
+          "eggs"
+        ],
+        "traits": [
+          "glutenfree",
+          "kosher",
+          "mhealthy3",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Cookie (28g)",
-          "Calories": "162",
-          "Total Fat 9g": "14%",
-          "Saturated Fat 4g": "20%",
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "202",
+          "Total Fat 15g": "22%",
+          "Saturated Fat 2g": "10%",
           "Trans Fat 0g": "",
-          "Cholesterol 6mg": "2%",
-          "Sodium 135mg": "9%",
-          "Total Carbohydrate 19g": "7%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 12g": "23%",
-          "Protein 1g": "1%",
+          "Cholesterol 7mg": "2%",
+          "Sodium 260mg": "17%",
+          "Total Carbohydrate 16g": "6%",
+          "Dietary Fiber 2g": "6%",
+          "Sugars 1g": "3%",
+          "Protein 2g": "3%",
+          "Vitamin A": "2%",
+          "Vitamin C": "18%",
+          "Calcium": "1%",
+          "Iron": "3%"
+        }
+      },
+      {
+        "name": "White Bean and Potato Hash",
+        "station": "Kosher",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "kosher",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (125g)",
+          "Calories": "174",
+          "Total Fat 7g": "11%",
+          "Saturated Fat 1g": "2%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 109mg": "7%",
+          "Total Carbohydrate 24g": "9%",
+          "Dietary Fiber 4g": "17%",
+          "Sugars 2g": "4%",
+          "Protein 4g": "5%",
+          "Vitamin A": "14%",
+          "Vitamin C": "51%",
+          "Calcium": "3%",
+          "Iron": "6%"
+        }
+      },
+      {
+        "name": "Peas and Carrots",
+        "station": "Kosher",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "kosher",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "66",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 27mg": "2%",
+          "Total Carbohydrate 13g": "5%",
+          "Dietary Fiber 4g": "16%",
+          "Sugars 5g": "11%",
+          "Protein 3g": "4%",
           "Vitamin A": "%",
           "Vitamin C": "%",
-          "Calcium": "1%",
-          "Iron": "4%"
+          "Calcium": "0%",
+          "Iron": "5%"
         }
       },
       {
@@ -1552,33 +1472,33 @@
         }
       },
       {
-        "name": "Assorted Rolls",
+        "name": "Seeded Rye",
         "station": "Breads and Rolls",
         "allergens": [
-          "sesame-seed",
+          "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy4",
+          "mhealthy3",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Roll (40g)",
-          "Calories": "131",
-          "Total Fat 3g": "5%",
-          "Saturated Fat 0g": "0%",
+          "Serving Size": "Slice (32g)",
+          "Calories": "84",
+          "Total Fat 1g": "1%",
+          "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 196mg": "13%",
-          "Total Carbohydrate 21g": "8%",
-          "Dietary Fiber 2g": "8%",
-          "Sugars 1g": "2%",
-          "Protein 5g": "6%",
+          "Sodium 162mg": "11%",
+          "Total Carbohydrate 16g": "6%",
+          "Dietary Fiber 1g": "5%",
+          "Sugars 1g": "1%",
+          "Protein 3g": "4%",
           "Vitamin A": "0%",
-          "Vitamin C": "2%",
-          "Calcium": "2%",
-          "Iron": "4%"
+          "Vitamin C": "0%",
+          "Calcium": "1%",
+          "Iron": "5%"
         }
       },
       {
@@ -1713,74 +1633,76 @@
         }
       },
       {
-        "name": "Orange Creamsicle Rice Krispy Treats",
+        "name": "Double Chocolate Cookie",
         "station": "MBakery",
         "allergens": [
-          "beef",
-          "milk",
+          "alcohol",
           "oats",
-          "pork",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy1",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "piece (48g)",
-          "Calories": "191",
-          "Total Fat 5g": "8%",
-          "Saturated Fat 3g": "14%",
-          "Trans Fat 0g": "",
-          "Cholesterol 14mg": "4%",
-          "Sodium 120mg": "8%",
-          "Total Carbohydrate 35g": "13%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 18g": "36%",
-          "Protein 1g": "2%",
-          "Vitamin A": "4%",
-          "Vitamin C": "4%",
-          "Calcium": "0%",
-          "Iron": "23%"
-        }
-      },
-      {
-        "name": "Chocolate Raspberry Cake",
-        "station": "MBakery",
-        "allergens": [
-          "oats",
+          "soy",
           "wheat_barley_rye"
         ],
         "traits": [
           "mhealthy1",
           "vegan",
-          "carbonmedium"
+          "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Piece (118g)",
-          "Calories": "369",
-          "Total Fat 15g": "23%",
-          "Saturated Fat 4g": "18%",
+          "Serving Size": "Cookie (32g)",
+          "Calories": "123",
+          "Total Fat 5g": "8%",
+          "Saturated Fat 3g": "12%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 533mg": "36%",
-          "Total Carbohydrate 55g": "20%",
+          "Sodium 175mg": "12%",
+          "Total Carbohydrate 19g": "7%",
           "Dietary Fiber 1g": "3%",
-          "Sugars 42g": "83%",
-          "Protein 3g": "4%",
+          "Sugars 13g": "25%",
+          "Protein 2g": "2%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "8%",
-          "Iron": "4%"
+          "Calcium": "1%",
+          "Iron": "7%"
+        }
+      }
+    ],
+    "Dinner": [
+      {
+        "name": "Smoked Salmon Chowder w/Bacon",
+        "station": "Soup",
+        "allergens": [
+          "fish",
+          "milk",
+          "pork",
+          "shellfish",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy1",
+          "carbonhigh"
+        ],
+        "nutrition": {
+          "Serving Size": "8 oz Cup (227g)",
+          "Calories": "396",
+          "Total Fat 30g": "46%",
+          "Saturated Fat 17g": "77%",
+          "Trans Fat 0g": "",
+          "Cholesterol 102mg": "34%",
+          "Sodium 772mg": "51%",
+          "Total Carbohydrate 20g": "7%",
+          "Dietary Fiber 1g": "6%",
+          "Sugars 3g": "7%",
+          "Protein 11g": "15%",
+          "Vitamin A": "11%",
+          "Vitamin C": "13%",
+          "Calcium": "7%",
+          "Iron": "5%"
         }
       },
       {
-        "name": "Oatmeal Raisin Cookies",
-        "station": "MBakery",
+        "name": "Lemon Carrot Bisque",
+        "station": "Soup",
         "allergens": [
-          "eggs",
           "milk",
-          "oats",
           "wheat_barley_rye"
         ],
         "traits": [
@@ -1789,348 +1711,88 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Cookie (33g)",
-          "Calories": "133",
-          "Total Fat 6g": "9%",
-          "Saturated Fat 2g": "9%",
-          "Trans Fat 0g": "",
-          "Cholesterol 10mg": "3%",
-          "Sodium 100mg": "7%",
-          "Total Carbohydrate 20g": "7%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 10g": "21%",
-          "Protein 2g": "3%",
-          "Vitamin A": "4%",
-          "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "4%"
-        }
-      },
-      {
-        "name": "Vegan Raspberry Hazelnut Linzer Cookies",
-        "station": "MBakery",
-        "allergens": [
-          "soy",
-          "tree-nuts",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy2",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Cookie (41g)",
-          "Calories": "163",
-          "Total Fat 9g": "13%",
-          "Saturated Fat 3g": "14%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 157mg": "10%",
-          "Total Carbohydrate 20g": "7%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 11g": "21%",
-          "Protein 1g": "2%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "4%",
-          "Iron": "3%"
-        }
-      }
-    ],
-    "Dinner": [
-      {
-        "name": "Shrimp Bisque",
-        "station": "Soup",
-        "allergens": [
-          "alcohol",
-          "fish",
-          "milk",
-          "shellfish",
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy1",
-          "carbonhigh"
-        ],
-        "nutrition": {
-          "Serving Size": "Cups (227g)",
-          "Calories": "387",
-          "Total Fat 32g": "49%",
-          "Saturated Fat 21g": "96%",
-          "Trans Fat 0g": "",
-          "Cholesterol 144mg": "48%",
-          "Sodium 894mg": "60%",
-          "Total Carbohydrate 13g": "5%",
-          "Dietary Fiber 1g": "2%",
-          "Sugars 3g": "5%",
-          "Protein 6g": "8%",
-          "Vitamin A": "8%",
-          "Vitamin C": "1%",
-          "Calcium": "7%",
-          "Iron": "3%"
-        }
-      },
-      {
-        "name": "Authentic Minestrone",
-        "station": "Soup",
-        "allergens": [
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
           "Serving Size": "8 oz Cup (227g)",
-          "Calories": "111",
-          "Total Fat 2g": "3%",
-          "Saturated Fat 0g": "1%",
+          "Calories": "157",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 6g": "26%",
           "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 642mg": "43%",
-          "Total Carbohydrate 19g": "7%",
-          "Dietary Fiber 4g": "17%",
+          "Cholesterol 24mg": "8%",
+          "Sodium 670mg": "45%",
+          "Total Carbohydrate 17g": "6%",
+          "Dietary Fiber 2g": "9%",
           "Sugars 4g": "8%",
-          "Protein 5g": "6%",
-          "Vitamin A": "16%",
-          "Vitamin C": "21%",
-          "Calcium": "4%",
-          "Iron": "9%"
-        }
-      },
-      {
-        "name": "Halal Chipotle Roast Chicken",
-        "station": "Signature Maize",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "halal",
-          "mhealthy3",
-          "carbonmedium"
-        ],
-        "nutrition": {
-          "Serving Size": "3 oz Serving (95g)",
-          "Calories": "129",
-          "Total Fat 6g": "9%",
-          "Saturated Fat 0g": "2%",
-          "Trans Fat 0g": "",
-          "Cholesterol 31mg": "10%",
-          "Sodium 423mg": "28%",
-          "Total Carbohydrate 3g": "1%",
-          "Dietary Fiber 0g": "1%",
-          "Sugars 0g": "0%",
-          "Protein 16g": "21%",
-          "Vitamin A": "1%",
-          "Vitamin C": "4%",
+          "Protein 3g": "3%",
+          "Vitamin A": "21%",
+          "Vitamin C": "11%",
           "Calcium": "2%",
           "Iron": "4%"
         }
       },
       {
-        "name": "Medium Grain Rice",
+        "name": "Horseradish Crusted Salmon Fillet",
         "station": "Signature Maize",
-        "allergens": [],
+        "allergens": [
+          "fish",
+          "milk",
+          "wheat_barley_rye"
+        ],
         "traits": [
-          "glutenfree",
+          "halal",
           "mhealthy3",
-          "vegan",
-          "carbonlow"
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "167",
-          "Total Fat 0g": "0%",
-          "Saturated Fat 0g": "0%",
+          "Serving Size": "3 oz Portion (85g)",
+          "Calories": "192",
+          "Total Fat 10g": "15%",
+          "Saturated Fat 5g": "22%",
           "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 379mg": "25%",
-          "Total Carbohydrate 39g": "14%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 0g": "0%",
-          "Protein 3g": "4%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "0%",
-          "Iron": "12%"
-        }
-      },
-      {
-        "name": "Fresh Steamed Broccoli Florets",
-        "station": "Signature Maize",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "33",
-          "Total Fat 0g": "0%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 33mg": "2%",
-          "Total Carbohydrate 5g": "2%",
-          "Dietary Fiber 3g": "11%",
-          "Sugars 3g": "5%",
-          "Protein 4g": "5%",
-          "Vitamin A": "4%",
-          "Vitamin C": "17%",
-          "Calcium": "5%",
+          "Cholesterol 44mg": "15%",
+          "Sodium 304mg": "20%",
+          "Total Carbohydrate 11g": "4%",
+          "Dietary Fiber 0g": "2%",
+          "Sugars 0g": "1%",
+          "Protein 17g": "23%",
+          "Vitamin A": "7%",
+          "Vitamin C": "3%",
+          "Calcium": "8%",
           "Iron": "5%"
         }
       },
       {
-        "name": "Pea and Potato Curry",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "80",
-          "Total Fat 1g": "1%",
-          "Saturated Fat 0g": "1%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 133mg": "9%",
-          "Total Carbohydrate 18g": "7%",
-          "Dietary Fiber 2g": "10%",
-          "Sugars 2g": "4%",
-          "Protein 3g": "3%",
-          "Vitamin A": "3%",
-          "Vitamin C": "16%",
-          "Calcium": "1%",
-          "Iron": "4%"
-        }
-      },
-      {
-        "name": "Basmati Rice",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "193",
-          "Total Fat 2g": "3%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 356mg": "24%",
-          "Total Carbohydrate 43g": "16%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 0g": "0%",
-          "Protein 4g": "5%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "0%",
-          "Iron": "7%"
-        }
-      },
-      {
-        "name": "Rajma",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "124",
-          "Total Fat 5g": "8%",
-          "Saturated Fat 0g": "2%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 299mg": "20%",
-          "Total Carbohydrate 15g": "6%",
-          "Dietary Fiber 3g": "13%",
-          "Sugars 2g": "4%",
-          "Protein 4g": "6%",
-          "Vitamin A": "5%",
-          "Vitamin C": "10%",
-          "Calcium": "3%",
-          "Iron": "10%"
-        }
-      },
-      {
-        "name": "Cilantro Chutney",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1 oz serving (28g)",
-          "Calories": "10",
-          "Total Fat 1g": "1%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 210mg": "14%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 1g": "2%",
-          "Protein 0g": "0%",
-          "Vitamin A": "%",
-          "Vitamin C": "%",
-          "Calcium": "1%",
-          "Iron": "2%"
-        }
-      },
-      {
-        "name": "Crispy Veggie Patty on White Bun",
-        "station": "24 Carrots",
+        "name": "Parmesan & Green Onion Potatoes",
+        "station": "Signature Maize",
         "allergens": [
-          "sesame-seed",
-          "soy",
-          "wheat_barley_rye"
+          "milk",
+          "soy"
         ],
         "traits": [
-          "mhealthy4",
-          "vegan",
+          "glutenfree",
+          "mhealthy1",
+          "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Sandwich (106g)",
-          "Calories": "244",
-          "Total Fat 9g": "13%",
-          "Saturated Fat 1g": "7%",
+          "Serving Size": "1/2 Cup (85g)",
+          "Calories": "112",
+          "Total Fat 5g": "8%",
+          "Saturated Fat 3g": "11%",
           "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 465mg": "31%",
-          "Total Carbohydrate 35g": "13%",
-          "Dietary Fiber 4g": "15%",
-          "Sugars 4g": "7%",
-          "Protein 9g": "12%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "4%",
-          "Iron": "13%"
+          "Cholesterol 4mg": "1%",
+          "Sodium 246mg": "16%",
+          "Total Carbohydrate 15g": "5%",
+          "Dietary Fiber 1g": "5%",
+          "Sugars 1g": "3%",
+          "Protein 3g": "4%",
+          "Vitamin A": "1%",
+          "Vitamin C": "16%",
+          "Calcium": "5%",
+          "Iron": "1%"
         }
       },
       {
-        "name": "Roasted Green Beans",
-        "station": "24 Carrots",
+        "name": "Broccolini Saute",
+        "station": "Signature Maize",
         "allergens": [],
         "traits": [
           "glutenfree",
@@ -2140,20 +1802,146 @@
         ],
         "nutrition": {
           "Serving Size": "3 oz Serving (85g)",
-          "Calories": "37",
-          "Total Fat 2g": "2%",
+          "Calories": "54",
+          "Total Fat 3g": "5%",
           "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 41mg": "3%",
-          "Total Carbohydrate 5g": "2%",
+          "Sodium 118mg": "8%",
+          "Total Carbohydrate 6g": "2%",
           "Dietary Fiber 2g": "9%",
-          "Sugars 2g": "5%",
-          "Protein 2g": "2%",
+          "Sugars 2g": "3%",
+          "Protein 3g": "3%",
           "Vitamin A": "11%",
-          "Vitamin C": "14%",
-          "Calcium": "3%",
+          "Vitamin C": "134%",
+          "Calcium": "4%",
           "Iron": "4%"
+        }
+      },
+      {
+        "name": "Balsamic Marinated Seitan",
+        "station": "24 Carrots",
+        "allergens": [
+          "alcohol",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy4",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "3 oz Serving (94g)",
+          "Calories": "239",
+          "Total Fat 20g": "30%",
+          "Saturated Fat 1g": "6%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 444mg": "30%",
+          "Total Carbohydrate 4g": "1%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 1g": "1%",
+          "Protein 14g": "19%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "1%",
+          "Iron": "4%"
+        }
+      },
+      {
+        "name": "Romesco Sauce with Almonds",
+        "station": "24 Carrots",
+        "allergens": [
+          "peanuts",
+          "tree-nuts",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1 oz Serving (28g)",
+          "Calories": "42",
+          "Total Fat 3g": "5%",
+          "Saturated Fat 0g": "1%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 72mg": "5%",
+          "Total Carbohydrate 3g": "1%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 1g": "2%",
+          "Protein 1g": "1%",
+          "Vitamin A": "1%",
+          "Vitamin C": "2%",
+          "Calcium": "1%",
+          "Iron": "1%"
+        }
+      },
+      {
+        "name": "Couscous with Parsley",
+        "station": "24 Carrots",
+        "allergens": [
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy3",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (96g)",
+          "Calories": "103",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 24mg": "2%",
+          "Total Carbohydrate 21g": "8%",
+          "Dietary Fiber 1g": "6%",
+          "Sugars 1g": "1%",
+          "Protein 4g": "5%",
+          "Vitamin A": "1%",
+          "Vitamin C": "1%",
+          "Calcium": "1%",
+          "Iron": "2%"
+        }
+      },
+      {
+        "name": "Chef's Choice Vegetable",
+        "station": "24 Carrots",
+        "allergens": [],
+        "traits": [],
+        "nutrition": {}
+      },
+      {
+        "name": "Carrot Coins",
+        "station": "24 Carrots",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "47",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 57mg": "4%",
+          "Total Carbohydrate 10g": "4%",
+          "Dietary Fiber 3g": "14%",
+          "Sugars 6g": "11%",
+          "Protein 1g": "2%",
+          "Vitamin A": "37%",
+          "Vitamin C": "8%",
+          "Calcium": "2%",
+          "Iron": "0%"
         }
       },
       {
@@ -2186,91 +1974,65 @@
         }
       },
       {
-        "name": "Marrakesh Chicken Breast",
+        "name": "Beef and Lamb Kofta",
         "station": "Halal",
-        "allergens": [],
+        "allergens": [
+          "beef"
+        ],
         "traits": [
           "glutenfree",
           "halal",
-          "mhealthy5",
-          "carbonmedium"
+          "mhealthy2",
+          "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Piece (85g)",
-          "Calories": "131",
-          "Total Fat 7g": "10%",
-          "Saturated Fat 0g": "1%",
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "175",
+          "Total Fat 13g": "20%",
+          "Saturated Fat 6g": "25%",
           "Trans Fat 0g": "",
-          "Cholesterol 51mg": "17%",
-          "Sodium 72mg": "5%",
-          "Total Carbohydrate 0g": "0%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 0g": "0%",
-          "Protein 17g": "23%",
-          "Vitamin A": "1%",
-          "Vitamin C": "1%",
-          "Calcium": "0%",
-          "Iron": "5%"
+          "Cholesterol 44mg": "15%",
+          "Sodium 309mg": "21%",
+          "Total Carbohydrate 2g": "1%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 1g": "1%",
+          "Protein 11g": "15%",
+          "Vitamin A": "11%",
+          "Vitamin C": "8%",
+          "Calcium": "2%",
+          "Iron": "7%"
         }
       },
       {
-        "name": "Seasoned Roasted Potatoes",
+        "name": "Mediterranean Yellow Rice",
         "station": "Halal",
         "allergens": [],
         "traits": [
           "glutenfree",
-          "mhealthy5",
+          "mhealthy1",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "5 oz Serving (142g)",
-          "Calories": "165",
-          "Total Fat 4g": "6%",
-          "Saturated Fat 0g": "1%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 27mg": "2%",
-          "Total Carbohydrate 28g": "10%",
-          "Dietary Fiber 3g": "11%",
-          "Sugars 3g": "5%",
-          "Protein 3g": "4%",
-          "Vitamin A": "1%",
-          "Vitamin C": "33%",
-          "Calcium": "1%",
-          "Iron": "3%"
-        }
-      },
-      {
-        "name": "Spinach Saute",
-        "station": "Halal",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Serving (43g)",
-          "Calories": "23",
-          "Total Fat 2g": "3%",
+          "Serving Size": "4 oz Serving (113g)",
+          "Calories": "121",
+          "Total Fat 4g": "5%",
           "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 85mg": "6%",
-          "Total Carbohydrate 1g": "1%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 0g": "0%",
-          "Protein 1g": "2%",
-          "Vitamin A": "74%",
-          "Vitamin C": "19%",
-          "Calcium": "4%",
-          "Iron": "6%"
+          "Sodium 752mg": "50%",
+          "Total Carbohydrate 22g": "8%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 1g": "1%",
+          "Protein 2g": "3%",
+          "Vitamin A": "6%",
+          "Vitamin C": "10%",
+          "Calcium": "2%",
+          "Iron": "8%"
         }
       },
       {
-        "name": "Falafel Relish",
+        "name": "Charred Grape Tomatoes",
         "station": "Halal",
         "allergens": [],
         "traits": [
@@ -2280,20 +2042,48 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/8 cup (28g)",
-          "Calories": "11",
-          "Total Fat 1g": "1%",
+          "Serving Size": "Ounce (28g)",
+          "Calories": "8",
+          "Total Fat 0g": "0%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 17mg": "1%",
+          "Sodium 23mg": "1%",
           "Total Carbohydrate 1g": "0%",
           "Dietary Fiber 0g": "1%",
-          "Sugars 1g": "1%",
+          "Sugars 1g": "2%",
           "Protein 0g": "0%",
-          "Vitamin A": "2%",
-          "Vitamin C": "9%",
+          "Vitamin A": "3%",
+          "Vitamin C": "6%",
           "Calcium": "0%",
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Garlic Sauce",
+        "station": "Halal",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "2 Tablespoons (28g)",
+          "Calories": "167",
+          "Total Fat 19g": "28%",
+          "Saturated Fat 1g": "6%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 74mg": "5%",
+          "Total Carbohydrate 2g": "1%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 0g": "0%",
+          "Protein 0g": "0%",
+          "Vitamin A": "0%",
+          "Vitamin C": "6%",
+          "Calcium": "1%",
           "Iron": "0%"
         }
       },
@@ -2392,34 +2182,35 @@
         "nutrition": {}
       },
       {
-        "name": "Buffalo Chicken Pizza",
+        "name": "Avocado Bacon Pizza",
         "station": "Pizziti",
         "allergens": [
           "eggs",
           "milk",
+          "pork",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
           "mhealthy2",
-          "carbonlow"
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "Slice (112g)",
-          "Calories": "290",
-          "Total Fat 8g": "13%",
-          "Saturated Fat 4g": "16%",
+          "Serving Size": "Slice (118g)",
+          "Calories": "316",
+          "Total Fat 15g": "22%",
+          "Saturated Fat 5g": "21%",
           "Trans Fat 0g": "",
-          "Cholesterol 36mg": "12%",
-          "Sodium 695mg": "46%",
-          "Total Carbohydrate 29g": "11%",
-          "Dietary Fiber 1g": "4%",
+          "Cholesterol 26mg": "9%",
+          "Sodium 599mg": "40%",
+          "Total Carbohydrate 27g": "10%",
+          "Dietary Fiber 2g": "9%",
           "Sugars 1g": "3%",
-          "Protein 17g": "23%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "15%",
-          "Iron": "12%"
+          "Protein 14g": "18%",
+          "Vitamin A": "5%",
+          "Vitamin C": "6%",
+          "Calcium": "19%",
+          "Iron": "10%"
         }
       },
       {
@@ -2456,7 +2247,7 @@
         }
       },
       {
-        "name": "Cheese Pizza",
+        "name": "Feta Cheese Bread",
         "station": "Pizziti",
         "allergens": [
           "eggs",
@@ -2467,24 +2258,24 @@
         "traits": [
           "mhealthy2",
           "vegetarian",
-          "carbonlow"
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "Slice (105g)",
-          "Calories": "283",
-          "Total Fat 8g": "12%",
-          "Saturated Fat 3g": "15%",
+          "Serving Size": "Piece (58g)",
+          "Calories": "176",
+          "Total Fat 6g": "9%",
+          "Saturated Fat 3g": "12%",
           "Trans Fat 0g": "",
-          "Cholesterol 21mg": "7%",
-          "Sodium 540mg": "36%",
-          "Total Carbohydrate 33g": "12%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 2g": "4%",
-          "Protein 12g": "16%",
+          "Cholesterol 15mg": "5%",
+          "Sodium 363mg": "24%",
+          "Total Carbohydrate 19g": "7%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 1g": "2%",
+          "Protein 8g": "10%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "18%",
-          "Iron": "15%"
+          "Calcium": "13%",
+          "Iron": "10%"
         }
       },
       {
@@ -2520,33 +2311,148 @@
         }
       },
       {
-        "name": "Turkey Burger on White Bun",
+        "name": "Sliced American Cheese",
         "station": "Wild Fire Maize",
         "allergens": [
-          "sesame-seed",
-          "soy",
-          "wheat_barley_rye"
+          "milk",
+          "soy"
         ],
         "traits": [
+          "glutenfree",
           "mhealthy3",
+          "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Burger (165g)",
-          "Calories": "264",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 4g": "20%",
+          "Serving Size": "Slice (14g)",
+          "Calories": "51",
+          "Total Fat 5g": "7%",
+          "Saturated Fat 3g": "12%",
           "Trans Fat 0g": "",
-          "Cholesterol 100mg": "33%",
-          "Sodium 717mg": "48%",
-          "Total Carbohydrate 17g": "6%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 2g": "3%",
-          "Protein 23g": "31%",
+          "Cholesterol 13mg": "4%",
+          "Sodium 253mg": "17%",
+          "Total Carbohydrate 1g": "0%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 1g": "1%",
+          "Protein 3g": "3%",
+          "Vitamin A": "%",
+          "Vitamin C": "0%",
+          "Calcium": "7%",
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Wolverine Sauce",
+        "station": "Wild Fire Maize",
+        "allergens": [
+          "eggs"
+        ],
+        "traits": [
+          "glutenfree",
+          "mhealthy2",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/8 Cup (28g)",
+          "Calories": "103",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 1g": "6%",
+          "Trans Fat 0g": "",
+          "Cholesterol 5mg": "2%",
+          "Sodium 263mg": "18%",
+          "Total Carbohydrate 5g": "2%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 4g": "8%",
+          "Protein 0g": "0%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "3%",
-          "Iron": "6%"
+          "Calcium": "1%",
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Shredded Lettuce",
+        "station": "Wild Fire Maize",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1 oz Serving (28g)",
+          "Calories": "4",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 3mg": "0%",
+          "Total Carbohydrate 1g": "0%",
+          "Dietary Fiber 0g": "1%",
+          "Sugars 1g": "1%",
+          "Protein 0g": "0%",
+          "Vitamin A": "2%",
+          "Vitamin C": "1%",
+          "Calcium": "0%",
+          "Iron": "1%"
+        }
+      },
+      {
+        "name": "Chopped Onions",
+        "station": "Wild Fire Maize",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Tablespoon (10g)",
+          "Calories": "4",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 0mg": "0%",
+          "Total Carbohydrate 1g": "0%",
+          "Dietary Fiber 0g": "1%",
+          "Sugars 0g": "1%",
+          "Protein 0g": "0%",
+          "Vitamin A": "0%",
+          "Vitamin C": "1%",
+          "Calcium": "0%",
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Dill Pickle Chips",
+        "station": "Wild Fire Maize",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "4 Chips (15g)",
+          "Calories": "5",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 237mg": "16%",
+          "Total Carbohydrate 1g": "0%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 1g": "2%",
+          "Protein 0g": "0%",
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "0%",
+          "Iron": "0%"
         }
       },
       {
@@ -2579,39 +2485,41 @@
         }
       },
       {
-        "name": "Jenny's Chinese Braised Beef",
+        "name": "General Tso Chicken",
         "station": "Two Oceans",
         "allergens": [
           "alcohol",
-          "beef",
-          "shellfish",
+          "eggs",
+          "item-is-deep-fried",
+          "sesame-seed",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy2",
-          "carbonhigh"
+          "mhealthy3",
+          "spicy",
+          "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "6 oz (170g)",
-          "Calories": "158",
-          "Total Fat 8g": "12%",
+          "Serving Size": "1/2 Cup (129g)",
+          "Calories": "265",
+          "Total Fat 15g": "22%",
           "Saturated Fat 2g": "8%",
-          "Trans Fat 2g": "",
-          "Cholesterol 29mg": "10%",
-          "Sodium 334mg": "22%",
-          "Total Carbohydrate 9g": "3%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 4g": "8%",
-          "Protein 10g": "14%",
-          "Vitamin A": "23%",
-          "Vitamin C": "35%",
-          "Calcium": "5%",
-          "Iron": "9%"
+          "Trans Fat 0g": "",
+          "Cholesterol 23mg": "8%",
+          "Sodium 868mg": "58%",
+          "Total Carbohydrate 22g": "8%",
+          "Dietary Fiber 1g": "3%",
+          "Sugars 8g": "16%",
+          "Protein 11g": "15%",
+          "Vitamin A": "9%",
+          "Vitamin C": "13%",
+          "Calcium": "2%",
+          "Iron": "6%"
         }
       },
       {
-        "name": "Brown Rice",
+        "name": "Medium Grain Rice",
         "station": "Two Oceans",
         "allergens": [],
         "traits": [
@@ -2621,199 +2529,292 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (93g)",
-          "Calories": "163",
-          "Total Fat 1g": "2%",
-          "Saturated Fat 0g": "1%",
-          "Trans Fat": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 3mg": "0%",
-          "Total Carbohydrate 34g": "12%",
-          "Dietary Fiber 2g": "6%",
-          "Sugars 0g": "1%",
-          "Protein 4g": "5%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "4%"
-        }
-      },
-      {
-        "name": "Char Grilled Baby Bok Choy",
-        "station": "Two Oceans",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "4 Oz (113g)",
-          "Calories": "94",
-          "Total Fat 10g": "15%",
-          "Saturated Fat 1g": "3%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 222mg": "15%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 1g": "2%",
-          "Protein 1g": "2%",
-          "Vitamin A": "77%",
-          "Vitamin C": "39%",
-          "Calcium": "8%",
-          "Iron": "5%"
-        }
-      },
-      {
-        "name": "Navy Bean Soup",
-        "station": "Kosher",
-        "allergens": [
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "kosher",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Cups (247g)",
-          "Calories": "147",
-          "Total Fat 8g": "11%",
-          "Saturated Fat 1g": "4%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 225mg": "15%",
-          "Total Carbohydrate 23g": "8%",
-          "Dietary Fiber 11g": "44%",
-          "Sugars 2g": "4%",
-          "Protein 7g": "10%",
-          "Vitamin A": "4%",
-          "Vitamin C": "2%",
-          "Calcium": "3%",
-          "Iron": "12%"
-        }
-      },
-      {
-        "name": "Beef Stew",
-        "station": "Kosher",
-        "allergens": [
-          "beef",
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "kosher",
-          "mhealthy4",
-          "carbonhigh"
-        ],
-        "nutrition": {
           "Serving Size": "1/2 Cup (113g)",
-          "Calories": "81",
-          "Total Fat 3g": "4%",
-          "Saturated Fat 1g": "5%",
-          "Trans Fat 0g": "",
-          "Cholesterol 15mg": "5%",
-          "Sodium 48mg": "3%",
-          "Total Carbohydrate 8g": "3%",
-          "Dietary Fiber 1g": "6%",
-          "Sugars 2g": "4%",
-          "Protein 6g": "8%",
-          "Vitamin A": "5%",
-          "Vitamin C": "4%",
-          "Calcium": "1%",
-          "Iron": "4%"
-        }
-      },
-      {
-        "name": "Potato, Lentil, and Coconut Curry",
-        "station": "Kosher",
-        "allergens": [
-          "coconut"
-        ],
-        "traits": [
-          "kosher",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "8 oz Serving (227g)",
-          "Calories": "460",
-          "Total Fat 16g": "24%",
-          "Saturated Fat 8g": "34%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 1658mg": "111%",
-          "Total Carbohydrate 67g": "24%",
-          "Dietary Fiber 9g": "35%",
-          "Sugars 11g": "22%",
-          "Protein 15g": "20%",
-          "Vitamin A": "38%",
-          "Vitamin C": "18%",
-          "Calcium": "7%",
-          "Iron": "42%"
-        }
-      },
-      {
-        "name": "Rice Pilaf",
-        "station": "Kosher",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "kosher",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "119",
-          "Total Fat 2g": "2%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 3mg": "0%",
-          "Total Carbohydrate 23g": "8%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 0g": "0%",
-          "Protein 3g": "3%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "0%",
-          "Iron": "5%"
-        }
-      },
-      {
-        "name": "Carrot Coins",
-        "station": "Kosher",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "kosher",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "47",
+          "Calories": "167",
           "Total Fat 0g": "0%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 57mg": "4%",
-          "Total Carbohydrate 10g": "4%",
-          "Dietary Fiber 3g": "14%",
-          "Sugars 6g": "11%",
-          "Protein 1g": "2%",
-          "Vitamin A": "37%",
-          "Vitamin C": "8%",
-          "Calcium": "2%",
+          "Sodium 379mg": "25%",
+          "Total Carbohydrate 39g": "14%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 0g": "0%",
+          "Protein 3g": "4%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
+          "Iron": "12%"
+        }
+      },
+      {
+        "name": "Fried Chicken",
+        "station": "Smoke",
+        "allergens": [
+          "eggs",
+          "item-is-deep-fried",
+          "milk",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy1",
+          "carbonmedium"
+        ],
+        "nutrition": {
+          "Serving Size": "Piece (102g)",
+          "Calories": "300",
+          "Total Fat 21g": "32%",
+          "Saturated Fat 5g": "24%",
+          "Trans Fat 0g": "",
+          "Cholesterol 101mg": "34%",
+          "Sodium 367mg": "24%",
+          "Total Carbohydrate 5g": "2%",
+          "Dietary Fiber 0g": "1%",
+          "Sugars 0g": "0%",
+          "Protein 21g": "28%",
+          "Vitamin A": "3%",
+          "Vitamin C": "2%",
+          "Calcium": "3%",
+          "Iron": "4%"
+        }
+      },
+      {
+        "name": "Honey Hot Sauce",
+        "station": "Smoke",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy4",
+          "spicy",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 oz Serving (26g)",
+          "Calories": "65",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 109mg": "7%",
+          "Total Carbohydrate 19g": "7%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 19g": "37%",
+          "Protein 0g": "0%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
           "Iron": "0%"
+        }
+      },
+      {
+        "name": "Macaroni & Cheese",
+        "station": "Smoke",
+        "allergens": [
+          "milk",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy2",
+          "vegetarian",
+          "carbonhigh"
+        ],
+        "nutrition": {
+          "Serving Size": "4 oz (113g)",
+          "Calories": "231",
+          "Total Fat 13g": "20%",
+          "Saturated Fat 7g": "33%",
+          "Trans Fat 0g": "",
+          "Cholesterol 35mg": "12%",
+          "Sodium 612mg": "41%",
+          "Total Carbohydrate 21g": "7%",
+          "Dietary Fiber 1g": "3%",
+          "Sugars 4g": "7%",
+          "Protein 9g": "12%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "21%",
+          "Iron": "4%"
+        }
+      },
+      {
+        "name": "Garlic Dill Pickle Slaw",
+        "station": "Smoke",
+        "allergens": [
+          "eggs"
+        ],
+        "traits": [
+          "glutenfree",
+          "mhealthy1",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "4 oz Serving (136g)",
+          "Calories": "254",
+          "Total Fat 26g": "39%",
+          "Saturated Fat 4g": "18%",
+          "Trans Fat 0g": "",
+          "Cholesterol 13mg": "4%",
+          "Sodium 526mg": "35%",
+          "Total Carbohydrate 6g": "2%",
+          "Dietary Fiber 2g": "7%",
+          "Sugars 4g": "7%",
+          "Protein 1g": "1%",
+          "Vitamin A": "1%",
+          "Vitamin C": "39%",
+          "Calcium": "3%",
+          "Iron": "2%"
+        }
+      },
+      {
+        "name": "Chicken Noodle Soup",
+        "station": "Kosher",
+        "allergens": [
+          "eggs",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "kosher",
+          "mhealthy1",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Cups (247g)",
+          "Calories": "180",
+          "Total Fat 10g": "15%",
+          "Saturated Fat 3g": "14%",
+          "Trans Fat 0g": "",
+          "Cholesterol 32mg": "11%",
+          "Sodium 736mg": "49%",
+          "Total Carbohydrate 12g": "4%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 3g": "6%",
+          "Protein 8g": "11%",
+          "Vitamin A": "5%",
+          "Vitamin C": "2%",
+          "Calcium": "2%",
+          "Iron": "3%"
+        }
+      },
+      {
+        "name": "Horseradish Crusted Salmon Fillet",
+        "station": "Kosher",
+        "allergens": [
+          "fish",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "kosher",
+          "mhealthy5",
+          "carbonmedium"
+        ],
+        "nutrition": {
+          "Serving Size": "3 oz Portion (85g)",
+          "Calories": "179",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 3g": "13%",
+          "Trans Fat 0g": "",
+          "Cholesterol 27mg": "9%",
+          "Sodium 311mg": "21%",
+          "Total Carbohydrate 11g": "4%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 0g": "1%",
+          "Protein 13g": "17%",
+          "Vitamin A": "4%",
+          "Vitamin C": "3%",
+          "Calcium": "1%",
+          "Iron": "5%"
+        }
+      },
+      {
+        "name": "Herbed Tofu",
+        "station": "Kosher",
+        "allergens": [
+          "soy"
+        ],
+        "traits": [
+          "glutenfree",
+          "kosher",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "180",
+          "Total Fat 14g": "21%",
+          "Saturated Fat 2g": "9%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 123mg": "8%",
+          "Total Carbohydrate 3g": "1%",
+          "Dietary Fiber 2g": "8%",
+          "Sugars 0g": "0%",
+          "Protein 13g": "18%",
+          "Vitamin A": "2%",
+          "Vitamin C": "6%",
+          "Calcium": "10%",
+          "Iron": "10%"
+        }
+      },
+      {
+        "name": "Roasted Garlic Smashed Yukon Potatoes",
+        "station": "Kosher",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "kosher",
+          "mhealthy3",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/2 Cup (85g)",
+          "Calories": "90",
+          "Total Fat 2g": "3%",
+          "Saturated Fat 0g": "1%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 61mg": "4%",
+          "Total Carbohydrate 16g": "6%",
+          "Dietary Fiber 2g": "6%",
+          "Sugars 2g": "3%",
+          "Protein 2g": "2%",
+          "Vitamin A": "0%",
+          "Vitamin C": "19%",
+          "Calcium": "0%",
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Green Beans Roasted",
+        "station": "Kosher",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "kosher",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "37",
+          "Total Fat 2g": "2%",
+          "Saturated Fat 0g": "1%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 41mg": "3%",
+          "Total Carbohydrate 5g": "2%",
+          "Dietary Fiber 2g": "9%",
+          "Sugars 2g": "5%",
+          "Protein 2g": "2%",
+          "Vitamin A": "11%",
+          "Vitamin C": "14%",
+          "Calcium": "3%",
+          "Iron": "4%"
         }
       },
       {
@@ -2875,7 +2876,7 @@
         }
       },
       {
-        "name": "Sandwiches Made to Order",
+        "name": "No Service at this Time",
         "station": "Deli",
         "allergens": [],
         "traits": [],
@@ -2914,7 +2915,7 @@
         }
       },
       {
-        "name": "Chocolate Chunk Cookies",
+        "name": "Vanilla and Chocolate Swiss Roll",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -2925,28 +2926,28 @@
         "traits": [
           "mhealthy1",
           "vegetarian",
-          "carbonlow"
+          "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "Cookie (35g)",
-          "Calories": "152",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 3g": "14%",
+          "Serving Size": "Slice (101g)",
+          "Calories": "383",
+          "Total Fat 24g": "36%",
+          "Saturated Fat 13g": "58%",
           "Trans Fat 0g": "",
-          "Cholesterol 5mg": "2%",
-          "Sodium 117mg": "8%",
-          "Total Carbohydrate 21g": "8%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 13g": "26%",
-          "Protein 2g": "3%",
-          "Vitamin A": "4%",
+          "Cholesterol 81mg": "27%",
+          "Sodium 189mg": "13%",
+          "Total Carbohydrate 36g": "13%",
+          "Dietary Fiber 0g": "2%",
+          "Sugars 28g": "57%",
+          "Protein 4g": "5%",
+          "Vitamin A": "8%",
           "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "6%"
+          "Calcium": "4%",
+          "Iron": "3%"
         }
       },
       {
-        "name": "Chocolate Peanut Butter Pie",
+        "name": "Ice Cream Sundae Bar",
         "station": "MBakery",
         "allergens": [
           "milk",
@@ -2955,56 +2956,89 @@
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy2",
-          "vegetarian",
+          "mhealthy1",
           "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "Slice (149g)",
-          "Calories": "660",
-          "Total Fat 47g": "71%",
-          "Saturated Fat 22g": "101%",
+          "Serving Size": "1/2 Cup Serving (136g)",
+          "Calories": "265",
+          "Total Fat 8g": "12%",
+          "Saturated Fat 5g": "22%",
           "Trans Fat 0g": "",
-          "Cholesterol 86mg": "29%",
-          "Sodium 367mg": "24%",
-          "Total Carbohydrate 52g": "19%",
-          "Dietary Fiber 3g": "14%",
-          "Sugars 39g": "78%",
-          "Protein 11g": "15%",
-          "Vitamin A": "1%",
+          "Cholesterol 22mg": "7%",
+          "Sodium 123mg": "8%",
+          "Total Carbohydrate 42g": "15%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 33g": "66%",
+          "Protein 4g": "5%",
+          "Vitamin A": "3%",
+          "Vitamin C": "3%",
+          "Calcium": "13%",
+          "Iron": "3%"
+        }
+      },
+      {
+        "name": "Decadence Brownie",
+        "station": "MBakery",
+        "allergens": [
+          "eggs",
+          "milk",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy1",
+          "vegetarian",
+          "carbonmedium"
+        ],
+        "nutrition": {
+          "Serving Size": "Brownie (74g)",
+          "Calories": "280",
+          "Total Fat 12g": "18%",
+          "Saturated Fat 6g": "29%",
+          "Trans Fat 0g": "",
+          "Cholesterol 63mg": "21%",
+          "Sodium 201mg": "13%",
+          "Total Carbohydrate 38g": "14%",
+          "Dietary Fiber 1g": "3%",
+          "Sugars 26g": "51%",
+          "Protein 5g": "7%",
+          "Vitamin A": "8%",
           "Vitamin C": "0%",
-          "Calcium": "4%",
+          "Calcium": "5%",
           "Iron": "6%"
         }
       },
       {
-        "name": "Chocolate Raspberry Cake",
+        "name": "Double Chocolate Cookie",
         "station": "MBakery",
         "allergens": [
+          "alcohol",
           "oats",
+          "soy",
           "wheat_barley_rye"
         ],
         "traits": [
           "mhealthy1",
           "vegan",
-          "carbonmedium"
+          "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Piece (118g)",
-          "Calories": "369",
-          "Total Fat 15g": "23%",
-          "Saturated Fat 4g": "18%",
+          "Serving Size": "Cookie (32g)",
+          "Calories": "123",
+          "Total Fat 5g": "8%",
+          "Saturated Fat 3g": "12%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 533mg": "36%",
-          "Total Carbohydrate 55g": "20%",
+          "Sodium 175mg": "12%",
+          "Total Carbohydrate 19g": "7%",
           "Dietary Fiber 1g": "3%",
-          "Sugars 42g": "83%",
-          "Protein 3g": "4%",
+          "Sugars 13g": "25%",
+          "Protein 2g": "2%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "8%",
-          "Iron": "4%"
+          "Calcium": "1%",
+          "Iron": "7%"
         }
       }
     ]
