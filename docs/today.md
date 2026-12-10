@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-09
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-09
-Retrieved: 2026-12-09T07:45:46.735993-05:00
+Retrieved: 2026-12-09T19:01:09.541048-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -23,7 +23,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Lemon Poppyseed Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 181; Total Fat 9g: 13%; Saturated Fat 2g: 8%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 3%; Protein 2g: 2%
 - Honey Glazed Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (82g); Calories: 301; Total Fat 15g: 22%; Saturated Fat 7g: 33%; Trans Fat 0g: ; Sodium 269mg: 18%; Total Carbohydrate 41g: 15%; Dietary Fiber 1g: 4%; Protein 4g: 6%
 
-## Lunch (49 items)
+## Lunch (52 items)
 
 ### Soup
 - Shrimp Bisque — listed allergens: alcohol, fish, milk, shellfish, soy, wheat_barley_rye | Serving Size: Cup (254g); Calories: 433; Total Fat 36g: 55%; Saturated Fat 24g: 107%; Trans Fat 0g: ; Sodium 1000mg: 67%; Total Carbohydrate 15g: 5%; Dietary Fiber 1g: 2%; Protein 7g: 9%
@@ -80,14 +80,15 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### Kosher
 - Navy Bean Soup — listed allergens: soy, wheat_barley_rye | Serving Size: Cups (247g); Calories: 147; Total Fat 8g: 11%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 225mg: 15%; Total Carbohydrate 23g: 8%; Dietary Fiber 11g: 44%; Protein 7g: 10%
 - Turkey Hot Dog — listed allergens: eggs, soy, wheat_barley_rye | Serving Size: Hot Dog (150g); Calories: 424; Total Fat 14g: 21%; Saturated Fat 3g: 15%; Trans Fat 0g: ; Sodium 1115mg: 74%; Total Carbohydrate 53g: 19%; Dietary Fiber 7g: 28%; Protein 21g: 27%
-- Potato Chips — Serving Size: 1 oz Serving (28g); Calories: 160; Total Fat 10g: 15%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 170mg: 11%; Total Carbohydrate 15g: 5%; Dietary Fiber 1g: 5%; Protein 2g: 3%
-- Quinoa Stuffed Peppers — listed allergens: sesame-seed | Serving Size: Pepper (239g); Calories: 221; Total Fat 11g: 16%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 339mg: 23%; Total Carbohydrate 26g: 10%; Dietary Fiber 6g: 22%; Protein 7g: 9%
+- Ruffles Potato Chips — Serving Size: 1 oz Serving (28g); Calories: 160; Total Fat 10g: 15%; Saturated Fat 2g: 7%; Trans Fat 2g: ; Sodium 150mg: 10%; Total Carbohydrate 15g: 5%; Dietary Fiber 1g: 4%; Protein 2g: 3%
+- Lentil Sloppy Joe Slider on Pretzel Bun — listed allergens: alcohol, eggs, milk, soy, wheat_barley_rye | Serving Size: slider (78g); Calories: 132; Total Fat 3g: 5%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 435mg: 29%; Total Carbohydrate 23g: 8%; Dietary Fiber 3g: 11%; Protein 5g: 6%
 - Napa Slaw — Serving Size: 1/2 Cup (113g); Calories: 34; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 255mg: 17%; Total Carbohydrate 7g: 3%; Dietary Fiber 2g: 6%; Protein 1g: 2%
+- Red Velvet Cookies — listed allergens: eggs, soy, wheat_barley_rye | Serving Size: Cookie (28g); Calories: 162; Total Fat 9g: 14%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 135mg: 9%; Total Carbohydrate 19g: 7%; Dietary Fiber 0g: 0%; Protein 1g: 1%
 - Romaine Salad — Serving Size: Serving (57g); Calories: 15; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 10mg: 1%; Total Carbohydrate 3g: 1%; Dietary Fiber 1g: 4%; Protein 1g: 1%
 - Fresh Fruit Cup — Serving Size: 1/2 Cup (113g); Calories: 177; Total Fat 1g: 1%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 40mg: 3%; Total Carbohydrate 43g: 16%; Dietary Fiber 4g: 17%; Protein 3g: 4%
 
 ### Breads and Rolls
-- Cracked Wheat Bread — listed allergens: soy, wheat_barley_rye | Serving Size: Slice (16g); Calories: 38; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 63mg: 4%; Total Carbohydrate 7g: 3%; Dietary Fiber 0g: 2%; Protein 2g: 2%
+- Assorted Rolls — listed allergens: sesame-seed, wheat_barley_rye | Serving Size: Roll (40g); Calories: 131; Total Fat 3g: 5%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 196mg: 13%; Total Carbohydrate 21g: 8%; Dietary Fiber 2g: 8%; Protein 5g: 6%
 - Whipped Butter — listed allergens: milk | Serving Size: Tablespoon (14g); Calories: 102; Total Fat 12g: 17%; Saturated Fat 7g: 33%; Trans Fat 1g: ; Sodium 0mg: 0%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 - Whipped Margarine — listed allergens: soy | Serving Size: Tablespoon (9g); Calories: 67; Total Fat 7g: 11%; Saturated Fat 3g: 15%; Trans Fat 0g: ; Sodium 74mg: 5%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 
@@ -99,8 +100,10 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Maize and Blue Cookies — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 152; Total Fat 7g: 11%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 22g: 8%; Dietary Fiber 0g: 0%; Protein 2g: 3%
 - Orange Creamsicle Rice Krispy Treats — listed allergens: beef, milk, oats, pork, wheat_barley_rye | Serving Size: piece (48g); Calories: 191; Total Fat 5g: 8%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 120mg: 8%; Total Carbohydrate 35g: 13%; Dietary Fiber 0g: 0%; Protein 1g: 2%
 - Chocolate Raspberry Cake — listed allergens: oats, wheat_barley_rye | Serving Size: Piece (118g); Calories: 369; Total Fat 15g: 23%; Saturated Fat 4g: 18%; Trans Fat 0g: ; Sodium 533mg: 36%; Total Carbohydrate 55g: 20%; Dietary Fiber 1g: 3%; Protein 3g: 4%
+- Oatmeal Raisin Cookies — listed allergens: eggs, milk, oats, wheat_barley_rye | Serving Size: Cookie (33g); Calories: 133; Total Fat 6g: 9%; Saturated Fat 2g: 9%; Trans Fat 0g: ; Sodium 100mg: 7%; Total Carbohydrate 20g: 7%; Dietary Fiber 1g: 4%; Protein 2g: 3%
+- Vegan Raspberry Hazelnut Linzer Cookies — listed allergens: soy, tree-nuts, wheat_barley_rye | Serving Size: Cookie (41g); Calories: 163; Total Fat 9g: 13%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 157mg: 10%; Total Carbohydrate 20g: 7%; Dietary Fiber 2g: 7%; Protein 1g: 2%
 
-## Dinner (39 items)
+## Dinner (40 items)
 
 ### Soup
 - Shrimp Bisque — listed allergens: alcohol, fish, milk, shellfish, soy, wheat_barley_rye | Serving Size: Cups (227g); Calories: 387; Total Fat 32g: 49%; Saturated Fat 21g: 96%; Trans Fat 0g: ; Sodium 894mg: 60%; Total Carbohydrate 13g: 5%; Dietary Fiber 1g: 2%; Protein 6g: 8%
@@ -117,7 +120,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Rajma — Serving Size: 1/2 Cup (113g); Calories: 124; Total Fat 5g: 8%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 299mg: 20%; Total Carbohydrate 15g: 6%; Dietary Fiber 3g: 13%; Protein 4g: 6%
 - Cilantro Chutney — Serving Size: 1 oz serving (28g); Calories: 10; Total Fat 1g: 1%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 210mg: 14%; Total Carbohydrate 2g: 1%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 - Crispy Veggie Patty on White Bun — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: Sandwich (106g); Calories: 244; Total Fat 9g: 13%; Saturated Fat 1g: 7%; Trans Fat 0g: ; Sodium 465mg: 31%; Total Carbohydrate 35g: 13%; Dietary Fiber 4g: 15%; Protein 9g: 12%
-- Roasted Broccoli — Serving Size: 3 oz Serving (85g); Calories: 42; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 64mg: 4%; Total Carbohydrate 6g: 2%; Dietary Fiber 2g: 9%; Protein 2g: 3%
+- Roasted Green Beans — Serving Size: 3 oz Serving (85g); Calories: 37; Total Fat 2g: 2%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 41mg: 3%; Total Carbohydrate 5g: 2%; Dietary Fiber 2g: 9%; Protein 2g: 2%
 - Sunshine Quinoa Salad — Serving Size: 4 oz Serving (113g); Calories: 105; Total Fat 5g: 8%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 287mg: 19%; Total Carbohydrate 13g: 5%; Dietary Fiber 2g: 7%; Protein 2g: 3%
 
 ### Halal
@@ -142,11 +145,12 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### Wild Fire Maize
 - Beef and Mushroom Blended Burger — listed allergens: beef, sesame-seed, soy, wheat_barley_rye | Serving Size: Hamburger (120g); Calories: 281; Total Fat 14g: 21%; Saturated Fat 5g: 23%; Trans Fat 1g: ; Sodium 242mg: 16%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 3%; Protein 21g: 28%
 - Turkey Burger on White Bun — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: Burger (165g); Calories: 264; Total Fat 11g: 16%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 717mg: 48%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 3%; Protein 23g: 31%
-- Seasoned Curly Fries — listed allergens: item-is-deep-fried, wheat_barley_rye | Serving Size: 1/2 Cup (113g); Calories: 297; Total Fat 22g: 33%; Saturated Fat 2g: 10%; Trans Fat 0g: ; Sodium 480mg: 32%; Total Carbohydrate 27g: 10%; Dietary Fiber 1g: 5%; Protein 3g: 4%
+- French Fries — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (113g); Calories: 186; Total Fat 10g: 15%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 470mg: 31%; Total Carbohydrate 25g: 9%; Dietary Fiber 1g: 5%; Protein 1g: 2%
 
 ### Two Oceans
-- Beef Teriyaki — listed allergens: alcohol, beef, sesame-seed, soy, wheat_barley_rye | Serving Size: 1/2 Cup (113g); Calories: 187; Total Fat 5g: 7%; Saturated Fat 2g: 11%; Trans Fat 0g: ; Sodium 417mg: 28%; Total Carbohydrate 11g: 4%; Dietary Fiber 1g: 3%; Protein 20g: 26%
-- Medium Grain Rice — Serving Size: 1/2 Cup (113g); Calories: 167; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 379mg: 25%; Total Carbohydrate 39g: 14%; Dietary Fiber 1g: 4%; Protein 3g: 4%
+- Jenny's Chinese Braised Beef — listed allergens: alcohol, beef, shellfish, soy, wheat_barley_rye | Serving Size: 6 oz (170g); Calories: 158; Total Fat 8g: 12%; Saturated Fat 2g: 8%; Trans Fat 2g: ; Sodium 334mg: 22%; Total Carbohydrate 9g: 3%; Dietary Fiber 2g: 7%; Protein 10g: 14%
+- Brown Rice — Serving Size: 1/2 Cup (93g); Calories: 163; Total Fat 1g: 2%; Saturated Fat 0g: 1%; Trans Fat: ; Sodium 3mg: 0%; Total Carbohydrate 34g: 12%; Dietary Fiber 2g: 6%; Protein 4g: 5%
+- Char Grilled Baby Bok Choy — Serving Size: 4 Oz (113g); Calories: 94; Total Fat 10g: 15%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 222mg: 15%; Total Carbohydrate 2g: 1%; Dietary Fiber 1g: 4%; Protein 1g: 2%
 
 ### Kosher
 - Navy Bean Soup — listed allergens: soy, wheat_barley_rye | Serving Size: Cups (247g); Calories: 147; Total Fat 8g: 11%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 225mg: 15%; Total Carbohydrate 23g: 8%; Dietary Fiber 11g: 44%; Protein 7g: 10%
