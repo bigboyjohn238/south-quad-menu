@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-11
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-11
-Retrieved: 2026-12-11T06:15:39.631275-05:00
+Retrieved: 2026-12-11T06:45:53.061857-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -11,7 +11,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Oatmeal — listed allergens: oats | Serving Size: Cups (253g); Calories: 200; Total Fat 3g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 36g: 13%; Dietary Fiber 5g: 21%; Protein 7g: 9%
 
 ### Toast
-- Garlic Roasted Broccoli — Serving Size: 2 oz Serving (57g); Calories: 34; Total Fat 2g: 2%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 47mg: 3%; Total Carbohydrate 4g: 1%; Dietary Fiber 1g: 5%; Protein 2g: 3%
+- Carrot Coins — Serving Size: 1/2 Cup (113g); Calories: 47; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 57mg: 4%; Total Carbohydrate 10g: 4%; Dietary Fiber 3g: 14%; Protein 1g: 2%
 - Southwest Tofu Scramble — listed allergens: soy | Serving Size: 1/2 cup (95g); Calories: 122; Total Fat 7g: 11%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 373mg: 25%; Total Carbohydrate 4g: 2%; Dietary Fiber 2g: 9%; Protein 11g: 15%
 - Home Fries — Serving Size: 1/2 Cup (113g); Calories: 147; Total Fat 8g: 13%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 292mg: 19%; Total Carbohydrate 17g: 6%; Dietary Fiber 2g: 8%; Protein 2g: 3%
 - Scrambled Eggs — listed allergens: eggs, soy | Serving Size: 1/2 cup Serving (84g); Calories: 163; Total Fat 12g: 19%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 116mg: 8%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 11g: 15%
@@ -20,13 +20,13 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 
 ### MBakery
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
-- Chocolate Chocolate Chip Muffins — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 176; Total Fat 8g: 12%; Saturated Fat 2g: 10%; Trans Fat 0g: ; Sodium 172mg: 11%; Total Carbohydrate 24g: 9%; Dietary Fiber 1g: 4%; Protein 2g: 3%
-- Assorted Mini Danishes with Nuts — listed allergens: eggs, milk, tree-nuts, wheat_barley_rye | Serving Size: Danish (43g); Calories: 168; Total Fat 9g: 14%; Saturated Fat 4g: 18%; Trans Fat 0g: ; Sodium 45mg: 3%; Total Carbohydrate 21g: 8%; Dietary Fiber 0g: 0%; Protein 2g: 3%
+- Cappuccino Chocolate Chip Muffins — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 202; Total Fat 9g: 14%; Saturated Fat 3g: 12%; Trans Fat 0g: ; Sodium 145mg: 10%; Total Carbohydrate 27g: 10%; Dietary Fiber 1g: 2%; Protein 2g: 3%
+- Assorted Scones — listed allergens: milk, soy, wheat_barley_rye | Serving Size: Scone (53g); Calories: 195; Total Fat 9g: 13%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 170mg: 11%; Total Carbohydrate 26g: 10%; Dietary Fiber 1g: 2%; Protein 2g: 3%
 
 ## Lunch (40 items)
 
 ### Soup
-- New England Clam Chowder — listed allergens: milk, shellfish, soy, wheat_barley_rye | Serving Size: Cups (261g); Calories: 222; Total Fat 11g: 16%; Saturated Fat 7g: 31%; Trans Fat 0g: ; Sodium 713mg: 48%; Total Carbohydrate 25g: 9%; Dietary Fiber 2g: 6%; Protein 9g: 11%
+- Buffalo Chicken Soup — listed allergens: milk, soy, wheat_barley_rye | Serving Size: 6 oz Serving (170g); Calories: 242; Total Fat 17g: 26%; Saturated Fat 10g: 45%; Trans Fat 0g: ; Sodium 1046mg: 70%; Total Carbohydrate 11g: 4%; Dietary Fiber 1g: 5%; Protein 13g: 17%
 - Three Bean Chili — Serving Size: 8 oz Cup (227g); Calories: 135; Total Fat 2g: 3%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 656mg: 44%; Total Carbohydrate 24g: 9%; Dietary Fiber 8g: 30%; Protein 6g: 8%
 
 ### Signature Maize
@@ -94,7 +94,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ## Dinner (29 items)
 
 ### Soup
-- New England Clam Chowder — listed allergens: milk, shellfish, soy, wheat_barley_rye | Serving Size: Cups (261g); Calories: 222; Total Fat 11g: 16%; Saturated Fat 7g: 31%; Trans Fat 0g: ; Sodium 713mg: 48%; Total Carbohydrate 25g: 9%; Dietary Fiber 2g: 6%; Protein 9g: 11%
+- Buffalo Chicken Soup — listed allergens: milk, soy, wheat_barley_rye | Serving Size: 6 oz Serving (170g); Calories: 242; Total Fat 17g: 26%; Saturated Fat 10g: 45%; Trans Fat 0g: ; Sodium 1046mg: 70%; Total Carbohydrate 11g: 4%; Dietary Fiber 1g: 5%; Protein 13g: 17%
 - Three Bean Chili — Serving Size: 8 oz Cup (227g); Calories: 135; Total Fat 2g: 3%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 656mg: 44%; Total Carbohydrate 24g: 9%; Dietary Fiber 8g: 30%; Protein 6g: 8%
 
 ### Signature Maize

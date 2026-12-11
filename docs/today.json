@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-11",
-  "retrieved_at": "2026-12-11T06:15:39.631275-05:00",
+  "retrieved_at": "2026-12-11T06:45:53.061857-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -35,31 +35,31 @@
         }
       },
       {
-        "name": "Garlic Roasted Broccoli",
+        "name": "Carrot Coins",
         "station": "Toast",
         "allergens": [],
         "traits": [
           "glutenfree",
-          "mhealthy3",
+          "mhealthy5",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "2 oz Serving (57g)",
-          "Calories": "34",
-          "Total Fat 2g": "2%",
-          "Saturated Fat 0g": "1%",
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "47",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 47mg": "3%",
-          "Total Carbohydrate 4g": "1%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 1g": "2%",
-          "Protein 2g": "3%",
-          "Vitamin A": "2%",
-          "Vitamin C": "10%",
-          "Calcium": "3%",
-          "Iron": "3%"
+          "Sodium 57mg": "4%",
+          "Total Carbohydrate 10g": "4%",
+          "Dietary Fiber 3g": "14%",
+          "Sugars 6g": "11%",
+          "Protein 1g": "2%",
+          "Vitamin A": "37%",
+          "Vitamin C": "8%",
+          "Calcium": "2%",
+          "Iron": "0%"
         }
       },
       {
@@ -243,7 +243,7 @@
         }
       },
       {
-        "name": "Chocolate Chocolate Chip Muffins",
+        "name": "Cappuccino Chocolate Chip Muffins",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -252,92 +252,89 @@
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy2",
+          "mhealthy1",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
           "Serving Size": "Muffin (54g)",
-          "Calories": "176",
-          "Total Fat 8g": "12%",
-          "Saturated Fat 2g": "10%",
+          "Calories": "202",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 3g": "12%",
           "Trans Fat 0g": "",
-          "Cholesterol 17mg": "6%",
-          "Sodium 172mg": "11%",
-          "Total Carbohydrate 24g": "9%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 15g": "29%",
+          "Cholesterol 18mg": "6%",
+          "Sodium 145mg": "10%",
+          "Total Carbohydrate 27g": "10%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 17g": "34%",
           "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "0%",
-          "Iron": "5%"
+          "Iron": "0%"
         }
       },
       {
-        "name": "Assorted Mini Danishes with Nuts",
+        "name": "Assorted Scones",
         "station": "MBakery",
         "allergens": [
-          "eggs",
           "milk",
-          "tree-nuts",
+          "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy2",
+          "mhealthy1",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Danish (43g)",
-          "Calories": "168",
-          "Total Fat 9g": "14%",
-          "Saturated Fat 4g": "18%",
+          "Serving Size": "Scone (53g)",
+          "Calories": "195",
+          "Total Fat 9g": "13%",
+          "Saturated Fat 4g": "20%",
           "Trans Fat 0g": "",
-          "Cholesterol 6mg": "2%",
-          "Sodium 45mg": "3%",
-          "Total Carbohydrate 21g": "8%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 9g": "18%",
+          "Cholesterol 0mg": "0%",
+          "Sodium 170mg": "11%",
+          "Total Carbohydrate 26g": "10%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 13g": "26%",
           "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "15%"
+          "Calcium": "4%",
+          "Iron": "5%"
         }
       }
     ],
     "Lunch": [
       {
-        "name": "New England Clam Chowder",
+        "name": "Buffalo Chicken Soup",
         "station": "Soup",
         "allergens": [
           "milk",
-          "shellfish",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "halal",
           "mhealthy1",
           "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "Cups (261g)",
-          "Calories": "222",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 7g": "31%",
+          "Serving Size": "6 oz Serving (170g)",
+          "Calories": "242",
+          "Total Fat 17g": "26%",
+          "Saturated Fat 10g": "45%",
           "Trans Fat 0g": "",
-          "Cholesterol 36mg": "12%",
-          "Sodium 713mg": "48%",
-          "Total Carbohydrate 25g": "9%",
-          "Dietary Fiber 2g": "6%",
-          "Sugars 7g": "14%",
-          "Protein 9g": "11%",
-          "Vitamin A": "13%",
-          "Vitamin C": "13%",
-          "Calcium": "15%",
-          "Iron": "8%"
+          "Cholesterol 70mg": "23%",
+          "Sodium 1046mg": "70%",
+          "Total Carbohydrate 11g": "4%",
+          "Dietary Fiber 1g": "5%",
+          "Sugars 4g": "7%",
+          "Protein 13g": "17%",
+          "Vitamin A": "7%",
+          "Vitamin C": "2%",
+          "Calcium": "20%",
+          "Iron": "3%"
         }
       },
       {
@@ -1439,35 +1436,33 @@
     ],
     "Dinner": [
       {
-        "name": "New England Clam Chowder",
+        "name": "Buffalo Chicken Soup",
         "station": "Soup",
         "allergens": [
           "milk",
-          "shellfish",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "halal",
           "mhealthy1",
           "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "Cups (261g)",
-          "Calories": "222",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 7g": "31%",
+          "Serving Size": "6 oz Serving (170g)",
+          "Calories": "242",
+          "Total Fat 17g": "26%",
+          "Saturated Fat 10g": "45%",
           "Trans Fat 0g": "",
-          "Cholesterol 36mg": "12%",
-          "Sodium 713mg": "48%",
-          "Total Carbohydrate 25g": "9%",
-          "Dietary Fiber 2g": "6%",
-          "Sugars 7g": "14%",
-          "Protein 9g": "11%",
-          "Vitamin A": "13%",
-          "Vitamin C": "13%",
-          "Calcium": "15%",
-          "Iron": "8%"
+          "Cholesterol 70mg": "23%",
+          "Sodium 1046mg": "70%",
+          "Total Carbohydrate 11g": "4%",
+          "Dietary Fiber 1g": "5%",
+          "Sugars 4g": "7%",
+          "Protein 13g": "17%",
+          "Vitamin A": "7%",
+          "Vitamin C": "2%",
+          "Calcium": "20%",
+          "Iron": "3%"
         }
       },
       {
