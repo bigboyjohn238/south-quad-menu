@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-12",
-  "retrieved_at": "2026-12-12T06:15:46.644452-05:00",
+  "retrieved_at": "2026-12-12T07:15:47.185223-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -245,35 +245,35 @@
         }
       },
       {
-        "name": "Cinnamon Sugar Donuts",
+        "name": "Assorted Mini Danishes with Nuts",
         "station": "MBakery",
         "allergens": [
           "eggs",
           "milk",
-          "soy",
+          "tree-nuts",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy1",
+          "mhealthy2",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Donut (85g)",
-          "Calories": "314",
-          "Total Fat 19g": "29%",
-          "Saturated Fat 10g": "45%",
+          "Serving Size": "Danish (43g)",
+          "Calories": "168",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 4g": "18%",
           "Trans Fat 0g": "",
-          "Cholesterol 20mg": "7%",
-          "Sodium 359mg": "24%",
-          "Total Carbohydrate 34g": "12%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 15g": "30%",
-          "Protein 4g": "5%",
+          "Cholesterol 6mg": "2%",
+          "Sodium 45mg": "3%",
+          "Total Carbohydrate 21g": "8%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 9g": "18%",
+          "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "3%",
-          "Iron": "7%"
+          "Calcium": "1%",
+          "Iron": "15%"
         }
       }
     ],
