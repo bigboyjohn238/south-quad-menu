@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-12
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-12
-Retrieved: 2026-12-12T07:46:04.148244-05:00
+Retrieved: 2026-12-12T20:06:34.325753-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -22,7 +22,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
 - Assorted Mini Danishes with Nuts — listed allergens: eggs, milk, tree-nuts, wheat_barley_rye | Serving Size: Danish (43g); Calories: 168; Total Fat 9g: 14%; Saturated Fat 4g: 18%; Trans Fat 0g: ; Sodium 45mg: 3%; Total Carbohydrate 21g: 8%; Dietary Fiber 0g: 0%; Protein 2g: 3%
 
-## Brunch (38 items)
+## Brunch (37 items)
 
 ### Hot Cereal
 - Oatmeal — listed allergens: oats | Serving Size: Cups (253g); Calories: 200; Total Fat 3g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 36g: 13%; Dietary Fiber 5g: 21%; Protein 7g: 9%
@@ -45,7 +45,6 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Syrup — Serving Size: 2 OZ PORTION (57g); Calories: 205; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 0mg: 0%; Total Carbohydrate 50g: 18%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 - Cauliflower Quinoa Burger on White Bun — listed allergens: oats, sesame-seed, soy, wheat_barley_rye | Serving Size: Burger (148g); Calories: 225; Total Fat 5g: 7%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 662mg: 44%; Total Carbohydrate 39g: 14%; Dietary Fiber 5g: 21%; Protein 9g: 12%
 - Sauteed Sugar Snap Peas — Serving Size: 1/2 Cup (113g); Calories: 108; Total Fat 7g: 11%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 5mg: 0%; Total Carbohydrate 9g: 3%; Dietary Fiber 3g: 12%; Protein 3g: 4%
-- UNIT CHOICE MEAL
 
 ### Halal
 - Beef and Three Mushroom Goulash — listed allergens: beef | Serving Size: 4 oz Serving (113g); Calories: 78; Total Fat 3g: 4%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 212mg: 14%; Total Carbohydrate 4g: 1%; Dietary Fiber 1g: 4%; Protein 10g: 13%
@@ -76,7 +75,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - No Service at this Time
 
 ### Breads and Rolls
-- Cracked Wheat Bread — listed allergens: soy, wheat_barley_rye | Serving Size: Slice (16g); Calories: 38; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 63mg: 4%; Total Carbohydrate 7g: 3%; Dietary Fiber 0g: 2%; Protein 2g: 2%
+- Sweet Dinner Roll — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Roll (43g); Calories: 110; Total Fat 2g: 3%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 78mg: 5%; Total Carbohydrate 19g: 7%; Dietary Fiber 1g: 3%; Protein 4g: 5%
 - Whipped Butter — listed allergens: milk | Serving Size: Tablespoon (14g); Calories: 102; Total Fat 12g: 17%; Saturated Fat 7g: 33%; Trans Fat 1g: ; Sodium 0mg: 0%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 - Whipped Margarine — listed allergens: soy | Serving Size: Tablespoon (9g); Calories: 67; Total Fat 7g: 11%; Saturated Fat 3g: 15%; Trans Fat 0g: ; Sodium 74mg: 5%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 
@@ -86,27 +85,27 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### MBakery
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
 - Cinnamon Sugar Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (85g); Calories: 314; Total Fat 19g: 29%; Saturated Fat 10g: 45%; Trans Fat 0g: ; Sodium 359mg: 24%; Total Carbohydrate 34g: 12%; Dietary Fiber 1g: 4%; Protein 4g: 5%
-- Chocolate Chunk Cookies — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Cookie (35g); Calories: 152; Total Fat 7g: 11%; Saturated Fat 3g: 14%; Trans Fat 0g: ; Sodium 117mg: 8%; Total Carbohydrate 21g: 8%; Dietary Fiber 1g: 4%; Protein 2g: 3%
 - Breakfast Cookies with Peanuts — listed allergens: eggs, milk, oats, peanuts, soy, wheat_barley_rye | Serving Size: Cookie (33g); Calories: 118; Total Fat 6g: 9%; Saturated Fat 1g: 7%; Trans Fat 0g: ; Sodium 269mg: 18%; Total Carbohydrate 15g: 5%; Dietary Fiber 2g: 7%; Protein 4g: 5%
+- Pineapple Upside Down Cake — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Piece (93g); Calories: 268; Total Fat 13g: 20%; Saturated Fat 5g: 23%; Trans Fat 0g: ; Sodium 182mg: 12%; Total Carbohydrate 37g: 13%; Dietary Fiber 1g: 2%; Protein 3g: 3%
 - Chickpea Blondies — listed allergens: alcohol, oats, soy, wheat_barley_rye | Serving Size: Piece (66g); Calories: 255; Total Fat 13g: 19%; Saturated Fat 6g: 29%; Trans Fat 0g: ; Sodium 197mg: 13%; Total Carbohydrate 36g: 13%; Dietary Fiber 2g: 7%; Protein 3g: 4%
 
 ## Dinner (27 items)
 
 ### Signature Maize
 - BBQ Meatloaf — listed allergens: beef, eggs, wheat_barley_rye | Serving Size: 5 oz Serving (142g); Calories: 249; Total Fat 16g: 24%; Saturated Fat 6g: 28%; Trans Fat 1g: ; Sodium 239mg: 16%; Total Carbohydrate 12g: 4%; Dietary Fiber 1g: 3%; Protein 15g: 19%
-- Mashed Potatoes — listed allergens: milk | Serving Size: 1/2 Cup (113g); Calories: 120; Total Fat 5g: 7%; Saturated Fat 3g: 13%; Trans Fat 0g: ; Sodium 182mg: 12%; Total Carbohydrate 17g: 6%; Dietary Fiber 2g: 6%; Protein 3g: 4%
-- Whole Kernel Corn — Serving Size: 1/2 Cup (113g); Calories: 101; Total Fat 1g: 2%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 0mg: 0%; Total Carbohydrate 20g: 7%; Dietary Fiber 3g: 10%; Protein 3g: 3%
+- Basmati Rice — Serving Size: 1/2 Cup (113g); Calories: 193; Total Fat 2g: 3%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 356mg: 24%; Total Carbohydrate 43g: 16%; Dietary Fiber 1g: 5%; Protein 4g: 5%
+- Spinach Saute — Serving Size: 1/2 Serving (43g); Calories: 23; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 85mg: 6%; Total Carbohydrate 1g: 1%; Dietary Fiber 1g: 3%; Protein 1g: 2%
 
 ### 24 Carrots
 - Tofu with Coconut, Barley, and Quinoa — listed allergens: alcohol, coconut, sesame-seed, soy, wheat_barley_rye | Serving Size: 3 oz Serving (85g); Calories: 138; Total Fat 5g: 7%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 249mg: 17%; Total Carbohydrate 17g: 6%; Dietary Fiber 3g: 11%; Protein 7g: 10%
 - Hunan Vegetables Blend — Serving Size: 1/2 cup (113g); Calories: 33; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 8g: 3%; Dietary Fiber 2g: 9%; Protein 1g: 2%
 - Cauliflower Quinoa Burger on White Bun — listed allergens: oats, sesame-seed, soy, wheat_barley_rye | Serving Size: Burger (148g); Calories: 225; Total Fat 5g: 7%; Saturated Fat 1g: 4%; Trans Fat 0g: ; Sodium 662mg: 44%; Total Carbohydrate 39g: 14%; Dietary Fiber 5g: 21%; Protein 9g: 12%
 - Sauteed Sugar Snap Peas — Serving Size: 1/2 Cup (113g); Calories: 108; Total Fat 7g: 11%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 5mg: 0%; Total Carbohydrate 9g: 3%; Dietary Fiber 3g: 12%; Protein 3g: 4%
-- UNIT CHOICE MEAL
+- Sunshine Quinoa Salad — Serving Size: 4 oz Serving (113g); Calories: 105; Total Fat 5g: 8%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 287mg: 19%; Total Carbohydrate 13g: 5%; Dietary Fiber 2g: 7%; Protein 2g: 3%
 
 ### Halal
+- French Cut Green Beans — Serving Size: 1/2 Cup (113g); Calories: 38; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 0mg: 0%; Total Carbohydrate 8g: 3%; Dietary Fiber 3g: 10%; Protein 1g: 2%
 - Chicken Biryani — Serving Size: 1/2 Cup (113g); Calories: 275; Total Fat 18g: 27%; Saturated Fat 4g: 19%; Trans Fat 0g: ; Sodium 200mg: 13%; Total Carbohydrate 7g: 3%; Dietary Fiber 0g: 2%; Protein 22g: 29%
-- Roasted Broccoli — Serving Size: 3 oz Serving (85g); Calories: 42; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 64mg: 4%; Total Carbohydrate 6g: 2%; Dietary Fiber 2g: 9%; Protein 2g: 3%
 - Mint Garnish — Serving Size: Tablespoon (14g); Calories: 0; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 0mg: 0%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 0g: 0%
 
 ### Vita
