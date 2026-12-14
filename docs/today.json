@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-14",
-  "retrieved_at": "2026-12-14T07:15:44.108462-05:00",
+  "retrieved_at": "2026-12-14T07:45:45.227097-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -60,6 +60,34 @@
           "Vitamin C": "113%",
           "Calcium": "5%",
           "Iron": "13%"
+        }
+      },
+      {
+        "name": "Roasted Brussels Sprouts",
+        "station": "Toast",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "49",
+          "Total Fat 0g": "1%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 21mg": "1%",
+          "Total Carbohydrate 8g": "3%",
+          "Dietary Fiber 3g": "14%",
+          "Sugars 2g": "3%",
+          "Protein 3g": "5%",
+          "Vitamin A": "4%",
+          "Vitamin C": "91%",
+          "Calcium": "2%",
+          "Iron": "5%"
         }
       },
       {
@@ -274,12 +302,12 @@
         }
       },
       {
-        "name": "Cinnamon Rolls",
+        "name": "Assorted Mini Danishes with Nuts",
         "station": "MBakery",
         "allergens": [
           "eggs",
           "milk",
-          "soy",
+          "tree-nuts",
           "wheat_barley_rye"
         ],
         "traits": [
@@ -288,21 +316,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Roll (38g)",
-          "Calories": "112",
-          "Total Fat 2g": "3%",
-          "Saturated Fat 1g": "3%",
+          "Serving Size": "Danish (43g)",
+          "Calories": "168",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 4g": "18%",
           "Trans Fat 0g": "",
-          "Cholesterol 3mg": "1%",
-          "Sodium 109mg": "7%",
-          "Total Carbohydrate 22g": "8%",
-          "Dietary Fiber 1g": "2%",
-          "Sugars 6g": "12%",
-          "Protein 3g": "4%",
-          "Vitamin A": "%",
-          "Vitamin C": "%",
+          "Cholesterol 6mg": "2%",
+          "Sodium 45mg": "3%",
+          "Total Carbohydrate 21g": "8%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 9g": "18%",
+          "Protein 2g": "3%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
           "Calcium": "1%",
-          "Iron": "5%"
+          "Iron": "15%"
         }
       }
     ],
