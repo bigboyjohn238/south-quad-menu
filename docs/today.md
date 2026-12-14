@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-14
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-14
-Retrieved: 2026-12-14T06:45:37.620283-05:00
+Retrieved: 2026-12-14T07:15:44.108462-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
