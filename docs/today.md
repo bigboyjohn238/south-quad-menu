@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-15
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-15
-Retrieved: 2026-12-15T06:45:47.518746-05:00
+Retrieved: 2026-12-15T07:15:51.792566-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -20,18 +20,19 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 
 ### MBakery
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
-- Lemon Poppyseed Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 181; Total Fat 9g: 13%; Saturated Fat 2g: 8%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 3%; Protein 2g: 2%
+- Cranberry Orange Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (57g); Calories: 163; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 145mg: 10%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
 - Assorted Scones — listed allergens: milk, soy, wheat_barley_rye | Serving Size: Scone (53g); Calories: 195; Total Fat 9g: 13%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 170mg: 11%; Total Carbohydrate 26g: 10%; Dietary Fiber 1g: 2%; Protein 2g: 3%
 
-## Lunch (44 items)
+## Lunch (45 items)
 
 ### Soup
 - Hearty Beef Soup — listed allergens: beef, soy, wheat_barley_rye | Serving Size: Cups (275g); Calories: 136; Total Fat 7g: 10%; Saturated Fat 3g: 15%; Trans Fat 0g: ; Sodium 512mg: 34%; Total Carbohydrate 13g: 5%; Dietary Fiber 2g: 7%; Protein 7g: 9%
 - Vegetable Gumbo — listed allergens: wheat_barley_rye | Serving Size: Cup (247g); Calories: 118; Total Fat 6g: 8%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 404mg: 27%; Total Carbohydrate 16g: 6%; Dietary Fiber 3g: 10%; Protein 3g: 4%
 
 ### Signature Maize
-- Halal Fajita-Spiced Beef — listed allergens: beef | Serving Size: 2 oz Serving (51g); Calories: 114; Total Fat 4g: 6%; Saturated Fat 2g: 8%; Trans Fat 0g: ; Sodium 249mg: 17%; Total Carbohydrate 3g: 1%; Dietary Fiber 1g: 2%; Protein 13g: 18%
-- Yellow Rice — Serving Size: 1/2 Cup (113g); Calories: 191; Total Fat 3g: 4%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 613mg: 41%; Total Carbohydrate 37g: 13%; Dietary Fiber 0g: 1%; Protein 4g: 5%
+- Lemon Roasted Chicken — Serving Size: 3 oz (85g); Calories: 154; Total Fat 11g: 17%; Saturated Fat 3g: 12%; Trans Fat 0g: ; Sodium 104mg: 7%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 14g: 19%
+- Jasmine Rice — Serving Size: 1/2 Cup (113g); Calories: 156; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 0mg: 0%; Total Carbohydrate 34g: 12%; Dietary Fiber 0g: 0%; Protein 4g: 5%
+- Roasted Green Beans — Serving Size: 3 oz Serving (85g); Calories: 37; Total Fat 2g: 2%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 41mg: 3%; Total Carbohydrate 5g: 2%; Dietary Fiber 2g: 9%; Protein 2g: 2%
 - Kale Saute — Serving Size: 3 oz serving (85g); Calories: 69; Total Fat 4g: 6%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 142mg: 9%; Total Carbohydrate 8g: 3%; Dietary Fiber 2g: 6%; Protein 3g: 3%
 
 ### 24 Carrots
@@ -52,7 +53,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Marinara Sauce — Serving Size: 1/2 Cup (113g); Calories: 64; Total Fat 3g: 4%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 345mg: 23%; Total Carbohydrate 10g: 4%; Dietary Fiber 2g: 7%; Protein 2g: 2%
 
 ### Sabroso
-- Traditional Jamaican Jerk Chicken — listed allergens: soy, wheat_barley_rye | Serving Size: 4 oz (113g); Calories: 211; Total Fat 16g: 24%; Saturated Fat 4g: 16%; Trans Fat 0g: ; Sodium 982mg: 65%; Total Carbohydrate 5g: 2%; Dietary Fiber 1g: 4%; Protein 17g: 22%
+- Shrimp & Scallop Fajitas — listed allergens: fish, shellfish, wheat_barley_rye | Serving Size: Fajita (85g); Calories: 154; Total Fat 7g: 10%; Saturated Fat 1g: 7%; Trans Fat 0g: ; Sodium 349mg: 23%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 4%; Protein 7g: 9%
 - Jerk Tofu — listed allergens: soy | Serving Size: Piece (71g); Calories: 100; Total Fat 6g: 9%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 290mg: 19%; Total Carbohydrate 2g: 1%; Dietary Fiber 2g: 6%; Protein 10g: 13%
 - Lemon Parsley Rice — Serving Size: 1/2 Cup (113g); Calories: 145; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 339mg: 23%; Total Carbohydrate 32g: 12%; Dietary Fiber 0g: 1%; Protein 3g: 5%
 - Spicy Pinto Beans — Serving Size: 1/2 Cup (85g); Calories: 53; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 160mg: 11%; Total Carbohydrate 10g: 4%; Dietary Fiber 4g: 17%; Protein 3g: 3%
@@ -65,12 +66,12 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Cheese Pizza — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Slice (105g); Calories: 283; Total Fat 8g: 12%; Saturated Fat 3g: 15%; Trans Fat 0g: ; Sodium 540mg: 36%; Total Carbohydrate 33g: 12%; Dietary Fiber 2g: 7%; Protein 12g: 16%
 
 ### Wild Fire Maize
-- Chicken Patty w/ White Bun — listed allergens: item-is-deep-fried, sesame-seed, soy, wheat_barley_rye | Serving Size: Sandwich (168g); Calories: 453; Total Fat 26g: 39%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 884mg: 59%; Total Carbohydrate 34g: 12%; Dietary Fiber 2g: 7%; Protein 21g: 28%
-- Turkey Burger on White Bun — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: Burger (165g); Calories: 264; Total Fat 11g: 16%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 717mg: 48%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 3%; Protein 23g: 31%
+- Sloppy Joe with White Bun — listed allergens: beef, sesame-seed, soy, wheat_barley_rye | Serving Size: Sandwich (114g); Calories: 241; Total Fat 12g: 18%; Saturated Fat 5g: 21%; Trans Fat 1g: ; Sodium 532mg: 35%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 5%; Protein 9g: 12%
+- Chicken Breast Sandwich on White Bun — listed allergens: sesame-seed, soy, wheat_barley_rye | Serving Size: Sandwich (120g); Calories: 181; Total Fat 4g: 6%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 243mg: 16%; Total Carbohydrate 17g: 6%; Dietary Fiber 1g: 3%; Protein 18g: 24%
 - Seasoned Fries — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (77g); Calories: 170; Total Fat 12g: 18%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 147mg: 10%; Total Carbohydrate 15g: 5%; Dietary Fiber 1g: 3%; Protein 2g: 2%
 
 ### Two Oceans
-- Pork Lo Mein — listed allergens: alcohol, pork, sesame-seed, shellfish, soy, wheat_barley_rye | Serving Size: 1/2 Cup (88g); Calories: 120; Total Fat 2g: 3%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 695mg: 46%; Total Carbohydrate 18g: 7%; Dietary Fiber 1g: 3%; Protein 7g: 9%
+- Chicken Lo Mein — listed allergens: alcohol, sesame-seed, soy, wheat_barley_rye | Serving Size: 1/2 Cup (87g); Calories: 105; Total Fat 2g: 3%; Saturated Fat 0g: 2%; Trans Fat 0g: ; Sodium 580mg: 39%; Total Carbohydrate 14g: 5%; Dietary Fiber 1g: 4%; Protein 8g: 10%
 - Chopped Green Onions — Serving Size: Tablespoon (14g); Calories: 5; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 2mg: 0%; Total Carbohydrate 1g: 0%; Dietary Fiber 0g: 1%; Protein 0g: 0%
 
 ### Kosher

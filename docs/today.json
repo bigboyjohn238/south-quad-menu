@@ -2,7 +2,7 @@
   "date": "2026-12-15",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-15",
-  "retrieved_at": "2026-12-15T06:45:47.518746-05:00",
+  "retrieved_at": "2026-12-15T07:15:51.792566-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -241,7 +241,7 @@
         }
       },
       {
-        "name": "Lemon Poppyseed Muffins",
+        "name": "Cranberry Orange Muffins",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -253,21 +253,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Muffin (54g)",
-          "Calories": "181",
-          "Total Fat 9g": "13%",
-          "Saturated Fat 2g": "8%",
+          "Serving Size": "Muffin (57g)",
+          "Calories": "163",
+          "Total Fat 7g": "11%",
+          "Saturated Fat 1g": "5%",
           "Trans Fat 0g": "",
-          "Cholesterol 17mg": "6%",
-          "Sodium 138mg": "9%",
+          "Cholesterol 24mg": "8%",
+          "Sodium 145mg": "10%",
           "Total Carbohydrate 23g": "8%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 13g": "26%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 14g": "27%",
           "Protein 2g": "2%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "4%",
-          "Iron": "5%"
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "1%",
+          "Iron": "3%"
         }
       },
       {
@@ -363,61 +363,87 @@
         }
       },
       {
-        "name": "Halal Fajita-Spiced Beef",
-        "station": "Signature Maize",
-        "allergens": [
-          "beef"
-        ],
-        "traits": [
-          "glutenfree",
-          "halal",
-          "mhealthy5",
-          "carbonhigh"
-        ],
-        "nutrition": {
-          "Serving Size": "2 oz Serving (51g)",
-          "Calories": "114",
-          "Total Fat 4g": "6%",
-          "Saturated Fat 2g": "8%",
-          "Trans Fat 0g": "",
-          "Cholesterol 39mg": "13%",
-          "Sodium 249mg": "17%",
-          "Total Carbohydrate 3g": "1%",
-          "Dietary Fiber 1g": "2%",
-          "Sugars 1g": "3%",
-          "Protein 13g": "18%",
-          "Vitamin A": "5%",
-          "Vitamin C": "34%",
-          "Calcium": "1%",
-          "Iron": "25%"
-        }
-      },
-      {
-        "name": "Yellow Rice",
+        "name": "Lemon Roasted Chicken",
         "station": "Signature Maize",
         "allergens": [],
         "traits": [
           "glutenfree",
-          "mhealthy1",
+          "halal",
+          "mhealthy5",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "3 oz (85g)",
+          "Calories": "154",
+          "Total Fat 11g": "17%",
+          "Saturated Fat 3g": "12%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 104mg": "7%",
+          "Total Carbohydrate 0g": "0%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 0g": "0%",
+          "Protein 14g": "19%",
+          "Vitamin A": "0%",
+          "Vitamin C": "1%",
+          "Calcium": "2%",
+          "Iron": "4%"
+        }
+      },
+      {
+        "name": "Jasmine Rice",
+        "station": "Signature Maize",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy3",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
           "Serving Size": "1/2 Cup (113g)",
-          "Calories": "191",
-          "Total Fat 3g": "4%",
+          "Calories": "156",
+          "Total Fat 0g": "0%",
+          "Saturated Fat 0g": "0%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 0mg": "0%",
+          "Total Carbohydrate 34g": "12%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 0g": "0%",
+          "Protein 4g": "5%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
+          "Iron": "0%"
+        }
+      },
+      {
+        "name": "Roasted Green Beans",
+        "station": "Signature Maize",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "3 oz Serving (85g)",
+          "Calories": "37",
+          "Total Fat 2g": "2%",
           "Saturated Fat 0g": "1%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 613mg": "41%",
-          "Total Carbohydrate 37g": "13%",
-          "Dietary Fiber 0g": "1%",
-          "Sugars 1g": "2%",
-          "Protein 4g": "5%",
-          "Vitamin A": "0%",
-          "Vitamin C": "2%",
-          "Calcium": "0%",
-          "Iron": "8%"
+          "Sodium 41mg": "3%",
+          "Total Carbohydrate 5g": "2%",
+          "Dietary Fiber 2g": "9%",
+          "Sugars 2g": "5%",
+          "Protein 2g": "2%",
+          "Vitamin A": "11%",
+          "Vitamin C": "14%",
+          "Calcium": "3%",
+          "Iron": "4%"
         }
       },
       {
@@ -774,10 +800,11 @@
         }
       },
       {
-        "name": "Traditional Jamaican Jerk Chicken",
+        "name": "Shrimp & Scallop Fajitas",
         "station": "Sabroso",
         "allergens": [
-          "soy",
+          "fish",
+          "shellfish",
           "wheat_barley_rye"
         ],
         "traits": [
@@ -786,21 +813,21 @@
           "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "4 oz (113g)",
-          "Calories": "211",
-          "Total Fat 16g": "24%",
-          "Saturated Fat 4g": "16%",
+          "Serving Size": "Fajita (85g)",
+          "Calories": "154",
+          "Total Fat 7g": "10%",
+          "Saturated Fat 1g": "7%",
           "Trans Fat 0g": "",
-          "Cholesterol 59mg": "20%",
-          "Sodium 982mg": "65%",
-          "Total Carbohydrate 5g": "2%",
+          "Cholesterol 21mg": "7%",
+          "Sodium 349mg": "23%",
+          "Total Carbohydrate 17g": "6%",
           "Dietary Fiber 1g": "4%",
-          "Sugars 1g": "2%",
-          "Protein 17g": "22%",
-          "Vitamin A": "8%",
-          "Vitamin C": "12%",
-          "Calcium": "5%",
-          "Iron": "9%"
+          "Sugars 2g": "4%",
+          "Protein 7g": "9%",
+          "Vitamin A": "9%",
+          "Vitamin C": "26%",
+          "Calcium": "4%",
+          "Iron": "6%"
         }
       },
       {
@@ -1044,38 +1071,39 @@
         }
       },
       {
-        "name": "Chicken Patty w/ White Bun",
+        "name": "Sloppy Joe with White Bun",
         "station": "Wild Fire Maize",
         "allergens": [
-          "item-is-deep-fried",
+          "beef",
           "sesame-seed",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
+          "halal",
           "mhealthy3",
-          "carbonlow"
+          "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "Sandwich (168g)",
-          "Calories": "453",
-          "Total Fat 26g": "39%",
-          "Saturated Fat 4g": "17%",
-          "Trans Fat 0g": "",
-          "Cholesterol 51mg": "17%",
-          "Sodium 884mg": "59%",
-          "Total Carbohydrate 34g": "12%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 3g": "5%",
-          "Protein 21g": "28%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "5%",
-          "Iron": "11%"
+          "Serving Size": "Sandwich (114g)",
+          "Calories": "241",
+          "Total Fat 12g": "18%",
+          "Saturated Fat 5g": "21%",
+          "Trans Fat 1g": "",
+          "Cholesterol 36mg": "12%",
+          "Sodium 532mg": "35%",
+          "Total Carbohydrate 23g": "8%",
+          "Dietary Fiber 1g": "5%",
+          "Sugars 6g": "12%",
+          "Protein 9g": "12%",
+          "Vitamin A": "4%",
+          "Vitamin C": "4%",
+          "Calcium": "6%",
+          "Iron": "14%"
         }
       },
       {
-        "name": "Turkey Burger on White Bun",
+        "name": "Chicken Breast Sandwich on White Bun",
         "station": "Wild Fire Maize",
         "allergens": [
           "sesame-seed",
@@ -1083,25 +1111,26 @@
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy3",
-          "carbonlow"
+          "halal",
+          "mhealthy4",
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "Burger (165g)",
-          "Calories": "264",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 4g": "20%",
+          "Serving Size": "Sandwich (120g)",
+          "Calories": "181",
+          "Total Fat 4g": "6%",
+          "Saturated Fat 0g": "2%",
           "Trans Fat 0g": "",
-          "Cholesterol 100mg": "33%",
-          "Sodium 717mg": "48%",
+          "Cholesterol 53mg": "18%",
+          "Sodium 243mg": "16%",
           "Total Carbohydrate 17g": "6%",
           "Dietary Fiber 1g": "3%",
           "Sugars 2g": "3%",
-          "Protein 23g": "31%",
+          "Protein 18g": "24%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "3%",
-          "Iron": "6%"
+          "Calcium": "2%",
+          "Iron": "10%"
         }
       },
       {
@@ -1134,36 +1163,34 @@
         }
       },
       {
-        "name": "Pork Lo Mein",
+        "name": "Chicken Lo Mein",
         "station": "Two Oceans",
         "allergens": [
           "alcohol",
-          "pork",
           "sesame-seed",
-          "shellfish",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy2",
+          "mhealthy3",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (88g)",
-          "Calories": "120",
+          "Serving Size": "1/2 Cup (87g)",
+          "Calories": "105",
           "Total Fat 2g": "3%",
           "Saturated Fat 0g": "2%",
           "Trans Fat 0g": "",
-          "Cholesterol 9mg": "3%",
-          "Sodium 695mg": "46%",
-          "Total Carbohydrate 18g": "7%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 3g": "5%",
-          "Protein 7g": "9%",
-          "Vitamin A": "12%",
-          "Vitamin C": "3%",
-          "Calcium": "2%",
-          "Iron": "5%"
+          "Cholesterol 25mg": "8%",
+          "Sodium 580mg": "39%",
+          "Total Carbohydrate 14g": "5%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 3g": "7%",
+          "Protein 8g": "10%",
+          "Vitamin A": "18%",
+          "Vitamin C": "5%",
+          "Calcium": "3%",
+          "Iron": "6%"
         }
       },
       {
