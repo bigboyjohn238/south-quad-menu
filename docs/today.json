@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-16",
-  "retrieved_at": "2026-12-16T14:25:28.079433-05:00",
+  "retrieved_at": "2026-12-16T16:42:17.895701-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -660,33 +660,31 @@
         }
       },
       {
-        "name": "Parmesan Herb Grilled Chicken",
+        "name": "Herb Grilled Halal Chicken Breast",
         "station": "Halal",
-        "allergens": [
-          "milk"
-        ],
+        "allergens": [],
         "traits": [
           "glutenfree",
           "halal",
-          "mhealthy3",
+          "mhealthy5",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "3 oz Serving (85g)",
-          "Calories": "308",
-          "Total Fat 23g": "34%",
-          "Saturated Fat 3g": "13%",
+          "Serving Size": "3 oz Piece (85g)",
+          "Calories": "133",
+          "Total Fat 7g": "11%",
+          "Saturated Fat 0g": "2%",
           "Trans Fat 0g": "",
-          "Cholesterol 35mg": "12%",
-          "Sodium 889mg": "59%",
-          "Total Carbohydrate 12g": "5%",
-          "Dietary Fiber 1g": "3%",
+          "Cholesterol 49mg": "16%",
+          "Sodium 346mg": "23%",
+          "Total Carbohydrate 0g": "0%",
+          "Dietary Fiber 0g": "0%",
           "Sugars 0g": "0%",
-          "Protein 15g": "20%",
-          "Vitamin A": "2%",
+          "Protein 17g": "22%",
+          "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "2%",
-          "Iron": "3%"
+          "Calcium": "0%",
+          "Iron": "4%"
         }
       },
       {
@@ -1988,34 +1986,6 @@
         }
       },
       {
-        "name": "Ruby Wild Grain Blend",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "4 oz Serving (113g)",
-          "Calories": "149",
-          "Total Fat 0g": "0%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 177mg": "12%",
-          "Total Carbohydrate 32g": "12%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 0g": "1%",
-          "Protein 4g": "5%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "5%"
-        }
-      },
-      {
         "name": "Baked Halal Chicken",
         "station": "Halal",
         "allergens": [],
@@ -2222,38 +2192,6 @@
         "nutrition": {}
       },
       {
-        "name": "Chicken Ranch Pizza with Bacon",
-        "station": "Pizziti",
-        "allergens": [
-          "eggs",
-          "milk",
-          "pork",
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy2",
-          "carbonmedium"
-        ],
-        "nutrition": {
-          "Serving Size": "Slice (136g)",
-          "Calories": "413",
-          "Total Fat 19g": "29%",
-          "Saturated Fat 7g": "31%",
-          "Trans Fat 0g": "",
-          "Cholesterol 53mg": "18%",
-          "Sodium 855mg": "57%",
-          "Total Carbohydrate 30g": "11%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 2g": "3%",
-          "Protein 23g": "30%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "25%",
-          "Iron": "12%"
-        }
-      },
-      {
         "name": "Pepperoni Pizza",
         "station": "Pizziti",
         "allergens": [
@@ -2410,66 +2348,11 @@
         }
       },
       {
-        "name": "Mongolian Beef with Fried Noodles",
-        "station": "Two Oceans",
-        "allergens": [
-          "alcohol",
-          "beef",
-          "item-is-deep-fried",
-          "sesame-seed",
-          "shellfish",
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy3",
-          "carbonhigh"
-        ],
-        "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "222",
-          "Total Fat 4g": "6%",
-          "Saturated Fat 1g": "6%",
-          "Trans Fat 0g": "",
-          "Cholesterol 30mg": "10%",
-          "Sodium 1071mg": "71%",
-          "Total Carbohydrate 33g": "12%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 12g": "24%",
-          "Protein 13g": "17%",
-          "Vitamin A": "3%",
-          "Vitamin C": "8%",
-          "Calcium": "2%",
-          "Iron": "23%"
-        }
-      },
-      {
-        "name": "Fresh Broccoli Florettes",
+        "name": "No Service at this Time",
         "station": "Two Oceans",
         "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "2 oz Serving (57g)",
-          "Calories": "17",
-          "Total Fat 0g": "0%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 17mg": "1%",
-          "Total Carbohydrate 3g": "1%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 1g": "3%",
-          "Protein 2g": "3%",
-          "Vitamin A": "2%",
-          "Vitamin C": "9%",
-          "Calcium": "2%",
-          "Iron": "3%"
-        }
+        "traits": [],
+        "nutrition": {}
       },
       {
         "name": "Vegetable Gumbo",
@@ -2566,61 +2449,60 @@
         }
       },
       {
-        "name": "Medium Grain Rice",
+        "name": "Basmati Rice",
         "station": "Kosher",
         "allergens": [],
         "traits": [
           "glutenfree",
-          "kosher",
           "mhealthy3",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (94g)",
-          "Calories": "157",
-          "Total Fat 0g": "0%",
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "193",
+          "Total Fat 2g": "3%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 0mg": "0%",
-          "Total Carbohydrate 36g": "13%",
-          "Dietary Fiber 1g": "4%",
+          "Sodium 356mg": "24%",
+          "Total Carbohydrate 43g": "16%",
+          "Dietary Fiber 1g": "5%",
           "Sugars 0g": "0%",
-          "Protein 3g": "4%",
-          "Vitamin A": "%",
-          "Vitamin C": "%",
+          "Protein 4g": "5%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
           "Calcium": "0%",
-          "Iron": "11%"
+          "Iron": "7%"
         }
       },
       {
-        "name": "Stir Fry Bok Choy Topping",
+        "name": "Green Beans",
         "station": "Kosher",
         "allergens": [],
         "traits": [
           "glutenfree",
           "kosher",
-          "mhealthy3",
+          "mhealthy5",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (136g)",
-          "Calories": "16",
+          "Serving Size": "1/2 Cup (113g)",
+          "Calories": "19",
           "Total Fat 0g": "0%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 46mg": "3%",
-          "Total Carbohydrate 2g": "1%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 1g": "2%",
-          "Protein 2g": "3%",
-          "Vitamin A": "116%",
-          "Vitamin C": "59%",
-          "Calcium": "13%",
-          "Iron": "8%"
+          "Sodium 132mg": "9%",
+          "Total Carbohydrate 4g": "1%",
+          "Dietary Fiber 2g": "8%",
+          "Sugars 2g": "4%",
+          "Protein 1g": "1%",
+          "Vitamin A": "%",
+          "Vitamin C": "5%",
+          "Calcium": "3%",
+          "Iron": "2%"
         }
       },
       {
