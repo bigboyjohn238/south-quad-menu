@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-16
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-16
-Retrieved: 2026-12-16T06:15:46.781310-05:00
+Retrieved: 2026-12-16T06:45:43.215878-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -20,8 +20,8 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 
 ### MBakery
 - Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
-- Cappuccino Chocolate Chip Muffins — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 202; Total Fat 9g: 14%; Saturated Fat 3g: 12%; Trans Fat 0g: ; Sodium 145mg: 10%; Total Carbohydrate 27g: 10%; Dietary Fiber 1g: 2%; Protein 2g: 3%
-- Iced Chocolate Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (73g); Calories: 299; Total Fat 16g: 24%; Saturated Fat 8g: 38%; Trans Fat 0g: ; Sodium 276mg: 18%; Total Carbohydrate 37g: 13%; Dietary Fiber 1g: 3%; Protein 3g: 4%
+- Apple Cinnamon Muffin Batter — listed allergens: eggs, milk, wheat_barley_rye | Serving Size: Pound (454g); Calories: 1094; Total Fat 41g: 62%; Saturated Fat 4g: 20%; Trans Fat 0g: ; Sodium 1456mg: 97%; Total Carbohydrate 176g: 64%; Dietary Fiber 7g: 26%; Protein 18g: 24%
+- Cinnamon Sugar Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (85g); Calories: 314; Total Fat 19g: 29%; Saturated Fat 10g: 45%; Trans Fat 0g: ; Sodium 359mg: 24%; Total Carbohydrate 34g: 12%; Dietary Fiber 1g: 4%; Protein 4g: 5%
 
 ## Lunch (46 items)
 
