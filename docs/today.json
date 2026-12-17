@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-17",
-  "retrieved_at": "2026-12-17T07:45:46.009355-05:00",
+  "retrieved_at": "2026-12-17T10:46:07.540737-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -549,34 +549,6 @@
         }
       },
       {
-        "name": "Ruby Wild Grain Blend",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "4 oz Serving (113g)",
-          "Calories": "149",
-          "Total Fat 0g": "0%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 177mg": "12%",
-          "Total Carbohydrate 32g": "12%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 0g": "1%",
-          "Protein 4g": "5%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "5%"
-        }
-      },
-      {
         "name": "Tuscan Chicken",
         "station": "Halal",
         "allergens": [],
@@ -778,6 +750,36 @@
         }
       },
       {
+        "name": "Halal Fajita-Spiced Beef",
+        "station": "Sabroso",
+        "allergens": [
+          "beef"
+        ],
+        "traits": [
+          "glutenfree",
+          "halal",
+          "mhealthy5",
+          "carbonhigh"
+        ],
+        "nutrition": {
+          "Serving Size": "2 oz Serving (51g)",
+          "Calories": "114",
+          "Total Fat 4g": "6%",
+          "Saturated Fat 2g": "8%",
+          "Trans Fat 0g": "",
+          "Cholesterol 39mg": "13%",
+          "Sodium 249mg": "17%",
+          "Total Carbohydrate 3g": "1%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 1g": "3%",
+          "Protein 13g": "18%",
+          "Vitamin A": "5%",
+          "Vitamin C": "34%",
+          "Calcium": "1%",
+          "Iron": "25%"
+        }
+      },
+      {
         "name": "Jerk Tofu",
         "station": "Sabroso",
         "allergens": [
@@ -893,31 +895,31 @@
         }
       },
       {
-        "name": "Mango Salsa",
+        "name": "Mild Salsa",
         "station": "Sabroso",
         "allergens": [],
         "traits": [
           "glutenfree",
-          "mhealthy5",
+          "mhealthy4",
           "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Serving (43g)",
-          "Calories": "25",
+          "Serving Size": "1/4 Cup (57g)",
+          "Calories": "18",
           "Total Fat 0g": "0%",
           "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 1mg": "0%",
-          "Total Carbohydrate 6g": "2%",
-          "Dietary Fiber 0g": "2%",
-          "Sugars 5g": "10%",
+          "Trans Fat": "",
+          "Cholesterol": "%",
+          "Sodium 381mg": "25%",
+          "Total Carbohydrate 4g": "1%",
+          "Dietary Fiber": "%",
+          "Sugars 2g": "4%",
           "Protein 0g": "0%",
-          "Vitamin A": "9%",
-          "Vitamin C": "21%",
-          "Calcium": "1%",
-          "Iron": "0%"
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "%",
+          "Iron": "%"
         }
       },
       {
@@ -1049,33 +1051,34 @@
         }
       },
       {
-        "name": "Turkey Burger on White Bun",
+        "name": "Dearborn Bratwurst on White Bun",
         "station": "Wild Fire Maize",
         "allergens": [
+          "beef",
+          "pork",
           "sesame-seed",
-          "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy3",
+          "mhealthy1",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Burger (165g)",
-          "Calories": "264",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 4g": "20%",
+          "Serving Size": "Bratwurst (132g)",
+          "Calories": "354",
+          "Total Fat 20g": "30%",
+          "Saturated Fat 7g": "32%",
           "Trans Fat 0g": "",
-          "Cholesterol 100mg": "33%",
-          "Sodium 717mg": "48%",
-          "Total Carbohydrate 17g": "6%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 2g": "3%",
-          "Protein 23g": "31%",
+          "Cholesterol 61mg": "20%",
+          "Sodium 1086mg": "72%",
+          "Total Carbohydrate 25g": "9%",
+          "Dietary Fiber 1g": "5%",
+          "Sugars 3g": "5%",
+          "Protein 17g": "23%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "3%",
-          "Iron": "6%"
+          "Calcium": "24%",
+          "Iron": "17%"
         }
       },
       {
@@ -1317,6 +1320,38 @@
         }
       },
       {
+        "name": "Sugar Cookies",
+        "station": "Kosher",
+        "allergens": [
+          "eggs",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "kosher",
+          "mhealthy1",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Cookie (28g)",
+          "Calories": "153",
+          "Total Fat 9g": "13%",
+          "Saturated Fat 4g": "17%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 167mg": "11%",
+          "Total Carbohydrate 17g": "6%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 8g": "16%",
+          "Protein 1g": "1%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
+          "Iron": "4%"
+        }
+      },
+      {
         "name": "Romaine Salad",
         "station": "Kosher",
         "allergens": [],
@@ -1375,7 +1410,7 @@
         }
       },
       {
-        "name": "Seeded Rye",
+        "name": "Italian Sandwich Loaf",
         "station": "Breads and Rolls",
         "allergens": [
           "soy",
@@ -1387,21 +1422,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Slice (32g)",
-          "Calories": "84",
-          "Total Fat 1g": "1%",
-          "Saturated Fat 0g": "1%",
+          "Serving Size": "Slice (17g)",
+          "Calories": "39",
+          "Total Fat 0g": "1%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 162mg": "11%",
-          "Total Carbohydrate 16g": "6%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 1g": "1%",
-          "Protein 3g": "4%",
+          "Sodium 80mg": "5%",
+          "Total Carbohydrate 8g": "3%",
+          "Dietary Fiber 0g": "1%",
+          "Sugars 0g": "1%",
+          "Protein 1g": "2%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "5%"
+          "Calcium": "0%",
+          "Iron": "3%"
         }
       },
       {
@@ -1563,6 +1598,37 @@
           "Vitamin C": "0%",
           "Calcium": "1%",
           "Iron": "6%"
+        }
+      },
+      {
+        "name": "Key Lime Cookie",
+        "station": "MBakery",
+        "allergens": [
+          "oats",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy2",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Cookie (47g)",
+          "Calories": "196",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 4g": "19%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 246mg": "16%",
+          "Total Carbohydrate 28g": "10%",
+          "Dietary Fiber 0g": "2%",
+          "Sugars 19g": "38%",
+          "Protein 2g": "2%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "1%",
+          "Iron": "3%"
         }
       },
       {
