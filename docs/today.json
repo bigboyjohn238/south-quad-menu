@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-18",
-  "retrieved_at": "2026-12-18T07:45:44.826058-05:00",
+  "retrieved_at": "2026-12-18T10:43:09.013088-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -456,6 +456,34 @@
         }
       },
       {
+        "name": "Sauteed Napa Cabbage",
+        "station": "Signature Maize",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy4",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "4 oz (113g)",
+          "Calories": "55",
+          "Total Fat 5g": "7%",
+          "Saturated Fat 0g": "2%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 409mg": "27%",
+          "Total Carbohydrate 3g": "1%",
+          "Dietary Fiber 1g": "5%",
+          "Sugars 1g": "2%",
+          "Protein 1g": "2%",
+          "Vitamin A": "38%",
+          "Vitamin C": "41%",
+          "Calcium": "9%",
+          "Iron": "4%"
+        }
+      },
+      {
         "name": "Roasted Vegetables",
         "station": "Signature Maize",
         "allergens": [],
@@ -484,97 +512,44 @@
         }
       },
       {
-        "name": "Tofu with Red Curry Sauce",
+        "name": "King's Hawaiian Banh Mi Sandwich",
         "station": "24 Carrots",
         "allergens": [
+          "eggs",
           "milk",
-          "soy"
+          "sesame-seed",
+          "soy",
+          "wheat_barley_rye"
         ],
         "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "spicy",
+          "mhealthy3",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1/2 Cup (113g)",
-          "Calories": "123",
-          "Total Fat 7g": "10%",
-          "Saturated Fat 1g": "6%",
+          "Serving Size": "Sandwich (230g)",
+          "Calories": "412",
+          "Total Fat 22g": "33%",
+          "Saturated Fat 5g": "22%",
           "Trans Fat 0g": "",
-          "Cholesterol 1mg": "0%",
-          "Sodium 274mg": "18%",
-          "Total Carbohydrate 6g": "2%",
-          "Dietary Fiber 2g": "10%",
-          "Sugars 2g": "3%",
-          "Protein 12g": "16%",
-          "Vitamin A": "9%",
-          "Vitamin C": "6%",
-          "Calcium": "10%",
-          "Iron": "10%"
-        }
-      },
-      {
-        "name": "Five Spice Rice",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy1",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "6 oz Serving (181g)",
-          "Calories": "260",
-          "Total Fat 2g": "4%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 835mg": "56%",
-          "Total Carbohydrate 55g": "20%",
-          "Dietary Fiber 2g": "7%",
-          "Sugars 0g": "0%",
-          "Protein 6g": "8%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "2%",
-          "Iron": "11%"
-        }
-      },
-      {
-        "name": "Vegetable Stir Fry Blend",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy5",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Cups (227g)",
-          "Calories": "63",
-          "Total Fat 1g": "1%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 283mg": "19%",
-          "Total Carbohydrate 11g": "4%",
+          "Cholesterol 25mg": "8%",
+          "Sodium 785mg": "52%",
+          "Total Carbohydrate 40g": "15%",
           "Dietary Fiber 4g": "15%",
-          "Sugars 3g": "6%",
-          "Protein 4g": "5%",
-          "Vitamin A": "71%",
-          "Vitamin C": "190%",
-          "Calcium": "14%",
-          "Iron": "9%"
+          "Sugars 20g": "40%",
+          "Protein 15g": "20%",
+          "Vitamin A": "23%",
+          "Vitamin C": "47%",
+          "Calcium": "12%",
+          "Iron": "16%"
         }
       },
       {
-        "name": "Roasted Zucchini & Red Onion",
+        "name": "Quinoa Salad",
         "station": "24 Carrots",
-        "allergens": [],
+        "allergens": [
+          "soy"
+        ],
         "traits": [
           "glutenfree",
           "mhealthy3",
@@ -582,21 +557,49 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "4 oz (113g)",
-          "Calories": "33",
-          "Total Fat 1g": "1%",
+          "Serving Size": "Salad (268g)",
+          "Calories": "332",
+          "Total Fat 22g": "33%",
+          "Saturated Fat 1g": "6%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 875mg": "58%",
+          "Total Carbohydrate 28g": "10%",
+          "Dietary Fiber 7g": "29%",
+          "Sugars 6g": "11%",
+          "Protein 10g": "14%",
+          "Vitamin A": "7%",
+          "Vitamin C": "19%",
+          "Calcium": "7%",
+          "Iron": "33%"
+        }
+      },
+      {
+        "name": "Sugar Snap Peas",
+        "station": "24 Carrots",
+        "allergens": [],
+        "traits": [
+          "glutenfree",
+          "mhealthy5",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "1/4 Cup (57g)",
+          "Calories": "27",
+          "Total Fat 0g": "0%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 8mg": "1%",
-          "Total Carbohydrate 6g": "2%",
-          "Dietary Fiber 1g": "3%",
+          "Sodium 0mg": "0%",
+          "Total Carbohydrate 5g": "2%",
+          "Dietary Fiber 1g": "5%",
           "Sugars 2g": "4%",
           "Protein 1g": "2%",
-          "Vitamin A": "5%",
-          "Vitamin C": "23%",
-          "Calcium": "1%",
-          "Iron": "2%"
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "3%",
+          "Iron": "4%"
         }
       },
       {
@@ -1006,7 +1009,7 @@
         }
       },
       {
-        "name": "Mango Salsa",
+        "name": "Fresh Pineapple Salsa",
         "station": "Sabroso",
         "allergens": [],
         "traits": [
@@ -1016,54 +1019,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Serving (43g)",
-          "Calories": "25",
+          "Serving Size": "1/4 Cup (57g)",
+          "Calories": "26",
           "Total Fat 0g": "0%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 1mg": "0%",
-          "Total Carbohydrate 6g": "2%",
-          "Dietary Fiber 0g": "2%",
+          "Sodium 75mg": "5%",
+          "Total Carbohydrate 7g": "2%",
+          "Dietary Fiber 1g": "3%",
           "Sugars 5g": "10%",
-          "Protein 0g": "0%",
-          "Vitamin A": "9%",
-          "Vitamin C": "21%",
+          "Protein 0g": "1%",
+          "Vitamin A": "4%",
+          "Vitamin C": "14%",
           "Calcium": "1%",
           "Iron": "0%"
-        }
-      },
-      {
-        "name": "Supreme Pizza",
-        "station": "Pizziti",
-        "allergens": [
-          "beef",
-          "eggs",
-          "milk",
-          "pork",
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy2",
-          "carbonmedium"
-        ],
-        "nutrition": {
-          "Serving Size": "Slice (130g)",
-          "Calories": "331",
-          "Total Fat 12g": "18%",
-          "Saturated Fat 5g": "22%",
-          "Trans Fat 0g": "",
-          "Cholesterol 34mg": "11%",
-          "Sodium 760mg": "51%",
-          "Total Carbohydrate 34g": "12%",
-          "Dietary Fiber 2g": "8%",
-          "Sugars 2g": "5%",
-          "Protein 15g": "19%",
-          "Vitamin A": "0%",
-          "Vitamin C": "4%",
-          "Calcium": "17%",
-          "Iron": "16%"
         }
       },
       {
@@ -1294,7 +1264,7 @@
         }
       },
       {
-        "name": "Italian Sandwich Loaf",
+        "name": "White Sandwich Loaf",
         "station": "Breads and Rolls",
         "allergens": [
           "soy",
@@ -1306,21 +1276,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Slice (17g)",
-          "Calories": "39",
-          "Total Fat 0g": "1%",
+          "Serving Size": "Slice (32g)",
+          "Calories": "77",
+          "Total Fat 1g": "1%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 80mg": "5%",
-          "Total Carbohydrate 8g": "3%",
-          "Dietary Fiber 0g": "1%",
-          "Sugars 0g": "1%",
-          "Protein 1g": "2%",
+          "Sodium 149mg": "10%",
+          "Total Carbohydrate 15g": "5%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 2g": "3%",
+          "Protein 3g": "3%",
           "Vitamin A": "0%",
-          "Vitamin C": "0%",
+          "Vitamin C": "1%",
           "Calcium": "0%",
-          "Iron": "3%"
+          "Iron": "5%"
         }
       },
       {
@@ -1391,7 +1361,7 @@
         "nutrition": {}
       },
       {
-        "name": "Chocolate Chunk Cookies",
+        "name": "Chocolate Cookie Torte",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -1402,24 +1372,24 @@
         "traits": [
           "mhealthy1",
           "vegetarian",
-          "carbonlow"
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "Cookie (35g)",
-          "Calories": "152",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 3g": "14%",
-          "Trans Fat 0g": "",
-          "Cholesterol 5mg": "2%",
-          "Sodium 117mg": "8%",
-          "Total Carbohydrate 21g": "8%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 13g": "26%",
-          "Protein 2g": "3%",
-          "Vitamin A": "4%",
+          "Serving Size": "Piece (133g)",
+          "Calories": "603",
+          "Total Fat 29g": "44%",
+          "Saturated Fat 15g": "67%",
+          "Trans Fat 1g": "",
+          "Cholesterol 67mg": "22%",
+          "Sodium 419mg": "28%",
+          "Total Carbohydrate 82g": "30%",
+          "Dietary Fiber 2g": "6%",
+          "Sugars 65g": "129%",
+          "Protein 4g": "5%",
+          "Vitamin A": "14%",
           "Vitamin C": "0%",
-          "Calcium": "1%",
-          "Iron": "6%"
+          "Calcium": "3%",
+          "Iron": "13%"
         }
       },
       {
@@ -1448,6 +1418,37 @@
           "Dietary Fiber 0g": "0%",
           "Sugars 14g": "28%",
           "Protein 2g": "3%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "1%",
+          "Iron": "3%"
+        }
+      },
+      {
+        "name": "Key Lime Cookie",
+        "station": "MBakery",
+        "allergens": [
+          "oats",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy2",
+          "vegan",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Cookie (47g)",
+          "Calories": "196",
+          "Total Fat 9g": "14%",
+          "Saturated Fat 4g": "19%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 246mg": "16%",
+          "Total Carbohydrate 28g": "10%",
+          "Dietary Fiber 0g": "2%",
+          "Sugars 19g": "38%",
+          "Protein 2g": "2%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "1%",
