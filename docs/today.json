@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-19",
-  "retrieved_at": "2026-12-19T06:15:52.547724-05:00",
+  "retrieved_at": "2026-12-19T07:15:48.352329-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -179,40 +179,39 @@
         }
       },
       {
-        "name": "Deep Fried French Toast Sticks",
+        "name": "Belgian Waffles",
         "station": "Toast",
         "allergens": [
           "eggs",
-          "item-is-deep-fried",
           "milk",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy3",
+          "mhealthy2",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "4 Sticks (100g)",
-          "Calories": "254",
-          "Total Fat 10g": "16%",
-          "Saturated Fat 2g": "8%",
+          "Serving Size": "Waffle (57g)",
+          "Calories": "224",
+          "Total Fat 11g": "17%",
+          "Saturated Fat 2g": "7%",
           "Trans Fat 0g": "",
-          "Cholesterol 120mg": "40%",
-          "Sodium 355mg": "24%",
-          "Total Carbohydrate 32g": "12%",
-          "Dietary Fiber 1g": "5%",
-          "Sugars 10g": "20%",
-          "Protein 8g": "10%",
+          "Cholesterol 17mg": "6%",
+          "Sodium 309mg": "21%",
+          "Total Carbohydrate 27g": "10%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 7g": "13%",
+          "Protein 3g": "4%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "5%",
-          "Iron": "14%"
+          "Calcium": "3%",
+          "Iron": "9%"
         }
       },
       {
-        "name": "Blueberry Muffins",
+        "name": "Cranberry Orange Muffins",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -224,21 +223,53 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Muffin (54g)",
-          "Calories": "164",
+          "Serving Size": "Muffin (57g)",
+          "Calories": "163",
           "Total Fat 7g": "11%",
           "Saturated Fat 1g": "5%",
           "Trans Fat 0g": "",
-          "Cholesterol 17mg": "6%",
-          "Sodium 138mg": "9%",
+          "Cholesterol 24mg": "8%",
+          "Sodium 145mg": "10%",
           "Total Carbohydrate 23g": "8%",
           "Dietary Fiber 1g": "2%",
-          "Sugars 13g": "26%",
+          "Sugars 14g": "27%",
           "Protein 2g": "2%",
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "1%",
+          "Iron": "3%"
+        }
+      },
+      {
+        "name": "Chocolate Chocolate Chip Muffins",
+        "station": "MBakery",
+        "allergens": [
+          "eggs",
+          "milk",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy2",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Muffin (54g)",
+          "Calories": "176",
+          "Total Fat 8g": "12%",
+          "Saturated Fat 2g": "10%",
+          "Trans Fat 0g": "",
+          "Cholesterol 17mg": "6%",
+          "Sodium 172mg": "11%",
+          "Total Carbohydrate 24g": "9%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 15g": "29%",
+          "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "0%",
-          "Iron": "3%"
+          "Iron": "5%"
         }
       },
       {
