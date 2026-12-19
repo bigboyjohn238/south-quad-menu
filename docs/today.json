@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-19",
-  "retrieved_at": "2026-12-19T07:45:50.472517-05:00",
+  "retrieved_at": "2026-12-19T12:36:18.115789-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -480,36 +480,35 @@
         }
       },
       {
-        "name": "Deep Fried French Toast Sticks",
+        "name": "Belgian Waffles",
         "station": "Toast",
         "allergens": [
           "eggs",
-          "item-is-deep-fried",
           "milk",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy3",
+          "mhealthy2",
           "vegetarian",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "3 Sticks (75g)",
-          "Calories": "191",
-          "Total Fat 8g": "12%",
-          "Saturated Fat 1g": "6%",
+          "Serving Size": "Waffle (57g)",
+          "Calories": "224",
+          "Total Fat 11g": "17%",
+          "Saturated Fat 2g": "7%",
           "Trans Fat 0g": "",
-          "Cholesterol 91mg": "30%",
-          "Sodium 267mg": "18%",
-          "Total Carbohydrate 24g": "9%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 8g": "15%",
-          "Protein 6g": "8%",
+          "Cholesterol 17mg": "6%",
+          "Sodium 309mg": "21%",
+          "Total Carbohydrate 27g": "10%",
+          "Dietary Fiber 0g": "0%",
+          "Sugars 7g": "13%",
+          "Protein 3g": "4%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "4%",
-          "Iron": "11%"
+          "Calcium": "3%",
+          "Iron": "9%"
         }
       },
       {
@@ -551,36 +550,34 @@
         }
       },
       {
-        "name": "Black Bean Burger w/ White Bun",
+        "name": "Crispy Veggie Patty on White Bun",
         "station": "24 Carrots",
         "allergens": [
-          "eggs",
-          "milk",
           "sesame-seed",
           "soy",
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy5",
-          "vegetarian",
+          "mhealthy4",
+          "vegan",
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Sandwich (145g)",
-          "Calories": "255",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 2g": "7%",
+          "Serving Size": "Sandwich (106g)",
+          "Calories": "244",
+          "Total Fat 9g": "13%",
+          "Saturated Fat 1g": "7%",
           "Trans Fat 0g": "",
-          "Cholesterol 6mg": "2%",
-          "Sodium 540mg": "36%",
+          "Cholesterol 0mg": "0%",
+          "Sodium 465mg": "31%",
           "Total Carbohydrate 35g": "13%",
-          "Dietary Fiber 7g": "26%",
-          "Sugars 4g": "8%",
-          "Protein 16g": "21%",
+          "Dietary Fiber 4g": "15%",
+          "Sugars 4g": "7%",
+          "Protein 9g": "12%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "9%",
-          "Iron": "14%"
+          "Calcium": "4%",
+          "Iron": "13%"
         }
       },
       {
@@ -610,13 +607,6 @@
           "Calcium": "0%",
           "Iron": "8%"
         }
-      },
-      {
-        "name": "UNIT CHOICE MEAL",
-        "station": "24 Carrots",
-        "allergens": [],
-        "traits": [],
-        "nutrition": {}
       },
       {
         "name": "Halal Adobo Chicken Thigh",
@@ -894,7 +884,7 @@
         }
       },
       {
-        "name": "Turkey Burger on White Bun",
+        "name": "Grilled Chicken Breast Sandwich on White",
         "station": "Wild Fire Maize",
         "allergens": [
           "sesame-seed",
@@ -902,25 +892,26 @@
           "wheat_barley_rye"
         ],
         "traits": [
-          "mhealthy3",
-          "carbonlow"
+          "halal",
+          "mhealthy4",
+          "carbonmedium"
         ],
         "nutrition": {
-          "Serving Size": "Burger (165g)",
-          "Calories": "264",
-          "Total Fat 11g": "16%",
-          "Saturated Fat 4g": "20%",
+          "Serving Size": "Sandwich (196g)",
+          "Calories": "204",
+          "Total Fat 5g": "7%",
+          "Saturated Fat 1g": "2%",
           "Trans Fat 0g": "",
-          "Cholesterol 100mg": "33%",
-          "Sodium 717mg": "48%",
-          "Total Carbohydrate 17g": "6%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 2g": "3%",
-          "Protein 23g": "31%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "3%",
-          "Iron": "6%"
+          "Cholesterol 53mg": "18%",
+          "Sodium 246mg": "16%",
+          "Total Carbohydrate 21g": "7%",
+          "Dietary Fiber 2g": "6%",
+          "Sugars 3g": "7%",
+          "Protein 19g": "25%",
+          "Vitamin A": "5%",
+          "Vitamin C": "10%",
+          "Calcium": "4%",
+          "Iron": "11%"
         }
       },
       {
@@ -967,7 +958,7 @@
         "nutrition": {}
       },
       {
-        "name": "Cracked Wheat Bread",
+        "name": "White Sandwich Loaf",
         "station": "Breads and Rolls",
         "allergens": [
           "soy",
@@ -979,21 +970,21 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Slice (16g)",
-          "Calories": "38",
-          "Total Fat 0g": "0%",
+          "Serving Size": "Slice (32g)",
+          "Calories": "77",
+          "Total Fat 1g": "1%",
           "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 63mg": "4%",
-          "Total Carbohydrate 7g": "3%",
-          "Dietary Fiber 0g": "2%",
-          "Sugars 1g": "1%",
-          "Protein 2g": "2%",
+          "Sodium 149mg": "10%",
+          "Total Carbohydrate 15g": "5%",
+          "Dietary Fiber 1g": "2%",
+          "Sugars 2g": "3%",
+          "Protein 3g": "3%",
           "Vitamin A": "0%",
-          "Vitamin C": "0%",
+          "Vitamin C": "1%",
           "Calcium": "0%",
-          "Iron": "2%"
+          "Iron": "5%"
         }
       },
       {
@@ -1064,7 +1055,7 @@
         "nutrition": {}
       },
       {
-        "name": "Blueberry Muffins",
+        "name": "Cranberry Orange Muffins",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -1076,21 +1067,53 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Muffin (54g)",
-          "Calories": "164",
+          "Serving Size": "Muffin (57g)",
+          "Calories": "163",
           "Total Fat 7g": "11%",
           "Saturated Fat 1g": "5%",
           "Trans Fat 0g": "",
-          "Cholesterol 17mg": "6%",
-          "Sodium 138mg": "9%",
+          "Cholesterol 24mg": "8%",
+          "Sodium 145mg": "10%",
           "Total Carbohydrate 23g": "8%",
           "Dietary Fiber 1g": "2%",
-          "Sugars 13g": "26%",
+          "Sugars 14g": "27%",
           "Protein 2g": "2%",
+          "Vitamin A": "%",
+          "Vitamin C": "%",
+          "Calcium": "1%",
+          "Iron": "3%"
+        }
+      },
+      {
+        "name": "Chocolate Chocolate Chip Muffins",
+        "station": "MBakery",
+        "allergens": [
+          "eggs",
+          "milk",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy2",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Muffin (54g)",
+          "Calories": "176",
+          "Total Fat 8g": "12%",
+          "Saturated Fat 2g": "10%",
+          "Trans Fat 0g": "",
+          "Cholesterol 17mg": "6%",
+          "Sodium 172mg": "11%",
+          "Total Carbohydrate 24g": "9%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 15g": "29%",
+          "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "0%",
-          "Iron": "3%"
+          "Iron": "5%"
         }
       },
       {
@@ -1154,40 +1177,6 @@
           "Vitamin A": "0%",
           "Vitamin C": "0%",
           "Calcium": "1%",
-          "Iron": "3%"
-        }
-      },
-      {
-        "name": "White Chocolate Macadamia Nut Cookies",
-        "station": "MBakery",
-        "allergens": [
-          "eggs",
-          "milk",
-          "peanuts",
-          "soy",
-          "tree-nuts",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy1",
-          "vegetarian",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Cookie (35g)",
-          "Calories": "162",
-          "Total Fat 8g": "12%",
-          "Saturated Fat 3g": "14%",
-          "Trans Fat 0g": "",
-          "Cholesterol 10mg": "3%",
-          "Sodium 117mg": "8%",
-          "Total Carbohydrate 20g": "7%",
-          "Dietary Fiber 0g": "0%",
-          "Sugars 13g": "26%",
-          "Protein 2g": "3%",
-          "Vitamin A": "4%",
-          "Vitamin C": "0%",
-          "Calcium": "2%",
           "Iron": "3%"
         }
       },
