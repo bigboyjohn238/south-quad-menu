@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-21",
-  "retrieved_at": "2026-12-21T13:52:12.394870-05:00",
+  "retrieved_at": "2026-12-21T16:39:41.140413-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -1262,34 +1262,6 @@
           "Vitamin A": "0%",
           "Vitamin C": "22%",
           "Calcium": "0%",
-          "Iron": "0%"
-        }
-      },
-      {
-        "name": "Curry Roasted Carrots",
-        "station": "Signature Maize",
-        "allergens": [],
-        "traits": [
-          "glutenfree",
-          "mhealthy3",
-          "vegan",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Ounce (28g)",
-          "Calories": "13",
-          "Total Fat 0g": "0%",
-          "Saturated Fat 0g": "0%",
-          "Trans Fat 0g": "",
-          "Cholesterol 0mg": "0%",
-          "Sodium 35mg": "2%",
-          "Total Carbohydrate 3g": "1%",
-          "Dietary Fiber 1g": "4%",
-          "Sugars 2g": "3%",
-          "Protein 0g": "0%",
-          "Vitamin A": "9%",
-          "Vitamin C": "2%",
-          "Calcium": "1%",
           "Iron": "0%"
         }
       },

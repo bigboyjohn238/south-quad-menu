@@ -1,7 +1,7 @@
 # South Quad menu — 2026-12-21
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-21
-Retrieved: 2026-12-21T13:52:12.394870-05:00
+Retrieved: 2026-12-21T16:39:41.140413-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
@@ -78,7 +78,7 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 - Espresso Brownie — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Pieces (89g); Calories: 291; Total Fat 18g: 27%; Saturated Fat 11g: 49%; Trans Fat 0g: ; Sodium 209mg: 14%; Total Carbohydrate 30g: 11%; Dietary Fiber 1g: 2%; Protein 6g: 8%
 - Triple Berry Crisp — listed allergens: soy, wheat_barley_rye | Serving Size: Serving (130g); Calories: 276; Total Fat 10g: 16%; Saturated Fat 5g: 21%; Trans Fat 0g: ; Sodium 241mg: 16%; Total Carbohydrate 45g: 16%; Dietary Fiber 2g: 8%; Protein 2g: 2%
 
-## Dinner (27 items)
+## Dinner (26 items)
 
 ### Soup
 - Cream of Tomato Soup — listed allergens: milk, wheat_barley_rye | Serving Size: 8 oz Cup (227g); Calories: 140; Total Fat 2g: 3%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 501mg: 33%; Total Carbohydrate 24g: 9%; Dietary Fiber 1g: 4%; Protein 6g: 7%
@@ -87,7 +87,6 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### Signature Maize
 - Mojito Chicken Thigh — Serving Size: Piece (113g); Calories: 216; Total Fat 13g: 19%; Saturated Fat 4g: 16%; Trans Fat 0g: ; Sodium 519mg: 35%; Total Carbohydrate 7g: 3%; Dietary Fiber 0g: 1%; Protein 20g: 27%
 - Oven Roasted Garlic Yukon Potatoes — Serving Size: 1/2 Cup (85g); Calories: 104; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 113mg: 8%; Total Carbohydrate 18g: 7%; Dietary Fiber 2g: 7%; Protein 2g: 2%
-- Curry Roasted Carrots — Serving Size: Ounce (28g); Calories: 13; Total Fat 0g: 0%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 35mg: 2%; Total Carbohydrate 3g: 1%; Dietary Fiber 1g: 4%; Protein 0g: 0%
 
 ### 24 Carrots
 - Herbed Tofu — listed allergens: soy | Serving Size: 3 oz Serving (85g); Calories: 180; Total Fat 14g: 21%; Saturated Fat 2g: 9%; Trans Fat 0g: ; Sodium 123mg: 8%; Total Carbohydrate 3g: 1%; Dietary Fiber 2g: 8%; Protein 13g: 18%
