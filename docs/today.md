@@ -1,11 +1,11 @@
 # South Quad menu — 2026-12-22
 
 Source: https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-22
-Retrieved: 2026-12-22T06:15:47.161087-05:00
+Retrieved: 2026-12-22T06:45:54.403304-05:00
 
 Dishes are published offerings, not guaranteed inventory. Allergens must be confirmed with dining staff.
 
-## Breakfast (10 items)
+## Breakfast (9 items)
 
 ### Hot Cereal
 - Oatmeal — listed allergens: oats | Serving Size: Cups (253g); Calories: 200; Total Fat 3g: 5%; Saturated Fat 1g: 3%; Trans Fat 0g: ; Sodium 3mg: 0%; Total Carbohydrate 36g: 13%; Dietary Fiber 5g: 21%; Protein 7g: 9%
@@ -13,15 +13,14 @@ Dishes are published offerings, not guaranteed inventory. Allergens must be conf
 ### Toast
 - Spinach Saute — Serving Size: 1/2 Serving (43g); Calories: 23; Total Fat 2g: 3%; Saturated Fat 0g: 1%; Trans Fat 0g: ; Sodium 85mg: 6%; Total Carbohydrate 1g: 1%; Dietary Fiber 1g: 3%; Protein 1g: 2%
 - Bruschetta Tofu Scramble — listed allergens: soy | Serving Size: 1/2 cup (95g); Calories: 134; Total Fat 8g: 12%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 368mg: 25%; Total Carbohydrate 7g: 2%; Dietary Fiber 2g: 7%; Protein 11g: 14%
-- Deep Fried Hashbrowns — listed allergens: item-is-deep-fried | Serving Size: Tritator (57g); Calories: 103; Total Fat 8g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 253mg: 17%; Total Carbohydrate 11g: 4%; Dietary Fiber 1g: 4%; Protein 1g: 1%
+- Potato Tots — listed allergens: item-is-deep-fried | Serving Size: 1/2 Cup (85g); Calories: 149; Total Fat 9g: 14%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 382mg: 25%; Total Carbohydrate 16g: 6%; Dietary Fiber 1g: 4%; Protein 1g: 1%
 - Scrambled Eggs — listed allergens: eggs, soy | Serving Size: 1/2 cup Serving (84g); Calories: 163; Total Fat 12g: 19%; Saturated Fat 4g: 17%; Trans Fat 0g: ; Sodium 116mg: 8%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 11g: 15%
-- Smoked Kielbasa Polish Sausage — listed allergens: beef, milk, pork | Serving Size: Sausage (76g); Calories: 166; Total Fat 13g: 20%; Saturated Fat 4g: 19%; Trans Fat 0g: ; Sodium 579mg: 39%; Total Carbohydrate 1g: 0%; Dietary Fiber 0g: 0%; Protein 11g: 15%
-- Grilled Waffles — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: 1 Waffle (37g); Calories: 147; Total Fat 8g: 11%; Saturated Fat 2g: 8%; Trans Fat 0g: ; Sodium 197mg: 13%; Total Carbohydrate 15g: 6%; Dietary Fiber 1g: 2%; Protein 5g: 7%
+- Turkey Sausage Links — listed allergens: beef, pork | Serving Size: 2 Links (51g); Calories: 71; Total Fat 3g: 5%; Saturated Fat 1g: 6%; Trans Fat 0g: ; Sodium 260mg: 17%; Total Carbohydrate 0g: 0%; Dietary Fiber 0g: 0%; Protein 6g: 8%
+- Pancakes — listed allergens: milk, oats, soy, wheat_barley_rye | Serving Size: Pancake (45g); Calories: 80; Total Fat 1g: 1%; Saturated Fat 0g: 0%; Trans Fat 0g: ; Sodium 335mg: 22%; Total Carbohydrate 16g: 6%; Dietary Fiber 0g: 2%; Protein 2g: 3%
 
 ### MBakery
-- Blueberry Muffins — listed allergens: eggs, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 164; Total Fat 7g: 11%; Saturated Fat 1g: 5%; Trans Fat 0g: ; Sodium 138mg: 9%; Total Carbohydrate 23g: 8%; Dietary Fiber 1g: 2%; Protein 2g: 2%
-- Cappuccino Chocolate Chip Muffins — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Muffin (54g); Calories: 202; Total Fat 9g: 14%; Saturated Fat 3g: 12%; Trans Fat 0g: ; Sodium 145mg: 10%; Total Carbohydrate 27g: 10%; Dietary Fiber 1g: 2%; Protein 2g: 3%
-- Powdered Sugar Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (64g); Calories: 269; Total Fat 15g: 22%; Saturated Fat 8g: 35%; Trans Fat 0g: ; Sodium 276mg: 18%; Total Carbohydrate 33g: 12%; Dietary Fiber 1g: 3%; Protein 3g: 4%
+- Vanilla Iced Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (89g); Calories: 364; Total Fat 20g: 30%; Saturated Fat 10g: 47%; Trans Fat 0g: ; Sodium 359mg: 24%; Total Carbohydrate 45g: 16%; Dietary Fiber 1g: 4%; Protein 4g: 5%
+- Chocolate Glazed Donuts — listed allergens: eggs, milk, soy, wheat_barley_rye | Serving Size: Donut (82g); Calories: 314; Total Fat 16g: 24%; Saturated Fat 8g: 37%; Trans Fat 0g: ; Sodium 269mg: 18%; Total Carbohydrate 40g: 15%; Dietary Fiber 1g: 4%; Protein 4g: 6%
 
 ## Lunch (30 items)
 

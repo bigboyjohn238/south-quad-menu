@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "dining_hall": "South Quad",
   "source": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-22",
-  "retrieved_at": "2026-12-22T06:15:47.161087-05:00",
+  "retrieved_at": "2026-12-22T06:45:54.403304-05:00",
   "meals": {
     "Breakfast": [
       {
@@ -93,7 +93,7 @@
         }
       },
       {
-        "name": "Deep Fried Hashbrowns",
+        "name": "Potato Tots",
         "station": "Toast",
         "allergens": [
           "item-is-deep-fried"
@@ -104,16 +104,16 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Tritator (57g)",
-          "Calories": "103",
-          "Total Fat 8g": "11%",
+          "Serving Size": "1/2 Cup (85g)",
+          "Calories": "149",
+          "Total Fat 9g": "14%",
           "Saturated Fat 1g": "5%",
           "Trans Fat 0g": "",
           "Cholesterol 0mg": "0%",
-          "Sodium 253mg": "17%",
-          "Total Carbohydrate 11g": "4%",
+          "Sodium 382mg": "25%",
+          "Total Carbohydrate 16g": "6%",
           "Dietary Fiber 1g": "4%",
-          "Sugars 0g": "0%",
+          "Sugars 1g": "2%",
           "Protein 1g": "1%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
@@ -153,42 +153,41 @@
         }
       },
       {
-        "name": "Smoked Kielbasa Polish Sausage",
+        "name": "Turkey Sausage Links",
         "station": "Toast",
         "allergens": [
           "beef",
-          "milk",
           "pork"
         ],
         "traits": [
           "glutenfree",
-          "mhealthy2",
-          "carbonmedium"
+          "mhealthy3",
+          "carbonhigh"
         ],
         "nutrition": {
-          "Serving Size": "Sausage (76g)",
-          "Calories": "166",
-          "Total Fat 13g": "20%",
-          "Saturated Fat 4g": "19%",
+          "Serving Size": "2 Links (51g)",
+          "Calories": "71",
+          "Total Fat 3g": "5%",
+          "Saturated Fat 1g": "6%",
           "Trans Fat 0g": "",
-          "Cholesterol 46mg": "15%",
-          "Sodium 579mg": "39%",
-          "Total Carbohydrate 1g": "0%",
+          "Cholesterol 28mg": "9%",
+          "Sodium 260mg": "17%",
+          "Total Carbohydrate 0g": "0%",
           "Dietary Fiber 0g": "0%",
-          "Sugars 1g": "1%",
-          "Protein 11g": "15%",
-          "Vitamin A": "0%",
+          "Sugars 0g": "1%",
+          "Protein 6g": "8%",
+          "Vitamin A": "1%",
           "Vitamin C": "1%",
-          "Calcium": "0%",
-          "Iron": "4%"
+          "Calcium": "1%",
+          "Iron": "3%"
         }
       },
       {
-        "name": "Grilled Waffles",
+        "name": "Pancakes",
         "station": "Toast",
         "allergens": [
-          "eggs",
           "milk",
+          "oats",
           "soy",
           "wheat_barley_rye"
         ],
@@ -198,87 +197,25 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "1 Waffle (37g)",
-          "Calories": "147",
-          "Total Fat 8g": "11%",
-          "Saturated Fat 2g": "8%",
+          "Serving Size": "Pancake (45g)",
+          "Calories": "80",
+          "Total Fat 1g": "1%",
+          "Saturated Fat 0g": "0%",
           "Trans Fat 0g": "",
-          "Cholesterol 84mg": "28%",
-          "Sodium 197mg": "13%",
-          "Total Carbohydrate 15g": "6%",
-          "Dietary Fiber 1g": "2%",
+          "Cholesterol 0mg": "0%",
+          "Sodium 335mg": "22%",
+          "Total Carbohydrate 16g": "6%",
+          "Dietary Fiber 0g": "2%",
           "Sugars 3g": "5%",
-          "Protein 5g": "7%",
-          "Vitamin A": "2%",
-          "Vitamin C": "0%",
-          "Calcium": "15%",
-          "Iron": "12%"
-        }
-      },
-      {
-        "name": "Blueberry Muffins",
-        "station": "MBakery",
-        "allergens": [
-          "eggs",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy2",
-          "vegetarian",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Muffin (54g)",
-          "Calories": "164",
-          "Total Fat 7g": "11%",
-          "Saturated Fat 1g": "5%",
-          "Trans Fat 0g": "",
-          "Cholesterol 17mg": "6%",
-          "Sodium 138mg": "9%",
-          "Total Carbohydrate 23g": "8%",
-          "Dietary Fiber 1g": "2%",
-          "Sugars 13g": "26%",
-          "Protein 2g": "2%",
-          "Vitamin A": "0%",
-          "Vitamin C": "0%",
-          "Calcium": "0%",
-          "Iron": "3%"
-        }
-      },
-      {
-        "name": "Cappuccino Chocolate Chip Muffins",
-        "station": "MBakery",
-        "allergens": [
-          "eggs",
-          "milk",
-          "soy",
-          "wheat_barley_rye"
-        ],
-        "traits": [
-          "mhealthy1",
-          "vegetarian",
-          "carbonlow"
-        ],
-        "nutrition": {
-          "Serving Size": "Muffin (54g)",
-          "Calories": "202",
-          "Total Fat 9g": "14%",
-          "Saturated Fat 3g": "12%",
-          "Trans Fat 0g": "",
-          "Cholesterol 18mg": "6%",
-          "Sodium 145mg": "10%",
-          "Total Carbohydrate 27g": "10%",
-          "Dietary Fiber 1g": "2%",
-          "Sugars 17g": "34%",
           "Protein 2g": "3%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "0%",
-          "Iron": "0%"
+          "Calcium": "1%",
+          "Iron": "5%"
         }
       },
       {
-        "name": "Powdered Sugar Donuts",
+        "name": "Vanilla Iced Donuts",
         "station": "MBakery",
         "allergens": [
           "eggs",
@@ -292,21 +229,53 @@
           "carbonlow"
         ],
         "nutrition": {
-          "Serving Size": "Donut (64g)",
-          "Calories": "269",
-          "Total Fat 15g": "22%",
-          "Saturated Fat 8g": "35%",
+          "Serving Size": "Donut (89g)",
+          "Calories": "364",
+          "Total Fat 20g": "30%",
+          "Saturated Fat 10g": "47%",
           "Trans Fat 0g": "",
-          "Cholesterol 15mg": "5%",
-          "Sodium 276mg": "18%",
-          "Total Carbohydrate 33g": "12%",
-          "Dietary Fiber 1g": "3%",
-          "Sugars 18g": "36%",
-          "Protein 3g": "4%",
+          "Cholesterol 20mg": "7%",
+          "Sodium 359mg": "24%",
+          "Total Carbohydrate 45g": "16%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 25g": "50%",
+          "Protein 4g": "5%",
           "Vitamin A": "0%",
           "Vitamin C": "0%",
-          "Calcium": "2%",
-          "Iron": "6%"
+          "Calcium": "3%",
+          "Iron": "7%"
+        }
+      },
+      {
+        "name": "Chocolate Glazed Donuts",
+        "station": "MBakery",
+        "allergens": [
+          "eggs",
+          "milk",
+          "soy",
+          "wheat_barley_rye"
+        ],
+        "traits": [
+          "mhealthy1",
+          "vegetarian",
+          "carbonlow"
+        ],
+        "nutrition": {
+          "Serving Size": "Donut (82g)",
+          "Calories": "314",
+          "Total Fat 16g": "24%",
+          "Saturated Fat 8g": "37%",
+          "Trans Fat 0g": "",
+          "Cholesterol 0mg": "0%",
+          "Sodium 269mg": "18%",
+          "Total Carbohydrate 40g": "15%",
+          "Dietary Fiber 1g": "4%",
+          "Sugars 18g": "37%",
+          "Protein 4g": "6%",
+          "Vitamin A": "0%",
+          "Vitamin C": "0%",
+          "Calcium": "0%",
+          "Iron": "9%"
         }
       }
     ],
